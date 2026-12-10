@@ -1,8 +1,8 @@
-﻿name: Atualizar Status Addons BR
+﻿name: Radar BR - Monitoramento Continuo
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
   push:
     paths:
@@ -16,20 +16,20 @@ jobs:
   check-status:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout do repositório
+      - name: Checkout do repositorio
         uses: actions/checkout@v4
 
       - name: Configurar Python
-        uses: actions/setup-python@v5
+        uses: setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Executar monitoramento
         run: python scripts/monitor.py
 
-      - name: Salvar alterações se houver mudança
+      - name: Salvar atualizacoes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/status.json README.md
-          git diff --staged --quiet || (git commit -m "chore: atualizar status das fontes BR" && git push)
+          git add docs/status.json docs/badge.json README.md
+          git diff --staged --quiet || (git commit -m "chore(radar): atualizar status e metricas BR" && git push)
