@@ -166,11 +166,11 @@ def update_readme(results: list[dict], updated_at: str) -> None:
             f"| **{item['name']}** | {item['type']} | {item['category']} | {badge} | `{latency}` | `{item['version']}` |"
         )
     lines.append("")
-    README_FILE.write_text("\n".join(lines), encoding="utf-8")
+    README_FILE.write_text("\n".join(lines), encoding="utf-8-sig")
 
 
 def main() -> None:
-    curated_sources = json.loads(SOURCES_FILE.read_text(encoding="utf-8"))
+    curated_sources = json.loads(SOURCES_FILE.read_text(encoding="utf-8-sig"))
     directory_sources = fetch_directory_addons()
     print(f"Importados {len(directory_sources)} addons da API stremio-addons.net")
 
@@ -193,9 +193,10 @@ def main() -> None:
         },
         "sources": results,
     }
-    STATUS_FILE.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
+    STATUS_FILE.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8-sig")
     update_readme(results, now_str)
 
 
 if __name__ == "__main__":
     main()
+
