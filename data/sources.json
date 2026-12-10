@@ -7,7 +7,7 @@
     "admin_rank": 1,
     "admin_badge": "🥇 Top 1 • Favorito do Admin",
     "url": "https://fenixflix.fenixhub.online/manifest.json",
-    "description": "Catálogo e streams dublados e legendados em português."
+    "description": "Catálogo brasileiro completo com filmes, séries, doramas, novelas e animes dublados e legendados em HD/4K sem depender de torrents."
   },
   {
     "id": "froststream",
@@ -16,8 +16,8 @@
     "category": "Destaque PT-BR",
     "admin_rank": 2,
     "admin_badge": "🥈 Top 2 • Escolha do Admin",
-    "url": "https://froststream.up.railway.app/manifest.json",
-    "description": "Filmes, séries e canais ao vivo em PT-BR com carregamento rápido sem torrents."
+    "url": "https://froststream.cloutteam.com/manifest.json",
+    "description": "Filmes, séries e canais ao vivo em PT-BR com múltiplas fontes diretas, reprodução imediata e suporte a Debrid."
   },
   {
     "id": "iracemaflix",
@@ -27,7 +27,32 @@
     "admin_rank": 3,
     "admin_badge": "🥉 Top 3 • Escolha do Admin",
     "url": "https://iracemaflix-addon.eu.cc/manifest.json",
-    "description": "Fontes brasileiras rápidas com suporte a filmes e séries."
+    "description": "Fontes brasileiras rápidas e estáveis focadas em filmes, séries e TV ao vivo em português."
+  },
+  {
+    "id": "torrentio",
+    "name": "Torrentio",
+    "type": "Addon Stremio",
+    "category": "Comunidade Global",
+    "url": "https://torrentio.strem.fun/manifest.json",
+    "configure_url": "https://torrentio.strem.fun/configure",
+    "description": "Principal agregador global de torrents e cache Debrid (Real-Debrid, TorBox, AllDebrid) com suporte a Comando, BluDV, YTS e Nyaa."
+  },
+  {
+    "id": "brazuca-torrents",
+    "name": "Brazuca Torrents",
+    "type": "Addon Stremio",
+    "category": "Destaque PT-BR",
+    "url": "https://94c8cb9f702d-brazuca-torrents.baby-beamup.club/manifest.json",
+    "description": "Indexador brasileiro de torrents dublados e dual áudio (RedeTorrent, Comando, BaixaFilmesHD) compatível com Debrid."
+  },
+  {
+    "id": "nika",
+    "name": "Nika",
+    "type": "Addon Stremio",
+    "category": "Destaque PT-BR",
+    "url": "https://b4b91c1c2864-nika.baby-beamup.club/manifest.json",
+    "description": "Agregador leve focado em animes e lançamentos recentes com carregamento direto."
   },
   {
     "id": "saimuel-nuvio",
@@ -36,7 +61,8 @@
     "category": "Plugins Nuvio / CS",
     "is_plugin_repo": true,
     "url": "https://raw.githubusercontent.com/saimuelbr/saimuel-nuvio-repo/refs/heads/main/manifest.json",
-    "description": "Primeiro repositório brasileiro de provedores nativos para o Nuvio."
+    "description": "Primeiro repositório brasileiro nativo para Nuvio, reunindo provedores dublados como RedeFlix e fontes web em PT-BR.",
+    "quick_summary": "Plugins JS nativos para o Nuvio (RedeFlix e catálogos dublados). Copie o link abaixo, abra Nuvio > Configurações > Plugins e cole em Repositórios."
   },
   {
     "id": "saimuel-cloudstream",
@@ -45,7 +71,8 @@
     "category": "Plugins Nuvio / CS",
     "is_plugin_repo": true,
     "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/refs/heads/main/builds/repo.json",
-    "description": "Repositório brasileiro para CloudStream e Nuvio (NetCine, PobreFlix e mais)."
+    "description": "Repositório brasileiro pionero para CloudStream e Nuvio com scrapers otimizados de NetCine, PobreFlix e canais nacionais.",
+    "quick_summary": "Extensões .cs3 brasileiras (NetCine, PobreFlix e mais). Compatível tanto com CloudStream (Extensões) quanto com versões atuais do Nuvio (Plugins)."
   },
   {
     "id": "liet-nuvio",
@@ -54,7 +81,8 @@
     "category": "Plugins Nuvio / CS",
     "is_plugin_repo": true,
     "url": "https://raw.githubusercontent.com/lawlietbr/liet-nuvio/refs/heads/main/manifest.json",
-    "description": "Repositório brasileiro de plugins para Nuvio (Doramogo, My Wallpaper e fontes BR)."
+    "description": "Coleção nativa para Nuvio focada em doramas asiáticos (Doramogo), séries e fontes leves em português.",
+    "quick_summary": "Provedores nativos em JavaScript para Nuvio com destaque para Doramogo e fontes diretas PT-BR sem anúncios."
   },
   {
     "id": "lietrepo-cs",
@@ -63,7 +91,8 @@
     "category": "Plugins Nuvio / CS",
     "is_plugin_repo": true,
     "url": "https://raw.githubusercontent.com/lawlietbr/lietrepo/main/builds/repo.json",
-    "description": "8 extensões brasileiras para CloudStream e Nuvio (AnimeFire, AniTube, Goyabu, CineAgora)."
+    "description": "Pacote com 8 scrapers brasileiros ativos: AnimeFire, AniTube, Goyabu, DattebayoBR, CineAgora, Doramogo, EmbedTV e MendigoFlix.",
+    "quick_summary": "Um dos repositórios BR mais completos para animes e filmes (AnimeFire, AniTube, Goyabu, CineAgora). Cole em Extensões no CloudStream ou Plugins no Nuvio."
   },
   {
     "id": "cloudbrasil-cs",
@@ -72,7 +101,8 @@
     "category": "Plugins Nuvio / CS",
     "is_plugin_repo": true,
     "url": "https://raw.githubusercontent.com/RamonMods/CloudBrasil/main/builds/repo.json",
-    "description": "Repositório comunitário brasileiro de extensões para CloudStream e Nuvio."
+    "description": "Repositório comunitário brasileiro mantido com extensões atualizadas de filmes, séries e animes dublados para CloudStream e Nuvio.",
+    "quick_summary": "Extensões comunitárias brasileiras prontas para instalar via URL no CloudStream ou na aba Plugins do Nuvio."
   },
   {
     "id": "yoru-nuvio",
@@ -81,22 +111,7 @@
     "category": "Plugins Nuvio / CS",
     "is_plugin_repo": true,
     "url": "https://raw.githubusercontent.com/yoruix/nuvio-providers/refs/heads/main/manifest.json",
-    "description": "Pacote completo de provedores globais de filmes e séries para Nuvio."
-  },
-  {
-    "id": "nika",
-    "name": "Nika",
-    "type": "Addon Stremio",
-    "category": "Destaque PT-BR",
-    "url": "https://b4b91c1c2864-nika.baby-beamup.club/manifest.json",
-    "description": "Agregador focado em animes e lançamentos."
-  },
-  {
-    "id": "brazuca-torrents",
-    "name": "Brazuca Torrents",
-    "type": "Addon Stremio",
-    "category": "Destaque PT-BR",
-    "url": "https://94c8cb9f702d-brazuca-torrents.baby-beamup.club/manifest.json",
-    "description": "Indexador brasileiro de torrents dublados e dual áudio com suporte a Debrid."
+    "description": "Pacote global de provedores de alta velocidade para Nuvio com múltiplos servidores de filmes e séries em 1080p/4K.",
+    "quick_summary": "Repositório internacional de referência para Nuvio com dezenas de fontes rápidas de filmes e séries (ideal para combinar com legendas PT-BR)."
   }
 ]

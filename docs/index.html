@@ -58,7 +58,6 @@
       100% { opacity: 1; transform: translateX(-50%) scale(1.06); }
     }
 
-    /* Floating Rounded Top Menu */
     .top-nav-wrap {
       position: sticky;
       top: 1.15rem;
@@ -191,7 +190,6 @@
       background: rgba(167, 139, 250, 0.25);
     }
 
-    /* Funnel Bar + Discrete Search */
     .controls-top {
       display: flex;
       flex-direction: column;
@@ -263,11 +261,10 @@
       background: var(--surface-active);
     }
 
-    /* Stage Coverflow 3-Card Layout with Luxurious Slow Glide */
     .stage-wrapper {
       position: relative;
       width: 100%;
-      height: 635px;
+      height: 640px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -277,8 +274,8 @@
 
     .stage-card {
       position: absolute;
-      width: 380px;
-      min-height: 605px;
+      width: 382px;
+      min-height: 610px;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 28px;
@@ -322,14 +319,14 @@
     }
 
     .stage-card.pos-left {
-      transform: translateX(-390px) scale(0.84);
+      transform: translateX(-392px) scale(0.84);
       opacity: 0.42;
       z-index: 2;
       cursor: pointer;
     }
 
     .stage-card.pos-right {
-      transform: translateX(390px) scale(0.84);
+      transform: translateX(392px) scale(0.84);
       opacity: 0.42;
       z-index: 2;
       cursor: pointer;
@@ -342,20 +339,19 @@
     }
 
     .stage-card.pos-hidden-left {
-      transform: translateX(-690px) scale(0.7);
+      transform: translateX(-695px) scale(0.7);
       opacity: 0;
       z-index: 1;
       pointer-events: none;
     }
 
     .stage-card.pos-hidden-right {
-      transform: translateX(690px) scale(0.7);
+      transform: translateX(695px) scale(0.7);
       opacity: 0;
       z-index: 1;
       pointer-events: none;
     }
 
-    /* Gold, Silver, Bronze Admin Podium Ribbon */
     .podium-ribbon {
       display: inline-flex;
       align-items: center;
@@ -468,10 +464,10 @@
     .card-desc {
       font-size: 0.78rem;
       color: var(--text-secondary);
-      line-height: 1.42;
+      line-height: 1.44;
       font-weight: 300;
       display: -webkit-box;
-      -webkit-line-clamp: 2;
+      -webkit-line-clamp: 3;
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
@@ -480,7 +476,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 0.35rem;
-      margin-top: 0.8rem;
+      margin-top: 0.75rem;
     }
 
     .feat-chip {
@@ -492,9 +488,8 @@
       border-radius: 6px;
     }
 
-    /* 3 Unique Famous Contents Showcase */
     .samples-block {
-      margin-top: 0.85rem;
+      margin-top: 0.8rem;
       text-align: left;
     }
 
@@ -503,7 +498,7 @@
       text-transform: uppercase;
       letter-spacing: 0.1em;
       color: var(--text-secondary);
-      margin-bottom: 0.45rem;
+      margin-bottom: 0.42rem;
       display: flex;
       justify-content: space-between;
     }
@@ -520,7 +515,7 @@
       overflow: hidden;
       background: #13131a;
       border: 1px solid rgba(255, 255, 255, 0.08);
-      aspect-ratio: 2 / 2.7;
+      aspect-ratio: 2 / 2.65;
       cursor: pointer;
     }
 
@@ -584,15 +579,14 @@
       overflow: hidden;
     }
 
-    /* Quick Description Box for Subtitles & Plugin Repositories */
     .utility-box {
-      margin-top: 0.95rem;
+      margin-top: 0.9rem;
       text-align: left;
       background: rgba(255, 255, 255, 0.025);
       border: 1px solid rgba(255, 255, 255, 0.07);
       border-radius: 16px;
       padding: 1rem;
-      min-height: 148px;
+      min-height: 145px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -608,7 +602,7 @@
     }
 
     .utility-text {
-      font-size: 0.81rem;
+      font-size: 0.8rem;
       color: var(--text-primary);
       line-height: 1.5;
       font-weight: 300;
@@ -621,14 +615,13 @@
       border-top: 1px solid rgba(255, 255, 255, 0.06);
     }
 
-    /* Uptime History Bars + Metrics */
     .uptime-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 0.5rem;
-      margin-top: 0.8rem;
-      padding-top: 0.68rem;
+      margin-top: 0.75rem;
+      padding-top: 0.65rem;
       border-top: 1px solid var(--border);
       font-size: 0.72rem;
       color: var(--text-secondary);
@@ -655,7 +648,7 @@
       display: flex;
       flex-direction: column;
       gap: 0.45rem;
-      margin-top: 0.8rem;
+      margin-top: 0.75rem;
     }
 
     .actions-row {
@@ -667,9 +660,10 @@
       flex: 1;
       text-align: center;
       text-decoration: none;
+      font-family: inherit;
       font-size: 0.78rem;
       font-weight: 500;
-      padding: 0.58rem 0.75rem;
+      padding: 0.58rem 0.65rem;
       border-radius: 12px;
       cursor: pointer;
       border: 1px solid var(--border);
@@ -684,6 +678,18 @@
 
     .btn-primary:hover {
       opacity: 0.88;
+    }
+
+    .btn-web {
+      flex: 0 0 auto;
+      padding: 0.58rem 0.72rem;
+      background: rgba(52, 211, 153, 0.13);
+      color: var(--online);
+      border-color: rgba(52, 211, 153, 0.3);
+    }
+
+    .btn-web:hover {
+      background: rgba(52, 211, 153, 0.22);
     }
 
     .btn-config {
@@ -743,7 +749,41 @@
       text-align: center;
     }
 
-    /* Scroll Reveal Motion for Sections */
+    .toast-bar {
+      position: fixed;
+      bottom: 1.5rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(90px);
+      background: rgba(16, 16, 22, 0.94);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border-active);
+      color: var(--text-primary);
+      padding: 0.75rem 1.2rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.9);
+      z-index: 30;
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.65s var(--ease-luxe), opacity 0.65s var(--ease-luxe);
+    }
+
+    .toast-bar.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .toast-link {
+      color: var(--online);
+      font-weight: 500;
+      text-decoration: underline;
+      white-space: nowrap;
+    }
+
     .reveal-section {
       opacity: 0;
       transform: translateY(28px);
@@ -755,7 +795,6 @@
       transform: translateY(0);
     }
 
-    /* Section Dividers & Headers */
     .section-block {
       margin-top: 4.5rem;
       padding-top: 3.5rem;
@@ -781,7 +820,6 @@
       font-weight: 300;
     }
 
-    /* Downloads Section (Vertical Platform Rows with Badges) */
     .downloads-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -897,41 +935,12 @@
       border: 1px solid transparent;
     }
 
-    .badge-android {
-      background: rgba(52, 211, 153, 0.13);
-      color: #34d399;
-      border-color: rgba(52, 211, 153, 0.28);
-    }
-
-    .badge-tv {
-      background: rgba(167, 139, 250, 0.14);
-      color: #c4b5fd;
-      border-color: rgba(167, 139, 250, 0.3);
-    }
-
-    .badge-win {
-      background: rgba(56, 189, 248, 0.13);
-      color: #38bdf8;
-      border-color: rgba(56, 189, 248, 0.28);
-    }
-
-    .badge-mac {
-      background: rgba(244, 244, 246, 0.12);
-      color: #e4e4e7;
-      border-color: rgba(244, 244, 246, 0.25);
-    }
-
-    .badge-linux {
-      background: rgba(251, 191, 36, 0.13);
-      color: #fbbf24;
-      border-color: rgba(251, 191, 36, 0.28);
-    }
-
-    .badge-ios {
-      background: rgba(244, 114, 182, 0.13);
-      color: #f472b6;
-      border-color: rgba(244, 114, 182, 0.28);
-    }
+    .badge-android { background: rgba(52, 211, 153, 0.13); color: #34d399; border-color: rgba(52, 211, 153, 0.28); }
+    .badge-tv { background: rgba(167, 139, 250, 0.14); color: #c4b5fd; border-color: rgba(167, 139, 250, 0.3); }
+    .badge-win { background: rgba(56, 189, 248, 0.13); color: #38bdf8; border-color: rgba(56, 189, 248, 0.28); }
+    .badge-mac { background: rgba(244, 244, 246, 0.12); color: #e4e4e7; border-color: rgba(244, 244, 246, 0.25); }
+    .badge-linux { background: rgba(251, 191, 36, 0.13); color: #fbbf24; border-color: rgba(251, 191, 36, 0.28); }
+    .badge-ios { background: rgba(244, 114, 182, 0.13); color: #f472b6; border-color: rgba(244, 114, 182, 0.28); }
 
     .dl-btn {
       flex-shrink: 0;
@@ -950,7 +959,6 @@
       transform: scale(1.03);
     }
 
-    /* Beginner Tutorial Section */
     .guide-tabs {
       display: flex;
       justify-content: center;
@@ -1040,7 +1048,6 @@
       font-weight: 500;
     }
 
-    /* Combo BR Modal */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -1105,7 +1112,7 @@
     }
 
     @media (max-width: 900px) {
-      .stage-card { width: 338px; min-height: 585px; }
+      .stage-card { width: 338px; min-height: 590px; }
       .stage-card.pos-left { transform: translateX(-255px) scale(0.8); opacity: 0.28; }
       .stage-card.pos-right { transform: translateX(255px) scale(0.8); opacity: 0.28; }
       .guide-grid { grid-template-columns: 1fr; }
@@ -1162,7 +1169,6 @@
       <button class="arrow-btn" id="next-btn" aria-label="Próximo">&#8594;</button>
     </div>
 
-    <!-- Downloads Section -->
     <section class="section-block reveal-section" id="downloads">
       <div class="section-header">
         <div class="eyebrow">Aplicativos Oficiais</div>
@@ -1171,7 +1177,6 @@
       </div>
 
       <div class="downloads-grid">
-        <!-- Nuvio Vertical Stack -->
         <div class="app-download-panel">
           <div class="app-panel-head">
             <div>
@@ -1228,7 +1233,6 @@
           </div>
         </div>
 
-        <!-- Stremio Vertical Stack -->
         <div class="app-download-panel">
           <div class="app-panel-head">
             <div>
@@ -1296,7 +1300,6 @@
           </div>
         </div>
 
-        <!-- CloudStream Vertical Stack -->
         <div class="app-download-panel">
           <div class="app-panel-head">
             <div>
@@ -1344,7 +1347,6 @@
       </div>
     </section>
 
-    <!-- Beginner Tutorial Section -->
     <section class="section-block reveal-section" id="tutorial">
       <div class="section-header">
         <div class="eyebrow">Guia Rápido para Iniciantes</div>
@@ -1365,6 +1367,11 @@
       </div>
     </section>
   </main>
+
+  <div class="toast-bar" id="toast-bar">
+    <span id="toast-msg">Link copiado!</span>
+    <a id="toast-web-link" class="toast-link" href="https://web.stremio.com/#/addons" target="_blank" rel="noopener">Abrir no Stremio Web &#8599;</a>
+  </div>
 
   <div class="modal-backdrop" id="combo-modal">
     <div class="modal-box">
@@ -1405,18 +1412,18 @@
       stremio: [
         {
           step: "1",
-          title: "Use Configurar ou Instalar Direto",
-          desc: "Para addons personalizáveis, clique em Configurar para escolher idioma Português e qualidade, depois clique em Install dentro da página do addon. Para addons diretos, clique no botão branco Instalar."
+          title: "Instalar no App ou via Stremio Web",
+          desc: "Clique em Instalar (abre o aplicativo Stremio instalado e já copia o link) ou clique em Web para instalar direto pelo navegador em web.stremio.com sem precisar instalar o app no PC."
         },
         {
           step: "2",
-          title: "Método alternativo via Copiar URL",
-          desc: "Caso o navegador não abra o Stremio automaticamente, clique em Copiar URL no card acima (nota: repositórios exclusivos CloudStream funcionam apenas no Nuvio e CloudStream)."
+          title: "Personalize idiomas e qualidade",
+          desc: "Se o card tiver o botão Configurar (como o Torrentio), abra-o antes para filtrar idiomas em Português e conectar sua chave Debrid."
         },
         {
           step: "3",
-          title: "Cole na busca de Addons do Stremio",
-          desc: "Abra o Stremio > ícone de quebra-cabeça (Addons), cole o link copiado na barra de pesquisa superior e pressione Enter para confirmar a instalação."
+          title: "Sincronização automática na nuvem",
+          desc: "Tudo que você instalar no Stremio Web ou celular sincroniza na hora na sua Smart TV ou TV Box logada na mesma conta."
         }
       ],
       cloudstream: [
@@ -1464,7 +1471,7 @@
           configure_url: "",
           logo: "https://fenixflix.fenixhub.online/logo.png",
           url: "https://fenixflix.fenixhub.online/manifest.json",
-          description: "Catálogo e streams dublados e legendados em português."
+          description: "Catálogo brasileiro completo com filmes, séries, doramas e animes dublados e legendados."
         }
       ]
     };
@@ -1475,9 +1482,50 @@
     let searchQuery = "";
     let activeIndex = 0;
     let autoplayTimer = null;
+    let toastTimer = null;
 
     const stage = document.getElementById("stage");
     const slideCounter = document.getElementById("slide-counter");
+    const toastBar = document.getElementById("toast-bar");
+    const toastMsg = document.getElementById("toast-msg");
+    const toastWebLink = document.getElementById("toast-web-link");
+
+    function showToast(message, webInstallUrl) {
+      toastMsg.textContent = message;
+      if (webInstallUrl) {
+        toastWebLink.href = webInstallUrl;
+        toastWebLink.style.display = "inline";
+      } else {
+        toastWebLink.style.display = "none";
+      }
+      toastBar.classList.add("show");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastBar.classList.remove("show"), 5200);
+    }
+
+    function installAddon(event, btn, manifestUrl, name) {
+      event.preventDefault();
+      event.stopPropagation();
+
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(manifestUrl).catch(() => {});
+      }
+
+      const stremioLink = manifestUrl.replace(/^https?:\/\//, "stremio://");
+      const webInstallUrl = `https://web.stremio.com/#/addons?addon=${encodeURIComponent(manifestUrl)}`;
+
+      const original = btn.textContent;
+      btn.textContent = "Abrindo...";
+      setTimeout(() => { btn.textContent = original; }, 1800);
+
+      showToast(`Abrindo ${name} (URL copiada para Nuvio)`, webInstallUrl);
+
+      const iframe = document.createElement("iframe");
+      iframe.style.display = "none";
+      iframe.src = stremioLink;
+      document.body.appendChild(iframe);
+      setTimeout(() => iframe.remove(), 1500);
+    }
 
     function copyUrl(event, btn, url) {
       event.stopPropagation();
@@ -1485,6 +1533,7 @@
       const original = btn.textContent;
       btn.textContent = "Copiado!";
       setTimeout(() => { btn.textContent = original; }, 1600);
+      showToast("URL copiada! Cole no Nuvio, Stremio ou CloudStream.", null);
     }
 
     function getInitials(name) {
@@ -1516,7 +1565,7 @@
       }
 
       stage.innerHTML = filteredSources.map((src, idx) => {
-        const stremioLink = src.url.replace(/^https?:\/\//, "stremio://");
+        const webInstallUrl = `https://web.stremio.com/#/addons?addon=${encodeURIComponent(src.url)}`;
         const latencyText = src.status === "offline" ? "Offline" : `${src.latency_ms} ms`;
         const initials = getInitials(src.name);
 
@@ -1537,7 +1586,7 @@
           ? `<img src="${src.logo}" alt="${src.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" /><span class="artwork-fallback" style="display:none;">${initials}</span>`
           : `<span class="artwork-fallback">${initials}</span>`;
 
-        const featuresHtml = (src.features || ["Streams"])
+        const featuresHtml = (src.features || ["Filmes", "Séries"])
           .map(f => `<span class="feat-chip">${f}</span>`)
           .join("");
 
@@ -1582,13 +1631,17 @@
           ? `<a class="btn btn-config" href="${src.configure_url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Configurar</a>`
           : "";
 
+        const safeName = src.name.replace(/'/g, "\\'");
+
         const primaryActionHtml = src.is_plugin_repo
           ? `<button class="btn btn-primary" onclick="copyUrl(event, this, '${src.url}')">Copiar Repositório</button>`
-          : `<a class="btn btn-primary" href="${stremioLink}" onclick="event.stopPropagation()">Instalar</a>${configBtnHtml}`;
+          : `<button class="btn btn-primary" onclick="installAddon(event, this, '${src.url}', '${safeName}')">Instalar</button>
+             <a class="btn btn-web" href="${webInstallUrl}" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="Instalar no Stremio Web">Web &#8599;</a>
+             ${configBtnHtml}`;
 
         const secondaryActionHtml = src.is_plugin_repo
           ? ""
-          : `<button class="btn btn-ghost" onclick="copyUrl(event, this, '${src.url}')">Copiar URL</button>`;
+          : `<button class="btn btn-ghost" onclick="copyUrl(event, this, '${src.url}')">Copiar URL (Nuvio)</button>`;
 
         return `
           <article class="stage-card ${rankClass}" data-idx="${idx}" data-rank="${rankClass}">
@@ -1688,7 +1741,6 @@
       if (autoplayTimer) clearInterval(autoplayTimer);
     }
 
-    /* Luxurious Inertial Scroll Engine (IT Portfolio Slow Glide) */
     function initInertialScroll() {
       const isTouch = "ontouchstart" in window || navigator.maxTouchPoints > 0;
       let targetY = window.scrollY;
@@ -1743,7 +1795,6 @@
       });
     }
 
-    /* Touch Swipe Support on Carousel */
     let touchStartX = 0;
     stage.addEventListener("touchstart", (e) => {
       touchStartX = e.changedTouches[0].screenX;
@@ -1769,7 +1820,7 @@
     }
 
     function populateComboModal() {
-      const bestOnline = allSources.filter(s => s.status === "online").slice(0, 4);
+      const bestOnline = allSources.filter(s => s.status === "online" && !s.is_plugin_repo).slice(0, 4);
       document.getElementById("combo-list").innerHTML = bestOnline.map(s => `
         <div class="combo-row">
           <div>

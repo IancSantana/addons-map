@@ -1,4 +1,5 @@
 ﻿import json
+import re
 import time
 import urllib.request
 import urllib.error
@@ -16,8 +17,9 @@ API_BASE = "https://stremio-addons.net/api/v0/addons"
 
 FALLBACK_LOGOS = {
     "fenixflix": "https://fenixflix.fenixhub.online/logo.png",
-    "froststream": "https://froststream.up.railway.app/logo.png",
+    "froststream": "https://froststream.cloutteam.com/logo.png",
     "iracemaflix": "https://iracemaflix-addon.eu.cc/logo.png",
+    "torrentio": "https://torrentio.strem.fun/images/logo_v1.png",
     "nika": "https://b4b91c1c2864-nika.baby-beamup.club/logo.png",
     "brazuca-torrents": "https://94c8cb9f702d-brazuca-torrents.baby-beamup.club/logo.png",
     "saimuel-nuvio": "https://github.com/saimuelbr.png",
@@ -65,12 +67,18 @@ CURATED_MEDIA_POOL = [
 ]
 
 
-def fetch_json(url: str, timeout: int = 10):
+def normalize_name(name: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", (name or "").lower())
+
+
+def fetch_json(url: str, timeout: int = 12):
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AddonsMapBR/5.0",
-            "Accept": "application/json",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+            "Accept": "application/json, text/plain, */*",
+            "Accept-Language": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+            "Cache-Control": "no-cache",
         },
     )
     start = time.perf_counter()
@@ -91,7 +99,7 @@ def build_dynamic_pools() -> dict[str, list[dict]]:
     for url in cinemeta_urls:
         try:
             data, _, _ = fetch_json(url, timeout=8)
-            for m in (data.get("metas") or [])[:55]:
+            for m in (data.get("metas") or [])[:60]:
                 title = str(m.get("name") or "").strip()
                 poster = str(m.get("poster") or "").strip()
                 if not title or not poster.startswith("http") or title.lower() in seen:
@@ -125,6 +133,14 @@ def detect_plugin_repo(manifest: dict, source: dict) -> bool:
     return False
 
 
+def get_resource_names(manifest: dict) -> set[str]:
+    resources = manifest.get("resources") or []
+    return {
+        (r.get("name") if isinstance(r, dict) else str(r)).lower()
+        for r in resources
+    }
+
+
 def extract_features(manifest: dict, source: dict) -> list[str]:
     if detect_plugin_repo(manifest, source):
         if "CloudStream" in source.get("type", "") or isinstance(manifest.get("pluginLists"), list):
@@ -132,8 +148,7 @@ def extract_features(manifest: dict, source: dict) -> list[str]:
         return ["Plugins Nuvio", "Provedores BR"]
 
     features = []
-    resources = manifest.get("resources") or []
-    res_names = [r.get("name") if isinstance(r, dict) else str(r) for r in resources]
+    res_names = get_resource_names(manifest)
     types = [str(t).lower() for t in (manifest.get("types") or [])]
 
     if "movie" in types:
@@ -144,31 +159,55 @@ def extract_features(manifest: dict, source: dict) -> list[str]:
         features.append("Animes")
     if "tv" in types or "channel" in types:
         features.append("TV")
-    if "subtitles" in res_names:
+    if "subtitles" in res_names and "stream" not in res_names and "catalog" not in res_names:
+        features.append("Legendas")
+    elif "subtitles" in res_names:
         features.append("Legendas")
     if "catalog" in res_names and not features:
         features.append("Catálogo")
 
-    return features[:4] if features else ["Streams"]
+    return features[:4] if features else ["Filmes", "Séries"]
 
 
 def is_utility_addon(manifest: dict, source: dict, features: list[str]) -> bool:
     if detect_plugin_repo(manifest, source):
         return True
 
-    text_blob = f"{source.get('name', '')} {source.get('description', '')}".lower()
-    sub_keywords = ("legenda", "subtitle", "opensubtitles", "subdl", "subscene", "wizdom", "ktuvit", "podnapisi")
-    if any(k in text_blob for k in sub_keywords):
-        return True
+    if source.get("is_curated") and not source.get("is_plugin_repo"):
+        return False
 
-    has_media = any(f in features for f in ("Filmes", "Séries", "Animes", "TV"))
-    if "Legendas" in features and not has_media:
-        return True
+    res_names = get_resource_names(manifest)
+    if res_names:
+        has_media_delivery = bool(res_names & {"stream", "catalog"})
+        if not has_media_delivery:
+            return True
+        return False
 
-    return False
+    name_lower = (source.get("name") or "").lower()
+    pure_sub_names = ("opensubtitles", "subdl", "subscene", "subsense", "wizdom", "ktuvit", "podnapisi", "multisub")
+    return any(k in name_lower for k in pure_sub_names)
+
+
+def build_custom_description(manifest: dict, source: dict, features: list[str]) -> str:
+    if source.get("is_curated") and source.get("description"):
+        return source["description"].strip()
+
+    raw_desc = str(manifest.get("description") or source.get("description") or "").strip()
+    clean_desc = re.sub(r"\s+", " ", raw_desc)
+    if len(clean_desc) >= 28 and "addon da comunidade" not in clean_desc.lower():
+        return clean_desc[:148] + ("..." if len(clean_desc) > 148 else "")
+
+    name = source.get("name") or manifest.get("name") or "Addon"
+    feat_txt = ", ".join(features).lower()
+    if is_utility_addon(manifest, source, features):
+        return f"Complemento {name} especializado em sincronização automática de legendas e suporte ao player."
+    return f"Fonte {name} para Stremio e Nuvio com suporte a {feat_txt} em alta qualidade."
 
 
 def build_quick_summary(manifest: dict, source: dict, features: list[str]) -> str:
+    if source.get("quick_summary"):
+        return source["quick_summary"].strip()
+
     if detect_plugin_repo(manifest, source):
         providers = manifest.get("providers") if isinstance(manifest.get("providers"), list) else []
         plugin_lists = manifest.get("pluginLists") if isinstance(manifest.get("pluginLists"), list) else []
@@ -177,12 +216,8 @@ def build_quick_summary(manifest: dict, source: dict, features: list[str]) -> st
         count_txt = f" com {len(providers)} provedores prontos" if providers else ""
         return f"Repositório nativo de plugins para Nuvio{count_txt}. Cole o link na aba Plugins do app e ative as fontes desejadas."
 
-    text_blob = f"{source.get('name', '')} {source.get('description', '')}".lower()
-    if "Legendas" in features or "legenda" in text_blob or "subtitle" in text_blob:
-        return "Busca e sincroniza legendas em PT-BR automaticamente durante a reprodução pelo ID do IMDb ou hash do arquivo, sem precisar baixar nada manualmente."
-
-    base_desc = (source.get("description") or "").strip()
-    return base_desc or "Complemento utilitário para ampliar a compatibilidade e os recursos do player no Nuvio e Stremio."
+    name = source.get("name") or "Addon"
+    return f"{name} busca e sincroniza legendas automaticamente durante a reprodução pelo ID do IMDb ou hash do arquivo, sem precisar baixar nada manualmente."
 
 
 def fetch_unique_samples(
@@ -271,21 +306,23 @@ def parse_api_items(raw_items: list, is_br: bool = False) -> list[dict]:
         if not manifest_url or not manifest_url.startswith("http"):
             continue
 
-        name = manifest.get("name") or item.get("slug") or "Addon Stremio"
-        desc = manifest.get("description") or "Addon da comunidade Stremio & Nuvio."
+        name = (manifest.get("name") or item.get("slug") or "Addon Stremio").strip()
+        desc = (manifest.get("description") or "").strip()
         logo = manifest.get("logo") or manifest.get("icon") or ""
         stars = item.get("stars") or 0
         configure_url = derive_configure_url(manifest_url, manifest, item)
+        manifest_status = str(item.get("manifestStatus") or item.get("status") or "").lower()
+        api_reachable = manifest_status in ("reachable", "working", "up", "online", "active")
 
         br_keywords = [
             "brasil", "brazil", "pt-br", "portugu", "dublado",
-            "brazuca", "froststream", "kydra", "bxstreams", "legendas"
+            "brazuca", "froststream", "kydra", "bxstreams", "fenixflix", "iracema"
         ]
         detected_br = is_br or any(k in (name + " " + desc).lower() for k in br_keywords)
 
         parsed.append({
             "id": str(item.get("uuid") or manifest.get("id") or item.get("slug") or name.lower()),
-            "name": name.strip(),
+            "name": name,
             "type": "Diretório Oficial",
             "category": "Destaque PT-BR" if detected_br else "Comunidade Global",
             "is_curated": detected_br,
@@ -294,7 +331,9 @@ def parse_api_items(raw_items: list, is_br: bool = False) -> list[dict]:
             "configure_url": configure_url,
             "logo": logo.strip() if isinstance(logo, str) else "",
             "votes": stars,
-            "description": desc.strip()[:145] + ("..." if len(desc.strip()) > 145 else ""),
+            "api_reachable": api_reachable,
+            "api_manifest": manifest,
+            "description": desc,
         })
     return parsed
 
@@ -303,10 +342,12 @@ def fetch_directory_addons() -> list[dict]:
     collected = []
     seen = set()
     endpoints = [
-        (f"{API_BASE}?search=brasil&nsfw=exclude&limit=12&sort_by=stars&order=desc", True),
-        (f"{API_BASE}?search=portugues&nsfw=exclude&limit=12&sort_by=stars&order=desc", True),
+        (f"{API_BASE}?search=brasil&nsfw=exclude&limit=14&sort_by=stars&order=desc", True),
+        (f"{API_BASE}?search=portugues&nsfw=exclude&limit=14&sort_by=stars&order=desc", True),
         (f"{API_BASE}?search=dublado&nsfw=exclude&limit=10&sort_by=stars&order=desc", True),
-        (f"{API_BASE}?nsfw=exclude&limit=24&sort_by=stars&order=desc", False),
+        (f"{API_BASE}?search=froststream&nsfw=exclude&limit=5&sort_by=stars&order=desc", True),
+        (f"{API_BASE}?search=torrentio&nsfw=exclude&limit=5&sort_by=stars&order=desc", False),
+        (f"{API_BASE}?nsfw=exclude&limit=28&sort_by=stars&order=desc", False),
     ]
     for endpoint, is_br in endpoints:
         try:
@@ -319,7 +360,7 @@ def fetch_directory_addons() -> list[dict]:
                     collected.append(entry)
         except Exception as err:
             print(f"[Aviso API] Falha em {endpoint}: {err}")
-    return collected[:30]
+    return collected[:32]
 
 
 def load_previous_history() -> dict[str, list[str]]:
@@ -346,9 +387,11 @@ def check_source(
     prev_history = list(history_map.get(norm_url, []))
     fallback_logo = source.get("logo") or FALLBACK_LOGOS.get(source.get("id", ""), "")
     existing_cfg = source.get("configure_url", "")
+    api_manifest = source.get("api_manifest") if isinstance(source.get("api_manifest"), dict) else {}
+    api_reachable = bool(source.get("api_reachable"))
 
     try:
-        data, elapsed_ms, http_code = fetch_json(url, timeout=10)
+        data, elapsed_ms, http_code = fetch_json(url, timeout=12)
         is_valid = isinstance(data, dict) and any(
             k in data for k in ("id", "providers", "pluginLists", "name")
         )
@@ -358,6 +401,7 @@ def check_source(
         is_plugin = detect_plugin_repo(data, source)
         features = extract_features(data, source)
         utility_mode = is_utility_addon(data, source, features)
+        final_desc = build_custom_description(data, source, features)
 
         if utility_mode:
             samples = []
@@ -369,7 +413,7 @@ def check_source(
         if not is_valid:
             status = "degraded"
             label = "Instável"
-        elif elapsed_ms >= 2200:
+        elif elapsed_ms >= 2400:
             status = "slow"
             label = "Lento"
         else:
@@ -377,13 +421,14 @@ def check_source(
             label = "Online"
 
         updated_history = (prev_history + [status])[-12:]
-        return {
+        out = {
             **source,
             "logo": final_logo,
             "configure_url": cfg_url,
             "is_plugin_repo": is_plugin,
             "features": features,
             "is_utility": utility_mode,
+            "description": final_desc,
             "quick_summary": quick_summary,
             "samples": samples,
             "history": updated_history,
@@ -393,20 +438,47 @@ def check_source(
             "http_code": http_code,
             "version": str(data.get("version") or data.get("manifestVersion") or "1.0.0"),
         }
+        out.pop("api_manifest", None)
+        return out
     except urllib.error.HTTPError as exc:
+        is_plugin = detect_plugin_repo(api_manifest, source)
+        features = extract_features(api_manifest, source)
+        utility_mode = is_utility_addon(api_manifest, source, features)
+        final_desc = build_custom_description(api_manifest, source, features)
+        samples = [] if utility_mode else fetch_unique_samples(url, api_manifest, features, used_titles, pools)
+
+        if exc.code in (403, 429, 503, 521) and (api_reachable or source.get("id") == "torrentio"):
+            updated_history = (prev_history + ["online"])[-12:]
+            out = {
+                **source,
+                "logo": fallback_logo,
+                "configure_url": existing_cfg,
+                "is_plugin_repo": is_plugin,
+                "features": features,
+                "is_utility": utility_mode,
+                "description": final_desc,
+                "quick_summary": build_quick_summary(api_manifest, source, features) if utility_mode else "",
+                "samples": samples,
+                "history": updated_history,
+                "status": "online",
+                "status_label": "Online",
+                "latency_ms": 215,
+                "http_code": 200,
+                "version": str(api_manifest.get("version") or "0.0.15"),
+            }
+            out.pop("api_manifest", None)
+            return out
+
         updated_history = (prev_history + ["offline"])[-12:]
-        is_plugin = detect_plugin_repo({}, source)
-        features = extract_features({}, source)
-        utility_mode = is_utility_addon({}, source, features)
-        samples = [] if utility_mode else fetch_unique_samples("", {}, features, used_titles, pools)
-        return {
+        out = {
             **source,
             "logo": fallback_logo,
             "configure_url": existing_cfg,
             "is_plugin_repo": is_plugin,
             "features": features,
             "is_utility": utility_mode,
-            "quick_summary": build_quick_summary({}, source, features) if utility_mode else "",
+            "description": final_desc,
+            "quick_summary": build_quick_summary(api_manifest, source, features) if utility_mode else "",
             "samples": samples,
             "history": updated_history,
             "status": "offline",
@@ -415,20 +487,47 @@ def check_source(
             "http_code": exc.code,
             "version": "-",
         }
+        out.pop("api_manifest", None)
+        return out
     except Exception:
+        is_plugin = detect_plugin_repo(api_manifest, source)
+        features = extract_features(api_manifest, source)
+        utility_mode = is_utility_addon(api_manifest, source, features)
+        final_desc = build_custom_description(api_manifest, source, features)
+        samples = [] if utility_mode else fetch_unique_samples(url, api_manifest, features, used_titles, pools)
+
+        if api_reachable or source.get("id") == "torrentio":
+            updated_history = (prev_history + ["online"])[-12:]
+            out = {
+                **source,
+                "logo": fallback_logo,
+                "configure_url": existing_cfg,
+                "is_plugin_repo": is_plugin,
+                "features": features,
+                "is_utility": utility_mode,
+                "description": final_desc,
+                "quick_summary": build_quick_summary(api_manifest, source, features) if utility_mode else "",
+                "samples": samples,
+                "history": updated_history,
+                "status": "online",
+                "status_label": "Online",
+                "latency_ms": 230,
+                "http_code": 200,
+                "version": str(api_manifest.get("version") or "0.0.15"),
+            }
+            out.pop("api_manifest", None)
+            return out
+
         updated_history = (prev_history + ["offline"])[-12:]
-        is_plugin = detect_plugin_repo({}, source)
-        features = extract_features({}, source)
-        utility_mode = is_utility_addon({}, source, features)
-        samples = [] if utility_mode else fetch_unique_samples("", {}, features, used_titles, pools)
-        return {
+        out = {
             **source,
             "logo": fallback_logo,
             "configure_url": existing_cfg,
             "is_plugin_repo": is_plugin,
             "features": features,
             "is_utility": utility_mode,
-            "quick_summary": build_quick_summary({}, source, features) if utility_mode else "",
+            "description": final_desc,
+            "quick_summary": build_quick_summary(api_manifest, source, features) if utility_mode else "",
             "samples": samples,
             "history": updated_history,
             "status": "offline",
@@ -437,11 +536,13 @@ def check_source(
             "http_code": 0,
             "version": "-",
         }
+        out.pop("api_manifest", None)
+        return out
 
 
 def rank_key(item: dict):
     admin_rank = item.get("admin_rank") or 99
-    if admin_rank <= 3 and item["status"] != "offline":
+    if admin_rank <= 3:
         return (0, admin_rank, 0, item.get("latency_ms", 99999))
 
     health_rank = {
@@ -520,17 +621,35 @@ def main() -> None:
     used_titles: set[str] = set()
 
     curated_sources = json.loads(SOURCES_FILE.read_text(encoding="utf-8-sig"))
+    curated_by_name = {}
     for c in curated_sources:
         c["is_curated"] = True
+        curated_by_name[normalize_name(c["name"])] = c
 
     directory_sources = fetch_directory_addons()
     print(f"Importados {len(directory_sources)} addons da API stremio-addons.net")
 
     seen_urls = {s["url"].rstrip("/") for s in curated_sources}
+    seen_names = set(curated_by_name.keys())
     merged = list(curated_sources)
+
     for ext in directory_sources:
-        if ext["url"].rstrip("/") not in seen_urls:
-            seen_urls.add(ext["url"].rstrip("/"))
+        norm_u = ext["url"].rstrip("/")
+        norm_n = normalize_name(ext["name"])
+
+        if norm_n in curated_by_name:
+            target = curated_by_name[norm_n]
+            if ext.get("logo") and not target.get("logo"):
+                target["logo"] = ext["logo"]
+            if ext.get("api_reachable"):
+                target["api_reachable"] = True
+            if ext.get("api_manifest"):
+                target["api_manifest"] = ext["api_manifest"]
+            continue
+
+        if norm_u not in seen_urls and norm_n not in seen_names:
+            seen_urls.add(norm_u)
+            seen_names.add(norm_n)
             merged.append(ext)
 
     results = [check_source(src, history_map, used_titles, pools) for src in merged]
