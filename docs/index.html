@@ -29,14 +29,19 @@
       --ease-velvet: cubic-bezier(0.22, 1, 0.36, 1);
 
       /* Dynamic Intensity Variables controlled by Embelezamento (0..4) */
-      --hover-dur: 1.25s;
-      --hover-scale: 1.022;
+      --hover-dur: 1.1s;
+      --hover-scale: 1.018;
       --hover-text-color: #b8a3f8;
-      --hover-text-glow: 0 0 14px rgba(139, 92, 246, 0.24);
-      --hover-grad: linear-gradient(135deg, rgba(226, 222, 240, 0.22) 0%, rgba(139, 92, 246, 0.3) 38%, #0e0b16 74%, #050507 100%);
-      --hover-btn-shadow: 0 8px 24px rgba(124, 58, 237, 0.16);
-      --edge-mask-opacity: 0.85;
-      --ambient-opacity: 0.8;
+      --hover-text-glow: 0 0 12px rgba(139, 92, 246, 0.22);
+      --spot-radius: 250px;
+      --spot-card-radius: 420px;
+      --spot-alpha-1: 0.22;
+      --spot-alpha-2: 0.13;
+      --spot-card-alpha: 0.14;
+      --spot-border-alpha: 0.34;
+      --hover-btn-shadow: 0 6px 20px rgba(124, 58, 237, 0.14);
+      --edge-mask-opacity: 0.55;
+      --ambient-opacity: 0.65;
     }
 
     * {
@@ -54,27 +59,27 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Subtle Horizon Masks working together with Kinetic Depth Exit */
+    /* Compact Horizon Masks (no heavy blur) */
     .edge-fade-top,
     .edge-fade-bottom {
       position: fixed;
       left: 0;
       right: 0;
-      height: 78px;
+      height: 44px;
       pointer-events: none;
       z-index: 12;
       opacity: var(--edge-mask-opacity);
-      transition: opacity 0.8s var(--ease-velvet);
+      transition: opacity 0.6s var(--ease-velvet);
     }
 
     .edge-fade-top {
       top: 0;
-      background: linear-gradient(to bottom, #000000 10%, rgba(0, 0, 0, 0.55) 55%, rgba(0, 0, 0, 0) 100%);
+      background: linear-gradient(to bottom, rgba(0, 0, 0, 0.88) 0%, rgba(0, 0, 0, 0) 100%);
     }
 
     .edge-fade-bottom {
       bottom: 0;
-      background: linear-gradient(to top, #000000 10%, rgba(0, 0, 0, 0.55) 55%, rgba(0, 0, 0, 0) 100%);
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.88) 0%, rgba(0, 0, 0, 0) 100%);
     }
 
     /* Ambient Glow */
@@ -82,28 +87,64 @@
       position: fixed;
       top: 6%;
       left: 50%;
-      transform: translateX(-50%);
-      width: 780px;
-      height: 480px;
-      background: radial-gradient(circle, rgba(167, 139, 250, 0.085) 0%, rgba(0, 0, 0, 0) 70%);
+      transform: translate3d(-50%, 0, 0);
+      width: 720px;
+      height: 420px;
+      background: radial-gradient(circle, rgba(167, 139, 250, 0.075) 0%, rgba(0, 0, 0, 0) 70%);
       pointer-events: none;
       z-index: 0;
       opacity: var(--ambient-opacity);
-      transition: opacity 0.9s var(--ease-velvet);
+      transition: opacity 0.7s var(--ease-velvet);
     }
 
     body.ambient-active .ambient-glow {
-      animation: breathe 11s ease-in-out infinite alternate;
+      animation: breathe 12s ease-in-out infinite alternate;
     }
 
     @keyframes breathe {
-      0% { transform: translateX(-50%) scale(0.95); }
-      100% { transform: translateX(-50%) scale(1.06); }
+      0% { transform: translate3d(-50%, 0, 0) scale(0.96); }
+      100% { transform: translate3d(-50%, 0, 0) scale(1.04); }
     }
 
-    /* Kinetic Viewport Exit Targets */
+    /* Global Cursor Spotlight Layer for Cards & Panels across ALL pages */
+    .spot-surface {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .spot-surface::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      opacity: 0;
+      z-index: 1;
+      background: radial-gradient(
+        var(--spot-card-radius) circle at var(--mx, 50%) var(--my, 50%),
+        rgba(232, 226, 255, calc(var(--spot-card-alpha) * 0.72)) 0%,
+        rgba(139, 92, 246, var(--spot-card-alpha)) 36%,
+        rgba(88, 28, 135, calc(var(--spot-card-alpha) * 0.45)) 62%,
+        transparent 80%
+      );
+      transition: opacity var(--hover-dur) var(--ease-velvet);
+    }
+
+    body.hover-active .spot-surface:hover::before {
+      opacity: 1;
+    }
+
+    body.hover-active .spot-surface:hover {
+      border-color: rgba(196, 181, 253, var(--spot-border-alpha)) !important;
+    }
+
+    .spot-surface > * {
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Lightweight Viewport Fade & Scale Targets (no blur) */
     .kinetic-item {
-      will-change: transform, opacity, filter;
       transform-origin: center center;
     }
 
@@ -133,28 +174,51 @@
       text-shadow: var(--hover-text-glow);
     }
 
-    /* Uniform Button System + Slow Moody Purple/Black/White Hover Gradient */
+    /* Uniform Button System + Cursor-Tracking Velvet Spotlight */
     .u-btn {
+      position: relative;
+      overflow: hidden;
       background-color: var(--btn-uniform);
-      background-image: linear-gradient(135deg, rgba(255,255,255,0) 0%, rgba(139,92,246,0) 50%, rgba(0,0,0,0) 100%);
       color: var(--text-primary);
       border: 1px solid var(--btn-border);
-      background-size: 240% 240%;
-      background-position: 0% 50%;
       transition:
         background-color var(--hover-dur) var(--ease-velvet),
-        background-position calc(var(--hover-dur) * 1.15) var(--ease-velvet),
         border-color var(--hover-dur) var(--ease-velvet),
         color var(--hover-dur) var(--ease-velvet),
         transform var(--hover-dur) var(--ease-velvet),
         box-shadow var(--hover-dur) var(--ease-velvet);
     }
 
+    .u-btn::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      opacity: 0;
+      z-index: 0;
+      background: radial-gradient(
+        var(--spot-radius) circle at var(--mx, 50%) var(--my, 50%),
+        rgba(244, 240, 255, var(--spot-alpha-1)) 0%,
+        rgba(139, 92, 246, var(--spot-alpha-2)) 42%,
+        rgba(15, 11, 24, 0.42) 75%,
+        transparent 100%
+      );
+      transition: opacity var(--hover-dur) var(--ease-velvet);
+    }
+
+    .u-btn > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    body.hover-active .u-btn:hover::before {
+      opacity: 1;
+    }
+
     body.hover-active .u-btn:hover {
-      background-image: var(--hover-grad);
-      background-position: 100% 50%;
-      color: #f3f0ff;
-      border-color: rgba(196, 181, 253, 0.34);
+      color: #f5f3ff;
+      border-color: rgba(196, 181, 253, var(--spot-border-alpha));
       box-shadow: var(--hover-btn-shadow);
     }
 
@@ -179,9 +243,7 @@
       display: inline-flex;
       align-items: center;
       gap: 0.32rem;
-      background: rgba(12, 12, 16, 0.84);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
+      background: rgba(11, 11, 15, 0.94);
       border: 1px solid rgba(255, 255, 255, 0.11);
       border-radius: 999px;
       padding: 0.38rem 0.48rem;
@@ -239,9 +301,7 @@
       margin-top: 0.65rem;
       width: 100%;
       max-width: 495px;
-      background: rgba(12, 12, 17, 0.95);
-      backdrop-filter: blur(22px);
-      -webkit-backdrop-filter: blur(22px);
+      background: rgba(12, 12, 17, 0.98);
       border: 1px solid rgba(167, 139, 250, 0.3);
       border-radius: 22px;
       padding: 1.3rem;
@@ -253,7 +313,7 @@
 
     .beauty-panel.open {
       display: flex;
-      animation: fadeUp 0.55s var(--ease-velvet) forwards;
+      animation: fadeUp 0.45s var(--ease-velvet) forwards;
     }
 
     .beauty-header {
@@ -313,7 +373,7 @@
       padding: 0.26rem 0.52rem;
       border-radius: 999px;
       cursor: pointer;
-      transition: all 0.45s var(--ease-velvet);
+      transition: all 0.35s var(--ease-velvet);
     }
 
     .lvl-btn:hover {
@@ -340,8 +400,8 @@
       max-width: 680px;
       margin: 0 auto 1.75rem;
       opacity: 0;
-      transform: translateY(18px);
-      animation: fadeUp 1.15s var(--ease-luxe) forwards;
+      transform: translateY(14px);
+      animation: fadeUp 0.9s var(--ease-luxe) forwards;
     }
 
     @keyframes fadeUp {
@@ -441,7 +501,7 @@
       border-radius: 999px;
       outline: none;
       text-align: center;
-      transition: border-color 0.8s var(--ease-velvet), background 0.8s var(--ease-velvet);
+      transition: border-color 0.6s var(--ease-velvet), background 0.6s var(--ease-velvet);
     }
 
     .search-input::placeholder {
@@ -477,17 +537,16 @@
       justify-content: space-between;
       text-align: center;
       transition:
-        transform 1.15s var(--ease-luxe),
-        opacity 1.15s var(--ease-luxe),
-        border-color 1.15s var(--ease-luxe),
-        box-shadow 1.15s var(--ease-luxe),
-        background 1.15s var(--ease-luxe);
-      will-change: transform, opacity;
+        transform 1.05s var(--ease-luxe),
+        opacity 1.05s var(--ease-luxe),
+        border-color 1.05s var(--ease-luxe),
+        box-shadow 1.05s var(--ease-luxe),
+        background 1.05s var(--ease-luxe);
       user-select: none;
     }
 
     body:not(.ambient-active) .stage-card {
-      transition: transform 0.35s ease, opacity 0.35s ease;
+      transition: transform 0.3s ease, opacity 0.3s ease;
     }
 
     .stage-card.pos-center {
@@ -719,15 +778,14 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transition: transform 0.9s var(--ease-velvet);
+      transition: transform 0.8s var(--ease-velvet);
     }
 
     .sample-imdb {
       position: absolute;
       top: 5px;
       right: 5px;
-      background: rgba(0, 0, 0, 0.82);
-      backdrop-filter: blur(6px);
+      background: rgba(0, 0, 0, 0.85);
       color: #fbbf24;
       font-size: 0.64rem;
       font-weight: 600;
@@ -745,7 +803,7 @@
       flex-direction: column;
       justify-content: flex-end;
       opacity: 0;
-      transition: opacity 0.65s var(--ease-velvet);
+      transition: opacity 0.55s var(--ease-velvet);
     }
 
     .sample-item:hover .sample-overlay,
@@ -754,7 +812,7 @@
     }
 
     .sample-item:hover img {
-      transform: scale(1.05);
+      transform: scale(1.04);
     }
 
     .sample-title {
@@ -905,9 +963,8 @@
       position: fixed;
       bottom: 1.5rem;
       left: 50%;
-      transform: translateX(-50%) translateY(90px);
-      background: rgba(16, 16, 22, 0.94);
-      backdrop-filter: blur(16px);
+      transform: translate3d(-50%, 90px, 0);
+      background: rgba(16, 16, 22, 0.96);
       border: 1px solid var(--border-active);
       color: var(--text-primary);
       padding: 0.75rem 1.2rem;
@@ -920,11 +977,11 @@
       z-index: 30;
       opacity: 0;
       pointer-events: none;
-      transition: transform 0.75s var(--ease-velvet), opacity 0.75s var(--ease-velvet);
+      transition: transform 0.6s var(--ease-velvet), opacity 0.6s var(--ease-velvet);
     }
 
     .toast-bar.show {
-      transform: translateX(-50%) translateY(0);
+      transform: translate3d(-50%, 0, 0);
       opacity: 1;
       pointer-events: auto;
     }
@@ -975,11 +1032,13 @@
       display: flex;
       flex-direction: column;
       gap: 1.2rem;
-      transition: border-color 0.9s var(--ease-velvet);
+      transition:
+        border-color var(--hover-dur) var(--ease-velvet),
+        box-shadow var(--hover-dur) var(--ease-velvet);
     }
 
-    .app-download-panel:hover {
-      border-color: rgba(255, 255, 255, 0.16);
+    body.hover-active .app-download-panel:hover {
+      box-shadow: 0 22px 55px rgba(0, 0, 0, 0.9), 0 0 32px rgba(139, 92, 246, 0.14);
     }
 
     .app-panel-head {
@@ -1031,12 +1090,14 @@
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 0.85rem 0.95rem;
-      transition: transform 0.7s var(--ease-velvet), border-color 0.7s var(--ease-velvet), background 0.7s var(--ease-velvet);
+      transition:
+        transform 0.65s var(--ease-velvet),
+        border-color 0.65s var(--ease-velvet),
+        background 0.65s var(--ease-velvet);
     }
 
     .platform-row:hover {
       transform: translateX(4px);
-      border-color: rgba(255, 255, 255, 0.2);
       background: var(--surface-elevated);
     }
 
@@ -1124,11 +1185,13 @@
       border: 1px solid var(--border);
       border-radius: 22px;
       padding: 1.65rem;
-      transition: border-color 0.8s var(--ease-velvet);
+      transition:
+        border-color var(--hover-dur) var(--ease-velvet),
+        box-shadow var(--hover-dur) var(--ease-velvet);
     }
 
-    .guide-card:hover {
-      border-color: rgba(255, 255, 255, 0.16);
+    body.hover-active .guide-card:hover {
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.85), 0 0 28px rgba(139, 92, 246, 0.12);
     }
 
     .step-num {
@@ -1178,8 +1241,7 @@
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.82);
-      backdrop-filter: blur(10px);
+      background: rgba(0, 0, 0, 0.85);
       display: none;
       align-items: center;
       justify-content: center;
@@ -1258,18 +1320,18 @@
   <div class="ambient-glow"></div>
 
   <nav class="top-nav-wrap" aria-label="Navegação Principal">
-    <div class="nav-pill">
+    <div class="nav-pill spot-surface">
       <span class="nav-brand hover-grow">ADDONS MAP</span>
       <a href="#home" class="nav-link u-btn active" data-target="home">Home</a>
       <a href="#downloads" class="nav-link u-btn" data-target="downloads">Downloads</a>
       <a href="#tutorial" class="nav-link u-btn" data-target="tutorial">Tutorial</a>
       <button type="button" class="beauty-btn u-btn" id="toggle-beauty-panel">
         <span>Embelezamento</span>
-        <span class="beauty-state-pill" id="beauty-master-badge">NV 2</span>
+        <span class="beauty-state-pill" id="beauty-master-badge">NV 1</span>
       </button>
     </div>
 
-    <div class="beauty-panel" id="beauty-panel">
+    <div class="beauty-panel spot-surface" id="beauty-panel">
       <div class="beauty-header">
         <div>
           <div class="eyebrow" style="margin-bottom: 0.15rem;">Estúdio Visual</div>
@@ -1277,8 +1339,8 @@
         </div>
         <div class="level-group" id="master-level-group" title="Definir todos os efeitos de uma vez">
           <button type="button" class="lvl-btn" data-master="0">OFF</button>
-          <button type="button" class="lvl-btn" data-master="1">1</button>
-          <button type="button" class="lvl-btn active" data-master="2">2</button>
+          <button type="button" class="lvl-btn active" data-master="1">1</button>
+          <button type="button" class="lvl-btn" data-master="2">2</button>
           <button type="button" class="lvl-btn" data-master="3">3</button>
           <button type="button" class="lvl-btn" data-master="4">4</button>
         </div>
@@ -1286,8 +1348,8 @@
 
       <div class="beauty-row">
         <div class="beauty-row-label">
-          <span>Fade & Recuo Óptico</span>
-          <small>Escala, desfoque e perspectiva ao sair da tela</small>
+          <span>Fade & Escala nas Bordas</span>
+          <small>Suaviza os blocos ao sair do topo ou base sem blur</small>
         </div>
         <div class="level-group" data-fx="fadeExit">
           <button type="button" class="lvl-btn" data-val="0">OFF</button>
@@ -1301,7 +1363,7 @@
       <div class="beauty-row">
         <div class="beauty-row-label">
           <span>Hover Veludo Roxo</span>
-          <small>Transição lenta nos botões e textos com brilho suave</small>
+          <small>Brilho colorido que acompanha o ponteiro em todo o site</small>
         </div>
         <div class="level-group" data-fx="hoverFx">
           <button type="button" class="lvl-btn" data-val="0">OFF</button>
@@ -1315,7 +1377,7 @@
       <div class="beauty-row">
         <div class="beauty-row-label">
           <span>Deslize Inercial</span>
-          <small>Inércia e desaceleração da rolagem (Portfólio TI)</small>
+          <small>Rolagem suave estilo portfólio (0 = nativa instantânea)</small>
         </div>
         <div class="level-group" data-fx="inertial">
           <button type="button" class="lvl-btn" data-val="0">OFF</button>
@@ -1329,7 +1391,7 @@
       <div class="beauty-row">
         <div class="beauty-row-label">
           <span>Atmosfera OLED</span>
-          <small>Luz ambiente roxa e suavidade do carrossel</small>
+          <small>Luz ambiente roxa e transição do carrossel</small>
         </div>
         <div class="level-group" data-fx="ambient">
           <button type="button" class="lvl-btn" data-val="0">OFF</button>
@@ -1346,7 +1408,7 @@
     <header class="kinetic-item">
       <div class="eyebrow hover-grow">Addons Map BR • Stremio API + Nuvio + CloudStream</div>
       <h1 class="hover-grow">Radar & Catálogo Brasileiro</h1>
-      <div class="meta-strip">
+      <div class="meta-strip spot-surface">
         <span class="dot-live"></span>
         <span id="online-count" class="hover-grow">Sincronizando...</span>
         <span>•</span>
@@ -1370,7 +1432,7 @@
 
     <div class="controls-bottom kinetic-item">
       <button class="arrow-btn u-btn" id="prev-btn" aria-label="Anterior">&#8592;</button>
-      <div class="counter-pill hover-grow" id="slide-counter">1 / 1</div>
+      <div class="counter-pill spot-surface hover-grow" id="slide-counter">1 / 1</div>
       <button class="arrow-btn u-btn" id="next-btn" aria-label="Próximo">&#8594;</button>
     </div>
 
@@ -1382,7 +1444,7 @@
       </div>
 
       <div class="downloads-grid">
-        <div class="app-download-panel kinetic-item">
+        <div class="app-download-panel spot-surface kinetic-item">
           <div class="app-panel-head">
             <div>
               <h3 class="hover-grow-left">Nuvio Streaming</h3>
@@ -1392,7 +1454,7 @@
           </div>
 
           <div class="platform-vertical-list">
-            <div class="platform-row">
+            <div class="platform-row spot-surface">
               <div class="platform-info">
                 <div class="platform-title-line">
                   <span class="platform-name hover-grow-left">Android (Celular & Tablet)</span>
@@ -1403,7 +1465,7 @@
               <a class="dl-btn u-btn" href="https://github.com/tapframe/NuvioStreaming/releases/latest" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
 
-            <div class="platform-row">
+            <div class="platform-row spot-surface">
               <div class="platform-info">
                 <div class="platform-title-line">
                   <span class="platform-name hover-grow-left">Smart TV & TV Box</span>
@@ -1414,7 +1476,7 @@
               <a class="dl-btn u-btn" href="https://github.com/tapframe/NuvioStreaming/releases/latest" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
 
-            <div class="platform-row">
+            <div class="platform-row spot-surface">
               <div class="platform-info">
                 <div class="platform-title-line">
                   <span class="platform-name hover-grow-left">Computador (Windows & Linux)</span>
@@ -1425,7 +1487,7 @@
               <a class="dl-btn u-btn" href="https://github.com/tapframe/NuvioStreaming/releases/latest" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
 
-            <div class="platform-row">
+            <div class="platform-row spot-surface">
               <div class="platform-info">
                 <div class="platform-title-line">
                   <span class="platform-name hover-grow-left">iPhone, iPad & Apple TV</span>
@@ -1438,7 +1500,7 @@
           </div>
         </div>
 
-        <div class="app-download-panel kinetic-item">
+        <div class="app-download-panel spot-surface kinetic-item">
           <div class="app-panel-head">
             <div>
               <h3 class="hover-grow-left">Stremio</h3>
@@ -1448,7 +1510,7 @@
           </div>
 
           <div class="platform-vertical-list">
-            <div class="platform-row">
+            <div class="platform-row spot-surface">
               <div class="platform-info">
                 <div class="platform-title-line">
                   <span class="platform-name hover-grow-left">Windows (PC)</span>
@@ -1459,7 +1521,7 @@
               <a class="dl-btn u-btn" href="https://www.stremio.com/downloads" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
 
-            <div class="platform-row">
+            <div class="platform-row spot-surface">
               <div class="platform-info">
                 <div class="platform-title-line">
                   <span class="platform-name hover-grow-left">Android (Celular & TV)</span>
@@ -1470,7 +1532,7 @@
               <a class="dl-btn u-btn" href="https://www.stremio.com/downloads" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
 
-            <div class="platform-row">
+            <div class="platform-row spot-surface">
               <div class="platform-info">
                 <div class="platform-title-line">
                   <span class="platform-name hover-grow-left">macOS (MacBook & iMac)</span>
@@ -1481,7 +1543,7 @@
               <a class="dl-btn u-btn" href="https://www.stremio.com/downloads" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
 
-            <div class="platform-row">
+            <div class="platform-row spot-surface">
               <div class="platform-info">
                 <div class="platform-title-line">
                   <span class="platform-name hover-grow-left">Linux</span>
@@ -1492,7 +1554,7 @@
               <a class="dl-btn u-btn" href="https://www.stremio.com/downloads" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
 
-            <div class="platform-row">
+            <div class="platform-row spot-surface">
               <div class="platform-info">
                 <div class="platform-title-line">
                   <span class="platform-name hover-grow-left">iPhone & iPad (Web)</span>
@@ -1505,7 +1567,7 @@
           </div>
         </div>
 
-        <div class="app-download-panel kinetic-item">
+        <div class="app-download-panel spot-surface kinetic-item">
           <div class="app-panel-head">
             <div>
               <h3 class="hover-grow-left">CloudStream</h3>
@@ -1515,7 +1577,7 @@
           </div>
 
           <div class="platform-vertical-list">
-            <div class="platform-row">
+            <div class="platform-row spot-surface">
               <div class="platform-info">
                 <div class="platform-title-line">
                   <span class="platform-name hover-grow-left">Android (Celular & Tablet)</span>
@@ -1526,7 +1588,7 @@
               <a class="dl-btn u-btn" href="https://github.com/recloudstream/cloudstream/releases" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
 
-            <div class="platform-row">
+            <div class="platform-row spot-surface">
               <div class="platform-info">
                 <div class="platform-title-line">
                   <span class="platform-name hover-grow-left">Android TV & TV Box</span>
@@ -1537,7 +1599,7 @@
               <a class="dl-btn u-btn" href="https://github.com/recloudstream/cloudstream/releases" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
 
-            <div class="platform-row">
+            <div class="platform-row spot-surface">
               <div class="platform-info">
                 <div class="platform-title-line">
                   <span class="platform-name hover-grow-left">Guia & Ecossistema BR</span>
@@ -1567,7 +1629,7 @@
 
       <div class="guide-grid" id="guide-content"></div>
 
-      <div class="guide-tip kinetic-item">
+      <div class="guide-tip spot-surface kinetic-item">
         <span class="hover-grow"><strong>Dica importante para fontes brasileiras:</strong> Se algum addon ou repositório não carregar vídeos na sua rede, ative o DNS privado <strong>1.1.1.1</strong> (Cloudflare) ou <strong>8.8.8.8</strong> (Google) nas configurações de internet do aparelho para evitar bloqueios da operadora.</span>
       </div>
     </section>
@@ -1579,7 +1641,7 @@
   </div>
 
   <div class="modal-backdrop" id="combo-modal">
-    <div class="modal-box">
+    <div class="modal-box spot-surface">
       <div class="modal-header">
         <div>
           <div class="eyebrow" style="margin-bottom: 0.2rem;">Pacote Essencial</div>
@@ -1681,17 +1743,29 @@
       ]
     };
 
+    /* Fast Delegated Pointer-Tracking Spotlight (no elementsFromPoint scan) */
+    function initGlobalPointerSpotlight() {
+      document.addEventListener("pointermove", (e) => {
+        if (fxLevels.hoverFx === 0 || !e.target || !e.target.closest) return;
+        const el = e.target.closest(".u-btn, .spot-surface");
+        if (!el) return;
+        const rect = el.getBoundingClientRect();
+        el.style.setProperty("--mx", `${(e.clientX - rect.left).toFixed(0)}px`);
+        el.style.setProperty("--my", `${(e.clientY - rect.top).toFixed(0)}px`);
+      }, { passive: true });
+    }
+
     /* Default Intensity Levels (0 = OFF, 1..4 = Progressive Degrees) */
     const DEFAULT_LEVELS = {
-      fadeExit: 2,
-      hoverFx: 2,
-      inertial: 2,
-      ambient: 2
+      fadeExit: 1,
+      hoverFx: 1,
+      inertial: 1,
+      ambient: 1
     };
 
     let fxLevels = { ...DEFAULT_LEVELS };
     try {
-      const saved = JSON.parse(localStorage.getItem("addonsmap_fx_levels_v2") || "null");
+      const saved = JSON.parse(localStorage.getItem("addonsmap_fx_levels_v3") || "null");
       if (saved && typeof saved === "object") {
         Object.keys(DEFAULT_LEVELS).forEach(k => {
           const n = Number(saved[k]);
@@ -1703,41 +1777,61 @@
     function applyIntensityStyles() {
       const root = document.documentElement;
 
-      /* 1. Hover Velvet Purple Intensity (0..4) */
+      /* 1. Hover Velvet Purple Spotlight Intensity (0..4) */
       const hLvl = fxLevels.hoverFx;
       document.body.classList.toggle("hover-active", hLvl > 0);
       const hoverPresets = {
-        0: { dur: "0.35s", scale: "1", textColor: "#f5f5f7", textGlow: "none", grad: "none", shadow: "none" },
+        0: { dur: "0.25s", scale: "1", textColor: "#f5f5f7", textGlow: "none", rBtn: "0px", rCard: "0px", a1: "0", a2: "0", aCard: "0", bAlpha: "0.14", shadow: "none" },
         1: {
-          dur: "1.45s",
-          scale: "1.012",
-          textColor: "#b3a2e8",
-          textGlow: "0 0 8px rgba(139, 92, 246, 0.14)",
-          grad: "linear-gradient(135deg, rgba(226, 222, 240, 0.12) 0%, rgba(139, 92, 246, 0.18) 40%, #0d0b14 75%, #060608 100%)",
-          shadow: "0 4px 16px rgba(124, 58, 237, 0.1)"
+          dur: "1.1s",
+          scale: "1.016",
+          textColor: "#b8a3f8",
+          textGlow: "0 0 10px rgba(139, 92, 246, 0.18)",
+          rBtn: "250px",
+          rCard: "420px",
+          a1: "0.20",
+          a2: "0.12",
+          aCard: "0.13",
+          bAlpha: "0.30",
+          shadow: "0 6px 18px rgba(124, 58, 237, 0.13)"
         },
         2: {
           dur: "1.25s",
-          scale: "1.022",
-          textColor: "#b8a3f8",
-          textGlow: "0 0 14px rgba(139, 92, 246, 0.24)",
-          grad: "linear-gradient(135deg, rgba(226, 222, 240, 0.2) 0%, rgba(139, 92, 246, 0.28) 38%, #0e0b16 74%, #050507 100%)",
-          shadow: "0 8px 22px rgba(124, 58, 237, 0.16)"
+          scale: "1.024",
+          textColor: "#c0affc",
+          textGlow: "0 0 15px rgba(139, 92, 246, 0.26)",
+          rBtn: "285px",
+          rCard: "470px",
+          a1: "0.28",
+          a2: "0.17",
+          aCard: "0.18",
+          bAlpha: "0.40",
+          shadow: "0 8px 24px rgba(124, 58, 237, 0.18)"
         },
         3: {
           dur: "1.05s",
-          scale: "1.032",
-          textColor: "#c4b5fd",
+          scale: "1.034",
+          textColor: "#c9bbfd",
           textGlow: "0 0 20px rgba(167, 139, 250, 0.34)",
-          grad: "linear-gradient(135deg, rgba(244, 242, 252, 0.3) 0%, rgba(139, 92, 246, 0.42) 38%, #120d20 74%, #050507 100%)",
-          shadow: "0 10px 28px rgba(139, 92, 246, 0.24)"
+          rBtn: "320px",
+          rCard: "530px",
+          a1: "0.38",
+          a2: "0.23",
+          aCard: "0.24",
+          bAlpha: "0.52",
+          shadow: "0 10px 28px rgba(139, 92, 246, 0.25)"
         },
         4: {
           dur: "0.9s",
           scale: "1.045",
           textColor: "#ddd6fe",
-          textGlow: "0 0 26px rgba(167, 139, 250, 0.46)",
-          grad: "linear-gradient(135deg, rgba(255, 255, 255, 0.44) 0%, rgba(147, 51, 234, 0.56) 36%, #160e29 72%, #040406 100%)",
+          textGlow: "0 0 26px rgba(167, 139, 250, 0.45)",
+          rBtn: "360px",
+          rCard: "600px",
+          a1: "0.48",
+          a2: "0.30",
+          aCard: "0.32",
+          bAlpha: "0.64",
           shadow: "0 12px 34px rgba(147, 51, 234, 0.32)"
         }
       };
@@ -1746,18 +1840,23 @@
       root.style.setProperty("--hover-scale", hp.scale);
       root.style.setProperty("--hover-text-color", hp.textColor);
       root.style.setProperty("--hover-text-glow", hp.textGlow);
-      root.style.setProperty("--hover-grad", hp.grad);
+      root.style.setProperty("--spot-radius", hp.rBtn);
+      root.style.setProperty("--spot-card-radius", hp.rCard);
+      root.style.setProperty("--spot-alpha-1", hp.a1);
+      root.style.setProperty("--spot-alpha-2", hp.a2);
+      root.style.setProperty("--spot-card-alpha", hp.aCard);
+      root.style.setProperty("--spot-border-alpha", hp.bAlpha);
       root.style.setProperty("--hover-btn-shadow", hp.shadow);
 
-      /* 2. Fade & Kinetic Exit Mask Intensity (0..4) */
+      /* 2. Fade & Scale Edge Mask Intensity (0..4) */
       const fLvl = fxLevels.fadeExit;
-      const maskMap = [0, 0.55, 0.82, 0.94, 1];
+      const maskMap = [0, 0.45, 0.68, 0.85, 1.0];
       root.style.setProperty("--edge-mask-opacity", String(maskMap[fLvl]));
 
       /* 3. Ambient OLED Atmosphere (0..4) */
       const aLvl = fxLevels.ambient;
       document.body.classList.toggle("ambient-active", aLvl > 0);
-      const ambMap = [0, 0.45, 0.8, 1.0, 1.25];
+      const ambMap = [0, 0.55, 0.8, 1.05, 1.3];
       root.style.setProperty("--ambient-opacity", String(ambMap[aLvl]));
 
       /* Sync Segmented Buttons */
@@ -1782,7 +1881,7 @@
       });
 
       try {
-        localStorage.setItem("addonsmap_fx_levels_v2", JSON.stringify(fxLevels));
+        localStorage.setItem("addonsmap_fx_levels_v3", JSON.stringify(fxLevels));
       } catch (_) {}
     }
 
@@ -1822,7 +1921,7 @@
       applyIntensityStyles();
     }
 
-    /* Famous Apple / Linear / Awwwards Depth-of-Field Viewport Exit Physics */
+    /* Fast Blur-Free Viewport Edge Fade & Scale */
     function updateViewportExitPhysics() {
       const fLvl = fxLevels.fadeExit;
       const items = document.querySelectorAll(".kinetic-item");
@@ -1832,7 +1931,6 @@
           if (el.dataset.kineticDirty === "1") {
             el.style.opacity = "";
             el.style.transform = "";
-            el.style.filter = "";
             el.dataset.kineticDirty = "0";
           }
         });
@@ -1840,48 +1938,38 @@
       }
 
       const vh = window.innerHeight;
-      const zoneByLevel = [0, 115, 175, 235, 300];
-      const scaleDropByLevel = [0, 0.03, 0.055, 0.085, 0.12];
-      const blurMaxByLevel = [0, 1.8, 3.8, 6.5, 10.0];
-      const tiltMaxByLevel = [0, 2.5, 5.0, 8.0, 11.5];
-
+      const zoneByLevel = [0, 55, 85, 115, 145];
+      const scaleDropByLevel = [0, 0.015, 0.025, 0.038, 0.05];
       const zone = zoneByLevel[fLvl];
       const maxScaleDrop = scaleDropByLevel[fLvl];
-      const maxBlur = blurMaxByLevel[fLvl];
-      const maxTilt = tiltMaxByLevel[fLvl];
 
       items.forEach(el => {
         const rect = el.getBoundingClientRect();
-
-        if (rect.bottom < -40 || rect.top > vh + 40) return;
+        if (rect.bottom < -30 || rect.top > vh + 30) return;
 
         let exitRatio = 0;
-        let edgeDir = 0; /* -1 = top exit, +1 = bottom exit */
+        let edgeDir = 0;
 
         if (rect.top < zone) {
-          exitRatio = Math.min(1, Math.max(0, (zone - rect.top) / (zone + rect.height * 0.45)));
+          exitRatio = Math.min(1, Math.max(0, (zone - rect.top) / (zone + rect.height * 0.35)));
           edgeDir = -1;
         } else if (rect.bottom > vh - zone) {
-          exitRatio = Math.min(1, Math.max(0, (rect.bottom - (vh - zone)) / (zone + rect.height * 0.45)));
+          exitRatio = Math.min(1, Math.max(0, (rect.bottom - (vh - zone)) / (zone + rect.height * 0.35)));
           edgeDir = 1;
         }
 
-        if (exitRatio > 0.004) {
+        if (exitRatio > 0.01) {
           const eased = exitRatio * exitRatio * (3 - 2 * exitRatio);
-          const opacity = Math.max(0.06, 1 - eased * 0.9);
+          const opacity = Math.max(0.18, 1 - eased * 0.78);
           const scale = 1 - eased * maxScaleDrop;
-          const blur = eased * maxBlur;
-          const rotateX = edgeDir * -1 * eased * maxTilt;
-          const shiftY = edgeDir * eased * (8 + fLvl * 3);
+          const shiftY = edgeDir * eased * (4 + fLvl * 1.5);
 
-          el.style.opacity = opacity.toFixed(3);
-          el.style.transform = `perspective(1000px) translate3d(0, ${shiftY.toFixed(1)}px, 0) scale(${scale.toFixed(4)}) rotateX(${rotateX.toFixed(2)}deg)`;
-          el.style.filter = blur > 0.1 ? `blur(${blur.toFixed(2)}px)` : "none";
+          el.style.opacity = opacity.toFixed(2);
+          el.style.transform = `translate3d(0, ${shiftY.toFixed(1)}px, 0) scale(${scale.toFixed(3)})`;
           el.dataset.kineticDirty = "1";
         } else if (el.dataset.kineticDirty === "1") {
           el.style.opacity = "1";
-          el.style.transform = "perspective(1000px) translate3d(0, 0, 0) scale(1) rotateX(0deg)";
-          el.style.filter = "none";
+          el.style.transform = "translate3d(0, 0, 0) scale(1)";
           el.dataset.kineticDirty = "0";
         }
       });
@@ -2055,7 +2143,7 @@
           : `<button class="btn u-btn" onclick="copyUrl(event, this, '${src.url}')">Copiar URL (Nuvio)</button>`;
 
         return `
-          <article class="stage-card ${rankClass}" data-idx="${idx}" data-rank="${rankClass}">
+          <article class="stage-card spot-surface ${rankClass}" data-idx="${idx}" data-rank="${rankClass}">
             <div>
               ${podiumHtml}
               <div class="card-header-badges">
@@ -2115,7 +2203,7 @@
 
       stage.querySelectorAll(".stage-card").forEach((card, idx) => {
         const rankClass = card.dataset.rank || "";
-        card.className = rankClass ? `stage-card ${rankClass}` : "stage-card";
+        card.className = rankClass ? `stage-card spot-surface ${rankClass}` : "stage-card spot-surface";
         if (idx === activeIndex) {
           card.classList.add("pos-center");
         } else if (total > 1 && idx === leftIdx) {
@@ -2156,7 +2244,8 @@
       const isTouch = "ontouchstart" in window || navigator.maxTouchPoints > 0;
       let targetY = window.scrollY;
       let currentY = window.scrollY;
-      const easeByLevel = [1, 0.12, 0.068, 0.044, 0.028];
+      let lastFadeTick = 0;
+      const easeByLevel = [1, 0.14, 0.08, 0.052, 0.034];
 
       function maxScroll() {
         return Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
@@ -2167,27 +2256,30 @@
           if (fxLevels.inertial === 0) return;
           if (document.getElementById("combo-modal").classList.contains("open")) return;
           e.preventDefault();
-          targetY = Math.min(Math.max(0, targetY + e.deltaY * 0.85), maxScroll());
+          targetY = Math.min(Math.max(0, targetY + e.deltaY * 0.92), maxScroll());
         }, { passive: false });
 
         window.addEventListener("scroll", () => {
-          if (fxLevels.inertial === 0 || Math.abs(window.scrollY - currentY) > 4) {
+          if (fxLevels.inertial === 0 || Math.abs(window.scrollY - currentY) > 6) {
             targetY = window.scrollY;
             currentY = window.scrollY;
           }
         }, { passive: true });
       }
 
-      function rafLoop() {
+      function rafLoop(now) {
         const iLvl = fxLevels.inertial;
         if (!isTouch && iLvl > 0) {
           const diff = targetY - currentY;
-          if (Math.abs(diff) > 0.2) {
+          if (Math.abs(diff) > 0.25) {
             currentY += diff * easeByLevel[iLvl];
             window.scrollTo(0, currentY);
           }
         }
-        updateViewportExitPhysics();
+        if (now - lastFadeTick >= 32) {
+          lastFadeTick = now;
+          updateViewportExitPhysics();
+        }
         requestAnimationFrame(rafLoop);
       }
       requestAnimationFrame(rafLoop);
@@ -2229,7 +2321,7 @@
     function renderGuide(tabKey) {
       const steps = GUIDES[tabKey] || GUIDES.nuvio;
       document.getElementById("guide-content").innerHTML = steps.map(item => `
-        <div class="guide-card kinetic-item">
+        <div class="guide-card spot-surface kinetic-item">
           <div class="step-num">${item.step}</div>
           <h3 class="hover-grow-left">${item.title}</h3>
           <p class="hover-grow-left">${item.desc}</p>
@@ -2240,7 +2332,7 @@
     function populateComboModal() {
       const bestOnline = allSources.filter(s => s.status === "online" && !s.is_plugin_repo).slice(0, 4);
       document.getElementById("combo-list").innerHTML = bestOnline.map(s => `
-        <div class="combo-row">
+        <div class="combo-row spot-surface">
           <div>
             <strong class="hover-grow-left" style="display: block;">${s.name}</strong>
             <span style="font-size: 0.72rem; color: var(--text-secondary);">${s.admin_badge || s.category} • ${s.latency_ms} ms</span>
@@ -2289,6 +2381,7 @@
     stage.addEventListener("mouseleave", startAutoplay);
 
     async function init() {
+      initGlobalPointerSpotlight();
       initBeautificationControls();
       renderGuide("nuvio");
       initInertialScroll();
