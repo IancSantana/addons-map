@@ -16,10 +16,16 @@ API_BASE = "https://stremio-addons.net/api/v0/addons"
 
 FALLBACK_LOGOS = {
     "fenixflix": "https://fenixflix.fenixhub.online/logo.png",
+    "froststream": "https://froststream.up.railway.app/logo.png",
     "iracemaflix": "https://iracemaflix-addon.eu.cc/logo.png",
     "nika": "https://b4b91c1c2864-nika.baby-beamup.club/logo.png",
-    "liet-nuvio": "https://raw.githubusercontent.com/lawlietbr/liet-nuvio/main/icon.png",
-    "saimuel-nuvio": "https://raw.githubusercontent.com/Saimuel/nuvio-repo/main/icon.png",
+    "brazuca-torrents": "https://94c8cb9f702d-brazuca-torrents.baby-beamup.club/logo.png",
+    "saimuel-nuvio": "https://github.com/saimuelbr.png",
+    "saimuel-cloudstream": "https://github.com/saimuelbr.png",
+    "liet-nuvio": "https://github.com/lawlietbr.png",
+    "lietrepo-cs": "https://github.com/lawlietbr.png",
+    "cloudbrasil-cs": "https://github.com/RamonMods.png",
+    "yoru-nuvio": "https://github.com/yoruix.png",
 }
 
 CURATED_ANIME_POOL = [
@@ -63,7 +69,7 @@ def fetch_json(url: str, timeout: int = 10):
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AddonsMapBR/4.2",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AddonsMapBR/5.0",
             "Accept": "application/json",
         },
     )
@@ -85,7 +91,7 @@ def build_dynamic_pools() -> dict[str, list[dict]]:
     for url in cinemeta_urls:
         try:
             data, _, _ = fetch_json(url, timeout=8)
-            for m in (data.get("metas") or [])[:45]:
+            for m in (data.get("metas") or [])[:55]:
                 title = str(m.get("name") or "").strip()
                 poster = str(m.get("poster") or "").strip()
                 if not title or not poster.startswith("http") or title.lower() in seen:
@@ -108,8 +114,21 @@ def build_dynamic_pools() -> dict[str, list[dict]]:
     }
 
 
-def extract_features(manifest: dict, source_type: str) -> list[str]:
-    if "Repositório" in source_type or isinstance(manifest.get("providers"), list):
+def detect_plugin_repo(manifest: dict, source: dict) -> bool:
+    if source.get("is_plugin_repo"):
+        return True
+    src_type = source.get("type", "")
+    if "Repositório" in src_type or "CloudStream" in src_type:
+        return True
+    if isinstance(manifest.get("providers"), list) or isinstance(manifest.get("pluginLists"), list):
+        return True
+    return False
+
+
+def extract_features(manifest: dict, source: dict) -> list[str]:
+    if detect_plugin_repo(manifest, source):
+        if "CloudStream" in source.get("type", "") or isinstance(manifest.get("pluginLists"), list):
+            return ["CloudStream", "Nuvio Plugins"]
         return ["Plugins Nuvio", "Provedores BR"]
 
     features = []
@@ -134,8 +153,7 @@ def extract_features(manifest: dict, source_type: str) -> list[str]:
 
 
 def is_utility_addon(manifest: dict, source: dict, features: list[str]) -> bool:
-    src_type = source.get("type", "")
-    if "Repositório" in src_type or isinstance(manifest.get("providers"), list):
+    if detect_plugin_repo(manifest, source):
         return True
 
     text_blob = f"{source.get('name', '')} {source.get('description', '')}".lower()
@@ -151,21 +169,20 @@ def is_utility_addon(manifest: dict, source: dict, features: list[str]) -> bool:
 
 
 def build_quick_summary(manifest: dict, source: dict, features: list[str]) -> str:
-    src_type = source.get("type", "")
-    text_blob = f"{source.get('name', '')} {source.get('description', '')}".lower()
-
-    if "Repositório" in src_type or isinstance(manifest.get("providers"), list):
+    if detect_plugin_repo(manifest, source):
         providers = manifest.get("providers") if isinstance(manifest.get("providers"), list) else []
-        count_txt = f" ({len(providers)} provedores incluídos)" if providers else ""
-        return f"Repositório de plugins nativos para Nuvio{count_txt}. Cole o link na aba Plugins e ative as fontes desejadas."
+        plugin_lists = manifest.get("pluginLists") if isinstance(manifest.get("pluginLists"), list) else []
+        if plugin_lists:
+            return "Repositório CloudStream compatível também com o Nuvio. Copie a URL do repo.json, cole em Extensões (CloudStream) ou Plugins (Nuvio) e instale os scrapers."
+        count_txt = f" com {len(providers)} provedores prontos" if providers else ""
+        return f"Repositório nativo de plugins para Nuvio{count_txt}. Cole o link na aba Plugins do app e ative as fontes desejadas."
 
+    text_blob = f"{source.get('name', '')} {source.get('description', '')}".lower()
     if "Legendas" in features or "legenda" in text_blob or "subtitle" in text_blob:
         return "Busca e sincroniza legendas em PT-BR automaticamente durante a reprodução pelo ID do IMDb ou hash do arquivo, sem precisar baixar nada manualmente."
 
     base_desc = (source.get("description") or "").strip()
-    if base_desc:
-        return base_desc
-    return "Complemento utilitário para ampliar a compatibilidade e os recursos do player no Nuvio e Stremio."
+    return base_desc or "Complemento utilitário para ampliar a compatibilidade e os recursos do player no Nuvio e Stremio."
 
 
 def fetch_unique_samples(
@@ -272,6 +289,7 @@ def parse_api_items(raw_items: list, is_br: bool = False) -> list[dict]:
             "type": "Diretório Oficial",
             "category": "Destaque PT-BR" if detected_br else "Comunidade Global",
             "is_curated": detected_br,
+            "is_plugin_repo": False,
             "url": manifest_url.strip(),
             "configure_url": configure_url,
             "logo": logo.strip() if isinstance(logo, str) else "",
@@ -331,11 +349,14 @@ def check_source(
 
     try:
         data, elapsed_ms, http_code = fetch_json(url, timeout=10)
-        is_valid = isinstance(data, dict) and ("id" in data or "providers" in data or "name" in data)
+        is_valid = isinstance(data, dict) and any(
+            k in data for k in ("id", "providers", "pluginLists", "name")
+        )
         manifest_logo = data.get("logo") or data.get("icon") or ""
         final_logo = manifest_logo if isinstance(manifest_logo, str) and manifest_logo.startswith("http") else fallback_logo
         cfg_url = existing_cfg or derive_configure_url(url, data)
-        features = extract_features(data, source.get("type", ""))
+        is_plugin = detect_plugin_repo(data, source)
+        features = extract_features(data, source)
         utility_mode = is_utility_addon(data, source, features)
 
         if utility_mode:
@@ -360,6 +381,7 @@ def check_source(
             **source,
             "logo": final_logo,
             "configure_url": cfg_url,
+            "is_plugin_repo": is_plugin,
             "features": features,
             "is_utility": utility_mode,
             "quick_summary": quick_summary,
@@ -369,17 +391,19 @@ def check_source(
             "status_label": label,
             "latency_ms": elapsed_ms,
             "http_code": http_code,
-            "version": str(data.get("version", "1.0.0")),
+            "version": str(data.get("version") or data.get("manifestVersion") or "1.0.0"),
         }
     except urllib.error.HTTPError as exc:
         updated_history = (prev_history + ["offline"])[-12:]
-        features = extract_features({}, source.get("type", ""))
+        is_plugin = detect_plugin_repo({}, source)
+        features = extract_features({}, source)
         utility_mode = is_utility_addon({}, source, features)
         samples = [] if utility_mode else fetch_unique_samples("", {}, features, used_titles, pools)
         return {
             **source,
             "logo": fallback_logo,
             "configure_url": existing_cfg,
+            "is_plugin_repo": is_plugin,
             "features": features,
             "is_utility": utility_mode,
             "quick_summary": build_quick_summary({}, source, features) if utility_mode else "",
@@ -393,13 +417,15 @@ def check_source(
         }
     except Exception:
         updated_history = (prev_history + ["offline"])[-12:]
-        features = extract_features({}, source.get("type", ""))
+        is_plugin = detect_plugin_repo({}, source)
+        features = extract_features({}, source)
         utility_mode = is_utility_addon({}, source, features)
         samples = [] if utility_mode else fetch_unique_samples("", {}, features, used_titles, pools)
         return {
             **source,
             "logo": fallback_logo,
             "configure_url": existing_cfg,
+            "is_plugin_repo": is_plugin,
             "features": features,
             "is_utility": utility_mode,
             "quick_summary": build_quick_summary({}, source, features) if utility_mode else "",
@@ -414,12 +440,16 @@ def check_source(
 
 
 def rank_key(item: dict):
+    admin_rank = item.get("admin_rank") or 99
+    if admin_rank <= 3 and item["status"] != "offline":
+        return (0, admin_rank, 0, item.get("latency_ms", 99999))
+
     health_rank = {
-        "online": 0,
-        "slow": 1,
-        "degraded": 2,
-        "offline": 3,
-    }.get(item["status"], 4)
+        "online": 1,
+        "slow": 2,
+        "degraded": 3,
+        "offline": 4,
+    }.get(item["status"], 5)
     curated_boost = 0 if item.get("is_curated") else 1
     votes_score = -(item.get("votes") or 0)
     latency_score = item.get("latency_ms", 99999)
@@ -437,7 +467,7 @@ def update_readme(results: list[dict], updated_at: str, online_count: int, total
         "<div align=\"center\">",
         "",
         "# Addons Map BR",
-        "### Radar em Tempo Real, Catálogo Brasileiro & Guia de Instalação para Nuvio e Stremio",
+        "### Radar em Tempo Real, Catálogo Brasileiro & Guia de Instalação para Nuvio, Stremio e CloudStream",
         "",
         "[![Radar Monitor](https://github.com/IancSantana/addons-map/actions/workflows/monitor.yml/badge.svg)](https://github.com/IancSantana/addons-map/actions/workflows/monitor.yml)",
         "[![GitHub Pages](https://img.shields.io/website?url=https%3A%2F%2Fiancsantana.github.io%2Faddons-map%2F&up_message=online&down_message=offline&label=Dashboard%20OLED&style=flat-square&color=a78bfa)](https://iancsantana.github.io/addons-map/)",
@@ -445,7 +475,7 @@ def update_readme(results: list[dict], updated_at: str, online_count: int, total
         "[![Check Interval](https://img.shields.io/badge/Checagem-A%20cada%2015%20min-0b0b0e?style=flat-square&logo=githubactions&logoColor=a78bfa)](https://github.com/IancSantana/addons-map/actions)",
         "[![Stremio Addons API](https://img.shields.io/badge/API-Stremio%20Addons%20v0-6366f1?style=flat-square)](https://stremio-addons.net)",
         "[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)",
-        "[![Ecossistema](https://img.shields.io/badge/Compat%C3%ADvel-Nuvio%20%7C%20Stremio-34d399?style=flat-square)](https://iancsantana.github.io/addons-map/)",
+        "[![Ecossistema](https://img.shields.io/badge/Compat%C3%ADvel-Nuvio%20%7C%20Stremio%20%7C%20CloudStream-34d399?style=flat-square)](https://iancsantana.github.io/addons-map/)",
         "",
         "**[Acessar o Painel Interativo (Carrossel OLED)](https://iancsantana.github.io/addons-map/)** • **[Downloads Oficiais](https://iancsantana.github.io/addons-map/#downloads)** • **[Guia para Iniciantes](https://iancsantana.github.io/addons-map/#tutorial)**",
         "",
@@ -453,21 +483,22 @@ def update_readme(results: list[dict], updated_at: str, online_count: int, total
         "",
         "---",
         "",
-        "## Status Atual das Fontes (Ordenado por Saúde & Desempenho)",
+        "## Status Atual das Fontes (Ordenado por Saúde & Pódio)",
         "",
         f"> **Última verificação:** `{updated_at}` | **Ativos:** `{online_count}/{total_count}` | **Latência média:** `{avg_latency} ms`",
         "",
-        "| Fonte | Recursos | Status | Latência | Configuração | Manifest |",
+        "| Fonte | Recursos | Status | Latência | Configuração | Manifest / Repo |",
         "| :--- | :--- | :--- | :---: | :---: | :---: |",
     ]
     for item in results:
         badge = badge_map.get(item["status"], "⚪ Desconhecido")
         latency = f"{item['latency_ms']} ms" if item["status"] != "offline" else "—"
         feats = ", ".join(item.get("features") or ["Streams"])
+        podium = f" ({item['admin_badge']})" if item.get("admin_badge") else ""
         cfg_link = f"[Configurar]({item['configure_url']})" if item.get("configure_url") else "Direto"
         manifest_link = f"[JSON]({item['url']})"
         lines.append(
-            f"| **{item['name']}** | {feats} | {badge} | `{latency}` | {cfg_link} | {manifest_link} |"
+            f"| **{item['name']}**{podium} | {feats} | {badge} | `{latency}` | {cfg_link} | {manifest_link} |"
         )
 
     lines.extend([
@@ -476,7 +507,7 @@ def update_readme(results: list[dict], updated_at: str, online_count: int, total
         "",
         "## Créditos & Arquitetura",
         "",
-        "- **Diretório Comunitário:** Dados públicos fornecidos pela API oficial do [Stremio Addons](https://stremio-addons.net).",
+        "- **Diretório Comunitário:** Dados públicos fornecidos pela API oficial do [Stremio Addons](https://stremio-addons.net) e repositórios abertos da comunidade brasileira.",
         "- **Automação & Hospedagem:** 100% *serverless* utilizando **Python 3.12**, **GitHub Actions** e **GitHub Pages**.",
         "",
     ])

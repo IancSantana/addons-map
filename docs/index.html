@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Addons Map BR — Nuvio & Stremio Hub</title>
+  <title>Addons Map BR — Nuvio, Stremio & CloudStream Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -22,17 +22,13 @@
       --online: #34d399;
       --slow: #fbbf24;
       --offline: #f87171;
-      --ease-luxe: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-luxe: cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
     }
 
     body {
@@ -49,12 +45,12 @@
       top: 6%;
       left: 50%;
       transform: translateX(-50%);
-      width: 760px;
-      height: 460px;
+      width: 780px;
+      height: 480px;
       background: radial-gradient(circle, rgba(167, 139, 250, 0.09) 0%, rgba(0, 0, 0, 0) 70%);
       pointer-events: none;
       z-index: 0;
-      animation: breathe 9s ease-in-out infinite alternate;
+      animation: breathe 10s ease-in-out infinite alternate;
     }
 
     @keyframes breathe {
@@ -83,7 +79,7 @@
       border: 1px solid rgba(255, 255, 255, 0.11);
       border-radius: 999px;
       padding: 0.38rem 0.48rem;
-      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.75);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.78);
     }
 
     .nav-brand {
@@ -104,7 +100,7 @@
       font-weight: 400;
       padding: 0.44rem 1rem;
       border-radius: 999px;
-      transition: all 0.45s var(--ease-luxe);
+      transition: all 0.6s var(--ease-luxe);
     }
 
     .nav-link:hover {
@@ -124,16 +120,16 @@
       width: 100%;
       max-width: 1200px;
       margin: 0 auto;
-      padding: 2rem 1.25rem 4.5rem;
+      padding: 2rem 1.25rem 5rem;
     }
 
     header {
       text-align: center;
       max-width: 680px;
-      margin: 0 auto 1.85rem;
+      margin: 0 auto 1.75rem;
       opacity: 0;
-      transform: translateY(14px);
-      animation: fadeUp 1s var(--ease-luxe) forwards;
+      transform: translateY(18px);
+      animation: fadeUp 1.15s var(--ease-luxe) forwards;
     }
 
     @keyframes fadeUp {
@@ -150,7 +146,7 @@
     }
 
     h1 {
-      font-size: clamp(1.75rem, 3.2vw, 2.4rem);
+      font-size: clamp(1.75rem, 3.2vw, 2.45rem);
       font-weight: 500;
       letter-spacing: -0.03em;
       line-height: 1.15;
@@ -188,21 +184,28 @@
       font-size: 0.74rem;
       font-weight: 500;
       cursor: pointer;
-      transition: all 0.4s var(--ease-luxe);
+      transition: all 0.5s var(--ease-luxe);
     }
 
     .combo-trigger:hover {
       background: rgba(167, 139, 250, 0.25);
     }
 
-    /* Funnel Bar (Health Status Only) */
+    /* Funnel Bar + Discrete Search */
+    .controls-top {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.85rem;
+      margin-bottom: 2rem;
+    }
+
     .funnel-bar {
       display: flex;
       justify-content: center;
       align-items: center;
-      gap: 0.55rem;
+      gap: 0.5rem;
       flex-wrap: wrap;
-      margin-bottom: 2rem;
     }
 
     .funnel-btn {
@@ -212,17 +215,17 @@
       background: var(--surface);
       border: 1px solid var(--border);
       color: var(--text-secondary);
-      padding: 0.48rem 1.05rem;
+      padding: 0.46rem 1rem;
       border-radius: 999px;
-      font-size: 0.8rem;
+      font-size: 0.79rem;
       cursor: pointer;
-      transition: all 0.5s var(--ease-luxe);
+      transition: all 0.6s var(--ease-luxe);
     }
 
     .funnel-btn:hover,
     .funnel-btn.active {
       color: var(--text-primary);
-      border-color: rgba(255, 255, 255, 0.26);
+      border-color: rgba(255, 255, 255, 0.28);
       background: var(--surface-active);
     }
 
@@ -232,38 +235,64 @@
       border-radius: 50%;
     }
     .f-online { background: var(--online); }
+    .f-plugin { background: var(--accent); }
     .f-bad { background: var(--slow); }
     .f-offline { background: var(--offline); }
 
-    /* Stage Coverflow 3-Card Layout */
+    .search-input {
+      width: 100%;
+      max-width: 340px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.8rem;
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      outline: none;
+      text-align: center;
+      transition: border-color 0.6s var(--ease-luxe), background 0.6s var(--ease-luxe);
+    }
+
+    .search-input::placeholder {
+      color: var(--text-secondary);
+    }
+
+    .search-input:focus {
+      border-color: var(--border-active);
+      background: var(--surface-active);
+    }
+
+    /* Stage Coverflow 3-Card Layout with Luxurious Slow Glide */
     .stage-wrapper {
       position: relative;
       width: 100%;
-      height: 615px;
+      height: 635px;
       display: flex;
       align-items: center;
       justify-content: center;
       perspective: 1200px;
+      touch-action: pan-y;
     }
 
     .stage-card {
       position: absolute;
-      width: 375px;
-      min-height: 585px;
+      width: 380px;
+      min-height: 605px;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 28px;
-      padding: 1.55rem 1.45rem;
+      padding: 1.5rem 1.45rem;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       text-align: center;
       transition:
-        transform 0.95s var(--ease-luxe),
-        opacity 0.95s var(--ease-luxe),
-        border-color 0.95s var(--ease-luxe),
-        box-shadow 0.95s var(--ease-luxe),
-        background 0.95s var(--ease-luxe);
+        transform 1.15s var(--ease-luxe),
+        opacity 1.15s var(--ease-luxe),
+        border-color 1.15s var(--ease-luxe),
+        box-shadow 1.15s var(--ease-luxe),
+        background 1.15s var(--ease-luxe);
       will-change: transform, opacity;
       user-select: none;
     }
@@ -277,16 +306,31 @@
       box-shadow: 0 30px 75px -15px rgba(0, 0, 0, 0.95), 0 0 42px rgba(167, 139, 250, 0.09);
     }
 
+    .stage-card.pos-center.rank-1 {
+      border-color: rgba(251, 191, 36, 0.55);
+      box-shadow: 0 30px 75px -15px rgba(0, 0, 0, 0.95), 0 0 46px rgba(251, 191, 36, 0.13);
+    }
+
+    .stage-card.pos-center.rank-2 {
+      border-color: rgba(226, 232, 240, 0.45);
+      box-shadow: 0 30px 75px -15px rgba(0, 0, 0, 0.95), 0 0 42px rgba(226, 232, 240, 0.1);
+    }
+
+    .stage-card.pos-center.rank-3 {
+      border-color: rgba(217, 119, 6, 0.48);
+      box-shadow: 0 30px 75px -15px rgba(0, 0, 0, 0.95), 0 0 42px rgba(217, 119, 6, 0.11);
+    }
+
     .stage-card.pos-left {
-      transform: translateX(-385px) scale(0.84);
-      opacity: 0.44;
+      transform: translateX(-390px) scale(0.84);
+      opacity: 0.42;
       z-index: 2;
       cursor: pointer;
     }
 
     .stage-card.pos-right {
-      transform: translateX(385px) scale(0.84);
-      opacity: 0.44;
+      transform: translateX(390px) scale(0.84);
+      opacity: 0.42;
       z-index: 2;
       cursor: pointer;
     }
@@ -298,17 +342,50 @@
     }
 
     .stage-card.pos-hidden-left {
-      transform: translateX(-680px) scale(0.7);
+      transform: translateX(-690px) scale(0.7);
       opacity: 0;
       z-index: 1;
       pointer-events: none;
     }
 
     .stage-card.pos-hidden-right {
-      transform: translateX(680px) scale(0.7);
+      transform: translateX(690px) scale(0.7);
       opacity: 0;
       z-index: 1;
       pointer-events: none;
+    }
+
+    /* Gold, Silver, Bronze Admin Podium Ribbon */
+    .podium-ribbon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+      width: 100%;
+      font-size: 0.71rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      padding: 0.32rem 0.7rem;
+      border-radius: 10px;
+      margin-bottom: 0.7rem;
+    }
+
+    .ribbon-gold {
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.2), rgba(245, 158, 11, 0.08));
+      color: #fcd34d;
+      border: 1px solid rgba(251, 191, 36, 0.42);
+    }
+
+    .ribbon-silver {
+      background: linear-gradient(135deg, rgba(226, 232, 240, 0.18), rgba(148, 163, 184, 0.07));
+      color: #e2e8f0;
+      border: 1px solid rgba(226, 232, 240, 0.36);
+    }
+
+    .ribbon-bronze {
+      background: linear-gradient(135deg, rgba(217, 119, 6, 0.22), rgba(180, 83, 9, 0.08));
+      color: #fdba74;
+      border: 1px solid rgba(217, 119, 6, 0.4);
     }
 
     .card-header-badges {
@@ -353,13 +430,13 @@
       align-items: center;
       gap: 0.95rem;
       text-align: left;
-      margin-top: 1rem;
+      margin-top: 0.9rem;
     }
 
     .artwork-box {
       flex-shrink: 0;
-      width: 64px;
-      height: 64px;
+      width: 62px;
+      height: 62px;
       border-radius: 18px;
       background: #14141b;
       border: 1px solid rgba(255, 255, 255, 0.1);
@@ -376,20 +453,20 @@
     }
 
     .artwork-fallback {
-      font-size: 1.3rem;
+      font-size: 1.28rem;
       font-weight: 600;
       color: var(--accent);
     }
 
     .card-title {
-      font-size: 1.18rem;
+      font-size: 1.16rem;
       font-weight: 500;
       letter-spacing: -0.02em;
       margin-bottom: 0.22rem;
     }
 
     .card-desc {
-      font-size: 0.79rem;
+      font-size: 0.78rem;
       color: var(--text-secondary);
       line-height: 1.42;
       font-weight: 300;
@@ -403,7 +480,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 0.35rem;
-      margin-top: 0.85rem;
+      margin-top: 0.8rem;
     }
 
     .feat-chip {
@@ -417,7 +494,7 @@
 
     /* 3 Unique Famous Contents Showcase */
     .samples-block {
-      margin-top: 0.9rem;
+      margin-top: 0.85rem;
       text-align: left;
     }
 
@@ -443,7 +520,7 @@
       overflow: hidden;
       background: #13131a;
       border: 1px solid rgba(255, 255, 255, 0.08);
-      aspect-ratio: 2 / 2.75;
+      aspect-ratio: 2 / 2.7;
       cursor: pointer;
     }
 
@@ -451,7 +528,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transition: transform 0.6s var(--ease-luxe), filter 0.6s var(--ease-luxe);
+      transition: transform 0.7s var(--ease-luxe);
     }
 
     .sample-imdb {
@@ -477,7 +554,7 @@
       flex-direction: column;
       justify-content: flex-end;
       opacity: 0;
-      transition: opacity 0.4s var(--ease-luxe);
+      transition: opacity 0.5s var(--ease-luxe);
     }
 
     .sample-item:hover .sample-overlay,
@@ -507,19 +584,19 @@
       overflow: hidden;
     }
 
-    /* Quick Description Box for Subtitles & Utility Repositories */
+    /* Quick Description Box for Subtitles & Plugin Repositories */
     .utility-box {
-      margin-top: 1rem;
+      margin-top: 0.95rem;
       text-align: left;
       background: rgba(255, 255, 255, 0.025);
       border: 1px solid rgba(255, 255, 255, 0.07);
       border-radius: 16px;
-      padding: 1.05rem;
-      min-height: 152px;
+      padding: 1rem;
+      min-height: 148px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 0.65rem;
+      gap: 0.6rem;
     }
 
     .utility-tag {
@@ -531,16 +608,16 @@
     }
 
     .utility-text {
-      font-size: 0.82rem;
+      font-size: 0.81rem;
       color: var(--text-primary);
-      line-height: 1.52;
+      line-height: 1.5;
       font-weight: 300;
     }
 
     .utility-hint {
-      font-size: 0.72rem;
+      font-size: 0.71rem;
       color: var(--text-secondary);
-      padding-top: 0.55rem;
+      padding-top: 0.5rem;
       border-top: 1px solid rgba(255, 255, 255, 0.06);
     }
 
@@ -550,8 +627,8 @@
       align-items: center;
       justify-content: space-between;
       gap: 0.5rem;
-      margin-top: 0.85rem;
-      padding-top: 0.7rem;
+      margin-top: 0.8rem;
+      padding-top: 0.68rem;
       border-top: 1px solid var(--border);
       font-size: 0.72rem;
       color: var(--text-secondary);
@@ -578,7 +655,7 @@
       display: flex;
       flex-direction: column;
       gap: 0.45rem;
-      margin-top: 0.85rem;
+      margin-top: 0.8rem;
     }
 
     .actions-row {
@@ -592,11 +669,11 @@
       text-decoration: none;
       font-size: 0.78rem;
       font-weight: 500;
-      padding: 0.6rem 0.75rem;
+      padding: 0.58rem 0.75rem;
       border-radius: 12px;
       cursor: pointer;
       border: 1px solid var(--border);
-      transition: all 0.45s var(--ease-luxe);
+      transition: all 0.5s var(--ease-luxe);
     }
 
     .btn-primary {
@@ -633,7 +710,7 @@
       align-items: center;
       justify-content: center;
       gap: 1.15rem;
-      margin-top: 1.15rem;
+      margin-top: 1.2rem;
     }
 
     .arrow-btn {
@@ -646,7 +723,7 @@
       display: grid;
       place-items: center;
       cursor: pointer;
-      transition: all 0.5s var(--ease-luxe);
+      transition: all 0.55s var(--ease-luxe);
     }
 
     .arrow-btn:hover {
@@ -666,12 +743,23 @@
       text-align: center;
     }
 
+    /* Scroll Reveal Motion for Sections */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 1.1s var(--ease-luxe), transform 1.1s var(--ease-luxe);
+    }
+
+    .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
     /* Section Dividers & Headers */
     .section-block {
       margin-top: 4.5rem;
       padding-top: 3.5rem;
       border-top: 1px solid var(--border);
-      scroll-margin-top: 4.5rem;
     }
 
     .section-header {
@@ -696,51 +784,53 @@
     /* Downloads Section (Vertical Platform Rows with Badges) */
     .downloads-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1.5rem;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.35rem;
     }
 
     .app-download-panel {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 26px;
-      padding: 1.85rem;
+      padding: 1.65rem;
       display: flex;
       flex-direction: column;
-      gap: 1.35rem;
-      transition: border-color 0.6s var(--ease-luxe);
+      gap: 1.2rem;
+      transition: border-color 0.7s var(--ease-luxe), transform 0.7s var(--ease-luxe);
     }
 
     .app-download-panel:hover {
       border-color: rgba(255, 255, 255, 0.16);
+      transform: translateY(-3px);
     }
 
     .app-panel-head {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 1rem;
-      padding-bottom: 1.15rem;
+      gap: 0.75rem;
+      padding-bottom: 1.05rem;
       border-bottom: 1px solid var(--border);
     }
 
     .app-panel-head h3 {
-      font-size: 1.28rem;
+      font-size: 1.2rem;
       font-weight: 500;
       letter-spacing: -0.02em;
       margin-bottom: 0.25rem;
     }
 
     .app-panel-head p {
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       color: var(--text-secondary);
       font-weight: 300;
+      line-height: 1.42;
     }
 
     .app-tag-pill {
-      font-size: 0.7rem;
+      font-size: 0.68rem;
       font-weight: 500;
-      padding: 0.3rem 0.7rem;
+      padding: 0.28rem 0.65rem;
       border-radius: 999px;
       background: var(--accent-soft);
       color: var(--accent);
@@ -751,19 +841,19 @@
     .platform-vertical-list {
       display: flex;
       flex-direction: column;
-      gap: 0.75rem;
+      gap: 0.7rem;
     }
 
     .platform-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 1rem;
+      gap: 0.85rem;
       background: var(--surface-active);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 0.9rem 1.05rem;
-      transition: transform 0.45s var(--ease-luxe), border-color 0.45s var(--ease-luxe), background 0.45s var(--ease-luxe);
+      padding: 0.85rem 0.95rem;
+      transition: transform 0.55s var(--ease-luxe), border-color 0.55s var(--ease-luxe), background 0.55s var(--ease-luxe);
     }
 
     .platform-row:hover {
@@ -775,34 +865,34 @@
     .platform-info {
       display: flex;
       flex-direction: column;
-      gap: 0.35rem;
+      gap: 0.3rem;
     }
 
     .platform-title-line {
       display: flex;
       align-items: center;
-      gap: 0.55rem;
+      gap: 0.45rem;
       flex-wrap: wrap;
     }
 
     .platform-name {
-      font-size: 0.92rem;
+      font-size: 0.88rem;
       font-weight: 500;
       color: var(--text-primary);
     }
 
     .platform-sub {
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       color: var(--text-secondary);
       font-weight: 300;
     }
 
     .plat-badge {
-      font-size: 0.64rem;
+      font-size: 0.61rem;
       font-weight: 600;
       letter-spacing: 0.06em;
       text-transform: uppercase;
-      padding: 0.2rem 0.55rem;
+      padding: 0.18rem 0.5rem;
       border-radius: 6px;
       border: 1px solid transparent;
     }
@@ -846,13 +936,13 @@
     .dl-btn {
       flex-shrink: 0;
       text-decoration: none;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 500;
       color: #000000;
       background: var(--text-primary);
-      padding: 0.52rem 0.95rem;
+      padding: 0.48rem 0.85rem;
       border-radius: 10px;
-      transition: opacity 0.35s var(--ease-luxe), transform 0.35s var(--ease-luxe);
+      transition: opacity 0.4s var(--ease-luxe), transform 0.4s var(--ease-luxe);
     }
 
     .dl-btn:hover {
@@ -877,7 +967,7 @@
       border-radius: 999px;
       font-size: 0.82rem;
       cursor: pointer;
-      transition: all 0.5s var(--ease-luxe);
+      transition: all 0.55s var(--ease-luxe);
     }
 
     .guide-tab.active {
@@ -898,7 +988,7 @@
       border: 1px solid var(--border);
       border-radius: 22px;
       padding: 1.65rem;
-      transition: transform 0.6s var(--ease-luxe), border-color 0.6s var(--ease-luxe);
+      transition: transform 0.7s var(--ease-luxe), border-color 0.7s var(--ease-luxe);
     }
 
     .guide-card:hover {
@@ -1010,11 +1100,15 @@
       font-size: 0.83rem;
     }
 
+    @media (max-width: 1040px) {
+      .downloads-grid { grid-template-columns: 1fr; }
+    }
+
     @media (max-width: 900px) {
-      .stage-card { width: 335px; min-height: 565px; }
-      .stage-card.pos-left { transform: translateX(-250px) scale(0.8); opacity: 0.28; }
-      .stage-card.pos-right { transform: translateX(250px) scale(0.8); opacity: 0.28; }
-      .guide-grid, .downloads-grid { grid-template-columns: 1fr; }
+      .stage-card { width: 338px; min-height: 585px; }
+      .stage-card.pos-left { transform: translateX(-255px) scale(0.8); opacity: 0.28; }
+      .stage-card.pos-right { transform: translateX(255px) scale(0.8); opacity: 0.28; }
+      .guide-grid { grid-template-columns: 1fr; }
     }
 
     @media (max-width: 560px) {
@@ -1030,15 +1124,15 @@
   <nav class="top-nav-wrap" aria-label="Navegação Principal">
     <div class="nav-pill">
       <span class="nav-brand">ADDONS MAP</span>
-      <a href="#home" class="nav-link active" data-nav="home">Home</a>
-      <a href="#downloads" class="nav-link" data-nav="downloads">Downloads</a>
-      <a href="#tutorial" class="nav-link" data-nav="tutorial">Tutorial</a>
+      <a href="#home" class="nav-link active" data-target="home">Home</a>
+      <a href="#downloads" class="nav-link" data-target="downloads">Downloads</a>
+      <a href="#tutorial" class="nav-link" data-target="tutorial">Tutorial</a>
     </div>
   </nav>
 
   <main class="container">
     <header>
-      <div class="eyebrow">Addons Map BR • Stremio API + Nuvio</div>
+      <div class="eyebrow">Addons Map BR • Stremio API + Nuvio + CloudStream</div>
       <h1>Radar & Catálogo Brasileiro</h1>
       <div class="meta-strip">
         <span class="dot-live"></span>
@@ -1049,11 +1143,15 @@
       </div>
     </header>
 
-    <div class="funnel-bar">
-      <button class="funnel-btn active" data-status="all">Todos (<span id="cnt-all">0</span>)</button>
-      <button class="funnel-btn" data-status="online"><span class="f-dot f-online"></span>Online (<span id="cnt-online">0</span>)</button>
-      <button class="funnel-btn" data-status="bad"><span class="f-dot f-bad"></span>Ruim / Lento (<span id="cnt-bad">0</span>)</button>
-      <button class="funnel-btn" data-status="offline"><span class="f-dot f-offline"></span>Offline (<span id="cnt-offline">0</span>)</button>
+    <div class="controls-top">
+      <div class="funnel-bar">
+        <button class="funnel-btn active" data-filter="all">Todos (<span id="cnt-all">0</span>)</button>
+        <button class="funnel-btn" data-filter="online"><span class="f-dot f-online"></span>Online (<span id="cnt-online">0</span>)</button>
+        <button class="funnel-btn" data-filter="plugins"><span class="f-dot f-plugin"></span>Plugins Nuvio / CS (<span id="cnt-plugins">0</span>)</button>
+        <button class="funnel-btn" data-filter="bad"><span class="f-dot f-bad"></span>Ruim / Lento (<span id="cnt-bad">0</span>)</button>
+        <button class="funnel-btn" data-filter="offline"><span class="f-dot f-offline"></span>Offline (<span id="cnt-offline">0</span>)</button>
+      </div>
+      <input type="search" class="search-input" id="search-box" placeholder="Buscar addon, plugin ou recurso..." autocomplete="off" />
     </div>
 
     <section class="stage-wrapper" id="stage"></section>
@@ -1065,10 +1163,10 @@
     </div>
 
     <!-- Downloads Section -->
-    <section class="section-block" id="downloads">
+    <section class="section-block reveal-section" id="downloads">
       <div class="section-header">
         <div class="eyebrow">Aplicativos Oficiais</div>
-        <h2>Baixar Nuvio & Stremio</h2>
+        <h2>Baixar Nuvio, Stremio & CloudStream</h2>
         <p>Escolha sua plataforma abaixo para baixar o player oficial no celular, TV ou computador.</p>
       </div>
 
@@ -1078,7 +1176,7 @@
           <div class="app-panel-head">
             <div>
               <h3>Nuvio Streaming</h3>
-              <p>Interface moderna com suporte nativo a addons Stremio e repositórios de plugins.</p>
+              <p>Interface moderna com suporte nativo a addons Stremio, plugins JS e repositórios CloudStream.</p>
             </div>
             <span class="app-tag-pill">Open Source</span>
           </div>
@@ -1135,7 +1233,7 @@
           <div class="app-panel-head">
             <div>
               <h3>Stremio</h3>
-              <p>Plataforma multiplataforma com sincronização automática de conta e addons.</p>
+              <p>Plataforma multiplataforma com sincronização automática de conta e addons na nuvem.</p>
             </div>
             <span class="app-tag-pill">Oficial</span>
           </div>
@@ -1155,7 +1253,7 @@
             <div class="platform-row">
               <div class="platform-info">
                 <div class="platform-title-line">
-                  <span class="platform-name">Android (Celular & Android TV)</span>
+                  <span class="platform-name">Android (Celular & TV)</span>
                   <span class="plat-badge badge-android">Android / TV</span>
                 </div>
                 <span class="platform-sub">Google Play Store ou APK direto do site oficial</span>
@@ -1188,7 +1286,7 @@
             <div class="platform-row">
               <div class="platform-info">
                 <div class="platform-title-line">
-                  <span class="platform-name">iPhone & iPad (Sem Jailbreak)</span>
+                  <span class="platform-name">iPhone & iPad (Web)</span>
                   <span class="plat-badge badge-ios">iOS / Web</span>
                 </div>
                 <span class="platform-sub">Acesso via Safari (Adicionar à Tela de Início)</span>
@@ -1197,26 +1295,73 @@
             </div>
           </div>
         </div>
+
+        <!-- CloudStream Vertical Stack -->
+        <div class="app-download-panel">
+          <div class="app-panel-head">
+            <div>
+              <h3>CloudStream</h3>
+              <p>Player Android open-source focado em extensões Kotlin (.cs3) brasileiras e sem anúncios.</p>
+            </div>
+            <span class="app-tag-pill">Android / TV</span>
+          </div>
+
+          <div class="platform-vertical-list">
+            <div class="platform-row">
+              <div class="platform-info">
+                <div class="platform-title-line">
+                  <span class="platform-name">Android (Celular & Tablet)</span>
+                  <span class="plat-badge badge-android">Android APK</span>
+                </div>
+                <span class="platform-sub">Versão Stable ou Pre-release oficial</span>
+              </div>
+              <a class="dl-btn" href="https://github.com/recloudstream/cloudstream/releases" target="_blank" rel="noopener">Baixar &#8599;</a>
+            </div>
+
+            <div class="platform-row">
+              <div class="platform-info">
+                <div class="platform-title-line">
+                  <span class="platform-name">Android TV & TV Box</span>
+                  <span class="plat-badge badge-tv">Android TV</span>
+                </div>
+                <span class="platform-sub">Compatível com layout de TV e controle remoto</span>
+              </div>
+              <a class="dl-btn" href="https://github.com/recloudstream/cloudstream/releases" target="_blank" rel="noopener">Baixar &#8599;</a>
+            </div>
+
+            <div class="platform-row">
+              <div class="platform-info">
+                <div class="platform-title-line">
+                  <span class="platform-name">Guia & Ecossistema BR</span>
+                  <span class="plat-badge badge-linux">Docs PT-BR</span>
+                </div>
+                <span class="platform-sub">Repositório comunitário brasileiro com instruções</span>
+              </div>
+              <a class="dl-btn" href="https://github.com/RamonMods/CloudStream" target="_blank" rel="noopener">Abrir &#8599;</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- Beginner Tutorial Section -->
-    <section class="section-block" id="tutorial">
+    <section class="section-block reveal-section" id="tutorial">
       <div class="section-header">
         <div class="eyebrow">Guia Rápido para Iniciantes</div>
-        <h2>Como Configurar e Instalar no Nuvio & Stremio</h2>
-        <p>Siga os 3 passos abaixo para adicionar qualquer fonte do carrossel no seu aplicativo.</p>
+        <h2>Como Configurar e Instalar nos Aplicativos</h2>
+        <p>Siga os 3 passos abaixo para adicionar qualquer fonte ou repositório do carrossel.</p>
       </div>
 
       <div class="guide-tabs">
-        <button class="guide-tab active" data-guide="nuvio">Instalar no Nuvio (Celular, TV ou PC)</button>
-        <button class="guide-tab" data-guide="stremio">Instalar no Stremio</button>
+        <button class="guide-tab active" data-guide="nuvio">Nuvio (Addons & Plugins)</button>
+        <button class="guide-tab" data-guide="stremio">Stremio</button>
+        <button class="guide-tab" data-guide="cloudstream">CloudStream (Extensões BR)</button>
       </div>
 
       <div class="guide-grid" id="guide-content"></div>
 
       <div class="guide-tip">
-        <strong>Dica importante para fontes brasileiras:</strong> Se algum addon ou repositório do Nuvio não carregar vídeos na sua rede, ative o DNS privado <strong>1.1.1.1</strong> (Cloudflare) ou <strong>8.8.8.8</strong> (Google) nas configurações de internet do aparelho para evitar bloqueios da operadora.
+        <strong>Dica importante para fontes brasileiras:</strong> Se algum addon ou repositório não carregar vídeos na sua rede, ative o DNS privado <strong>1.1.1.1</strong> (Cloudflare) ou <strong>8.8.8.8</strong> (Google) nas configurações de internet do aparelho para evitar bloqueios da operadora.
       </div>
     </section>
   </main>
@@ -1231,7 +1376,7 @@
         <button class="modal-close" id="close-combo-btn">&times;</button>
       </div>
       <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.5;">
-        Selecionamos automaticamente as melhores fontes brasileiras e globais que estão 100% online neste momento:
+        Selecionamos automaticamente o Pódio e as melhores fontes online neste momento:
       </p>
       <div class="combo-list" id="combo-list"></div>
       <button class="btn btn-primary" style="width: 100%;" id="copy-all-combo">Copiar Todos os Links de Uma Vez</button>
@@ -1248,13 +1393,13 @@
         },
         {
           step: "2",
-          title: "Copie a URL do Manifest",
-          desc: "Clique em Copiar URL no card desejado (ou copie o link gerado após configurar). O endereço sempre termina em /manifest.json."
+          title: "Copie a URL do Manifest ou Repo",
+          desc: "Clique em Copiar URL no card desejado. Addons terminam em /manifest.json e repositórios CloudStream terminam em /repo.json."
         },
         {
           step: "3",
           title: "Cole em Addons ou Plugins no Nuvio",
-          desc: "Abra o Nuvio > Configurações. Se for um Addon Stremio, cole na aba Addons. Se for um Repositório Nuvio (como o Liet Nuvio), cole na aba Plugins > Adicionar Repositório e ative os provedores."
+          desc: "Abra o Nuvio > Configurações. Se for Addon Stremio, cole na aba Addons. Se for Repositório (Saimuel, Liet Nuvio, Lietrepo), cole na aba Plugins > Adicionar Repositório e ative os provedores."
         }
       ],
       stremio: [
@@ -1266,12 +1411,29 @@
         {
           step: "2",
           title: "Método alternativo via Copiar URL",
-          desc: "Caso o navegador não abra o Stremio automaticamente, clique em Copiar URL no card acima."
+          desc: "Caso o navegador não abra o Stremio automaticamente, clique em Copiar URL no card acima (nota: repositórios exclusivos CloudStream funcionam apenas no Nuvio e CloudStream)."
         },
         {
           step: "3",
           title: "Cole na busca de Addons do Stremio",
           desc: "Abra o Stremio > ícone de quebra-cabeça (Addons), cole o link copiado na barra de pesquisa superior e pressione Enter para confirmar a instalação."
+        }
+      ],
+      cloudstream: [
+        {
+          step: "1",
+          title: "Copie um Repositório da aba Plugins",
+          desc: "Clique na aba Plugins Nuvio / CS acima e copie a URL de um repositório CloudStream brasileiro (como Saimuel CloudStream, Lietrepo ou CloudBrasil)."
+        },
+        {
+          step: "2",
+          title: "Abra Extensões no CloudStream",
+          desc: "No aplicativo CloudStream (Android ou TV), vá em Configurações (engrenagem) > Extensões > Adicionar Repositório."
+        },
+        {
+          step: "3",
+          title: "Cole a URL e baixe os provedores",
+          desc: "Cole o link copiado, dê um nome (ex: Saimuel BR), salve e clique em Baixar nos scrapers desejados (AnimeFire, Goyabu, NetCine, etc.)."
         }
       ]
     };
@@ -1284,11 +1446,14 @@
           name: "FenixFlix",
           type: "Addon Stremio",
           category: "Destaque PT-BR",
+          admin_rank: 1,
+          admin_badge: "🥇 Top 1 • Favorito do Admin",
           status: "online",
           status_label: "Online",
           latency_ms: 210,
           features: ["Filmes", "Séries"],
           is_utility: false,
+          is_plugin_repo: false,
           quick_summary: "",
           history: ["online", "online", "online", "online"],
           samples: [
@@ -1306,7 +1471,8 @@
 
     let allSources = [];
     let filteredSources = [];
-    let activeStatus = "all";
+    let activeFilter = "all";
+    let searchQuery = "";
     let activeIndex = 0;
     let autoplayTimer = null;
 
@@ -1325,12 +1491,18 @@
       return (name || "AD").slice(0, 2).toUpperCase();
     }
 
-    function applyStatusFunnel() {
+    function applyFilters() {
+      const q = searchQuery.trim().toLowerCase();
       filteredSources = allSources.filter(src => {
-        if (activeStatus === "all") return true;
-        if (activeStatus === "online") return src.status === "online";
-        if (activeStatus === "bad") return src.status === "slow" || src.status === "degraded";
-        if (activeStatus === "offline") return src.status === "offline";
+        if (activeFilter === "online" && src.status !== "online") return false;
+        if (activeFilter === "plugins" && !src.is_plugin_repo) return false;
+        if (activeFilter === "bad" && src.status !== "slow" && src.status !== "degraded") return false;
+        if (activeFilter === "offline" && src.status !== "offline") return false;
+
+        if (q) {
+          const hay = `${src.name} ${src.description} ${src.category} ${(src.features || []).join(" ")}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
         return true;
       });
       buildStage();
@@ -1338,7 +1510,7 @@
 
     function buildStage() {
       if (!filteredSources.length) {
-        stage.innerHTML = `<div style="color: var(--text-secondary); font-size: 0.92rem;">Nenhuma fonte neste estado no momento.</div>`;
+        stage.innerHTML = `<div style="color: var(--text-secondary); font-size: 0.92rem;">Nenhuma fonte encontrada neste filtro.</div>`;
         slideCounter.textContent = "0 / 0";
         return;
       }
@@ -1347,6 +1519,19 @@
         const stremioLink = src.url.replace(/^https?:\/\//, "stremio://");
         const latencyText = src.status === "offline" ? "Offline" : `${src.latency_ms} ms`;
         const initials = getInitials(src.name);
+
+        let podiumHtml = "";
+        let rankClass = "";
+        if (src.admin_rank === 1) {
+          rankClass = "rank-1";
+          podiumHtml = `<div class="podium-ribbon ribbon-gold">${src.admin_badge || "🥇 Top 1 • Favorito do Admin"}</div>`;
+        } else if (src.admin_rank === 2) {
+          rankClass = "rank-2";
+          podiumHtml = `<div class="podium-ribbon ribbon-silver">${src.admin_badge || "🥈 Top 2 • Escolha do Admin"}</div>`;
+        } else if (src.admin_rank === 3) {
+          rankClass = "rank-3";
+          podiumHtml = `<div class="podium-ribbon ribbon-bronze">${src.admin_badge || "🥉 Top 3 • Escolha do Admin"}</div>`;
+        }
 
         const logoHtml = src.logo
           ? `<img src="${src.logo}" alt="${src.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" /><span class="artwork-fallback" style="display:none;">${initials}</span>`
@@ -1383,9 +1568,9 @@
             <div class="utility-box">
               <div>
                 <div class="utility-tag">Resumo Rápido</div>
-                <p class="utility-text" style="margin-top: 0.45rem;">${src.quick_summary || src.description}</p>
+                <p class="utility-text" style="margin-top: 0.4rem;">${src.quick_summary || src.description}</p>
               </div>
-              <div class="utility-hint">Ativado automaticamente no player após instalar o manifesto.</div>
+              <div class="utility-hint">${src.is_plugin_repo ? "Compatível com Nuvio (Plugins) e CloudStream." : "Ativado automaticamente no player após instalar."}</div>
             </div>
           `;
 
@@ -1397,9 +1582,18 @@
           ? `<a class="btn btn-config" href="${src.configure_url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Configurar</a>`
           : "";
 
+        const primaryActionHtml = src.is_plugin_repo
+          ? `<button class="btn btn-primary" onclick="copyUrl(event, this, '${src.url}')">Copiar Repositório</button>`
+          : `<a class="btn btn-primary" href="${stremioLink}" onclick="event.stopPropagation()">Instalar</a>${configBtnHtml}`;
+
+        const secondaryActionHtml = src.is_plugin_repo
+          ? ""
+          : `<button class="btn btn-ghost" onclick="copyUrl(event, this, '${src.url}')">Copiar URL</button>`;
+
         return `
-          <article class="stage-card" data-idx="${idx}">
+          <article class="stage-card ${rankClass}" data-idx="${idx}" data-rank="${rankClass}">
             <div>
+              ${podiumHtml}
               <div class="card-header-badges">
                 <span class="pill-origin">${src.category || src.type}</span>
                 <span class="status-badge status-${src.status}">
@@ -1426,11 +1620,8 @@
                 <div class="uptime-bars" title="Histórico recente de disponibilidade">${barsHtml}</div>
               </div>
               <div class="card-actions">
-                <div class="actions-row">
-                  <a class="btn btn-primary" href="${stremioLink}" onclick="event.stopPropagation()">Instalar</a>
-                  ${configBtnHtml}
-                </div>
-                <button class="btn btn-ghost" onclick="copyUrl(event, this, '${src.url}')">Copiar URL</button>
+                <div class="actions-row">${primaryActionHtml}</div>
+                ${secondaryActionHtml}
               </div>
             </div>
           </article>
@@ -1459,7 +1650,8 @@
       const rightIdx = (activeIndex + 1) % total;
 
       stage.querySelectorAll(".stage-card").forEach((card, idx) => {
-        card.className = "stage-card";
+        const rankClass = card.dataset.rank || "";
+        card.className = rankClass ? `stage-card ${rankClass}` : "stage-card";
         if (idx === activeIndex) {
           card.classList.add("pos-center");
         } else if (total > 1 && idx === leftIdx) {
@@ -1489,12 +1681,81 @@
 
     function startAutoplay() {
       stopAutoplay();
-      autoplayTimer = setInterval(stepNext, 6500);
+      autoplayTimer = setInterval(stepNext, 7200);
     }
 
     function stopAutoplay() {
       if (autoplayTimer) clearInterval(autoplayTimer);
     }
+
+    /* Luxurious Inertial Scroll Engine (IT Portfolio Slow Glide) */
+    function initInertialScroll() {
+      const isTouch = "ontouchstart" in window || navigator.maxTouchPoints > 0;
+      let targetY = window.scrollY;
+      let currentY = window.scrollY;
+      const ease = 0.068;
+
+      function maxScroll() {
+        return Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+      }
+
+      if (!isTouch) {
+        window.addEventListener("wheel", (e) => {
+          if (document.getElementById("combo-modal").classList.contains("open")) return;
+          e.preventDefault();
+          targetY = Math.min(Math.max(0, targetY + e.deltaY * 0.85), maxScroll());
+        }, { passive: false });
+
+        window.addEventListener("scroll", () => {
+          if (Math.abs(window.scrollY - currentY) > 4) {
+            targetY = window.scrollY;
+            currentY = window.scrollY;
+          }
+        }, { passive: true });
+
+        function rafLoop() {
+          const diff = targetY - currentY;
+          if (Math.abs(diff) > 0.25) {
+            currentY += diff * ease;
+            window.scrollTo(0, currentY);
+          }
+          requestAnimationFrame(rafLoop);
+        }
+        requestAnimationFrame(rafLoop);
+      }
+
+      document.querySelectorAll(".nav-link").forEach(link => {
+        link.addEventListener("click", (e) => {
+          e.preventDefault();
+          document.querySelectorAll(".nav-link").forEach(l => l.classList.remove("active"));
+          link.classList.add("active");
+
+          const id = link.dataset.target;
+          const el = document.getElementById(id);
+          if (!el) return;
+          const dest = id === "home" ? 0 : Math.min(el.offsetTop - 75, maxScroll());
+          if (isTouch) {
+            window.scrollTo({ top: dest, behavior: "smooth" });
+          } else {
+            targetY = dest;
+          }
+        });
+      });
+    }
+
+    /* Touch Swipe Support on Carousel */
+    let touchStartX = 0;
+    stage.addEventListener("touchstart", (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+      stopAutoplay();
+    }, { passive: true });
+
+    stage.addEventListener("touchend", (e) => {
+      const deltaX = e.changedTouches[0].screenX - touchStartX;
+      if (deltaX < -45) stepNext();
+      if (deltaX > 45) stepPrev();
+      startAutoplay();
+    }, { passive: true });
 
     function renderGuide(tabKey) {
       const steps = GUIDES[tabKey] || GUIDES.nuvio;
@@ -1513,7 +1774,7 @@
         <div class="combo-row">
           <div>
             <strong style="display: block;">${s.name}</strong>
-            <span style="font-size: 0.72rem; color: var(--text-secondary);">${s.category} • ${s.latency_ms} ms</span>
+            <span style="font-size: 0.72rem; color: var(--text-secondary);">${s.admin_badge || s.category} • ${s.latency_ms} ms</span>
           </div>
           <button class="btn btn-ghost" style="flex: 0 0 auto; padding: 0.4rem 0.75rem;" onclick="copyUrl(event, this, '${s.url}')">Copiar</button>
         </div>
@@ -1525,13 +1786,6 @@
       };
     }
 
-    document.querySelectorAll(".nav-link").forEach(link => {
-      link.addEventListener("click", () => {
-        document.querySelectorAll(".nav-link").forEach(l => l.classList.remove("active"));
-        link.classList.add("active");
-      });
-    });
-
     document.getElementById("next-btn").onclick = stepNext;
     document.getElementById("prev-btn").onclick = stepPrev;
 
@@ -1539,9 +1793,14 @@
       btn.onclick = () => {
         document.querySelectorAll(".funnel-btn").forEach(b => b.classList.remove("active"));
         btn.classList.add("active");
-        activeStatus = btn.dataset.status;
-        applyStatusFunnel();
+        activeFilter = btn.dataset.filter;
+        applyFilters();
       };
+    });
+
+    document.getElementById("search-box").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      applyFilters();
     });
 
     document.querySelectorAll(".guide-tab").forEach(tab => {
@@ -1560,7 +1819,15 @@
     stage.addEventListener("mouseenter", stopAutoplay);
     stage.addEventListener("mouseleave", startAutoplay);
 
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add("is-visible");
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal-section").forEach(sec => observer.observe(sec));
+
     async function init() {
+      initInertialScroll();
       renderGuide("nuvio");
       let data = FALLBACK_DATA;
       try {
@@ -1570,11 +1837,13 @@
 
       allSources = data.sources || [];
       const onlineCnt = allSources.filter(s => s.status === "online").length;
+      const pluginsCnt = allSources.filter(s => s.is_plugin_repo).length;
       const badCnt = allSources.filter(s => s.status === "slow" || s.status === "degraded").length;
       const offlineCnt = allSources.filter(s => s.status === "offline").length;
 
       document.getElementById("cnt-all").textContent = allSources.length;
       document.getElementById("cnt-online").textContent = onlineCnt;
+      document.getElementById("cnt-plugins").textContent = pluginsCnt;
       document.getElementById("cnt-bad").textContent = badCnt;
       document.getElementById("cnt-offline").textContent = offlineCnt;
 
@@ -1582,7 +1851,7 @@
       document.getElementById("updated-at").textContent = `Atualizado: ${data.updated_at}`;
 
       populateComboModal();
-      applyStatusFunnel();
+      applyFilters();
       startAutoplay();
     }
 
