@@ -21,11 +21,11 @@ FALLBACK_LOGOS = {
 }
 
 
-def fetch_json(url: str, timeout: int = 15):
+def fetch_json(url: str, timeout: int = 12):
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AddonsMapBR/2.1",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AddonsMapBR/3.0",
             "Accept": "application/json",
         },
     )
@@ -34,6 +34,19 @@ def fetch_json(url: str, timeout: int = 15):
         elapsed_ms = round((time.perf_counter() - start) * 1000)
         body = resp.read().decode("utf-8", errors="replace")
         return json.loads(body), elapsed_ms, resp.status
+
+
+def derive_configure_url(manifest_url: str, manifest: dict, api_item: dict | None = None) -> str:
+    if api_item and isinstance(api_item.get("configureUrl"), str) and api_item["configureUrl"].startswith("http"):
+        return api_item["configureUrl"].strip()
+
+    hints = manifest.get("behaviorHints") if isinstance(manifest.get("behaviorHints"), dict) else {}
+    is_configurable = bool(hints.get("configurable"))
+    clean_url = manifest_url.split("?")[0].rstrip("/")
+
+    if is_configurable and clean_url.endswith("/manifest.json"):
+        return clean_url[:-14] + "/configure"
+    return ""
 
 
 def parse_api_items(raw_items: list, is_br: bool = False) -> list[dict]:
@@ -50,8 +63,12 @@ def parse_api_items(raw_items: list, is_br: bool = False) -> list[dict]:
         desc = manifest.get("description") or "Addon da comunidade Stremio & Nuvio."
         logo = manifest.get("logo") or manifest.get("icon") or ""
         stars = item.get("stars") or 0
+        configure_url = derive_configure_url(manifest_url, manifest, item)
 
-        br_keywords = ["brasil", "brazil", "pt-br", "portugu", "dublado", "brazuca", "froststream", "kydra", "bxstreams"]
+        br_keywords = [
+            "brasil", "brazil", "pt-br", "portugu", "dublado",
+            "brazuca", "froststream", "kydra", "bxstreams", "legendas"
+        ]
         detected_br = is_br or any(k in (name + " " + desc).lower() for k in br_keywords)
 
         parsed.append({
@@ -60,9 +77,10 @@ def parse_api_items(raw_items: list, is_br: bool = False) -> list[dict]:
             "type": "Diretório Oficial",
             "category": "Destaque PT-BR" if detected_br else "Comunidade Global",
             "url": manifest_url.strip(),
+            "configure_url": configure_url,
             "logo": logo.strip() if isinstance(logo, str) else "",
             "votes": stars,
-            "description": desc.strip()[:140] + ("..." if len(desc.strip()) > 140 else ""),
+            "description": desc.strip()[:145] + ("..." if len(desc.strip()) > 145 else ""),
         })
     return parsed
 
@@ -71,9 +89,10 @@ def fetch_directory_addons() -> list[dict]:
     collected = []
     seen = set()
     endpoints = [
-        (f"{API_BASE}?search=brasil&nsfw=exclude&limit=10&sort_by=stars&order=desc", True),
-        (f"{API_BASE}?search=portugues&nsfw=exclude&limit=10&sort_by=stars&order=desc", True),
-        (f"{API_BASE}?nsfw=exclude&limit=12&sort_by=stars&order=desc", False),
+        (f"{API_BASE}?search=brasil&nsfw=exclude&limit=12&sort_by=stars&order=desc", True),
+        (f"{API_BASE}?search=portugues&nsfw=exclude&limit=12&sort_by=stars&order=desc", True),
+        (f"{API_BASE}?search=dublado&nsfw=exclude&limit=10&sort_by=stars&order=desc", True),
+        (f"{API_BASE}?nsfw=exclude&limit=24&sort_by=stars&order=desc", False),
     ]
     for endpoint, is_br in endpoints:
         try:
@@ -85,23 +104,26 @@ def fetch_directory_addons() -> list[dict]:
                     seen.add(norm)
                     collected.append(entry)
         except Exception as err:
-            print(f"[Aviso API] Falha ao consultar {endpoint}: {err}")
-    return collected[:16]
+            print(f"[Aviso API] Falha em {endpoint}: {err}")
+    return collected[:32]
 
 
 def check_source(source: dict) -> dict:
     url = source["url"]
     fallback_logo = source.get("logo") or FALLBACK_LOGOS.get(source.get("id", ""), "")
+    existing_cfg = source.get("configure_url", "")
     try:
-        data, elapsed_ms, http_code = fetch_json(url, timeout=12)
+        data, elapsed_ms, http_code = fetch_json(url, timeout=10)
         is_valid = isinstance(data, dict) and ("id" in data or "providers" in data or "name" in data)
         manifest_logo = data.get("logo") or data.get("icon") or ""
         final_logo = manifest_logo if isinstance(manifest_logo, str) and manifest_logo.startswith("http") else fallback_logo
+        cfg_url = existing_cfg or derive_configure_url(url, data)
 
         if not is_valid:
             return {
                 **source,
                 "logo": final_logo,
+                "configure_url": cfg_url,
                 "status": "degraded",
                 "status_label": "JSON Inválido",
                 "latency_ms": elapsed_ms,
@@ -114,6 +136,7 @@ def check_source(source: dict) -> dict:
         return {
             **source,
             "logo": final_logo,
+            "configure_url": cfg_url,
             "status": status,
             "status_label": label,
             "latency_ms": elapsed_ms,
@@ -124,6 +147,7 @@ def check_source(source: dict) -> dict:
         return {
             **source,
             "logo": fallback_logo,
+            "configure_url": existing_cfg,
             "status": "offline",
             "status_label": f"HTTP {exc.code}",
             "latency_ms": 0,
@@ -134,6 +158,7 @@ def check_source(source: dict) -> dict:
         return {
             **source,
             "logo": fallback_logo,
+            "configure_url": existing_cfg,
             "status": "offline",
             "status_label": "Offline",
             "latency_ms": 0,
@@ -150,23 +175,24 @@ def update_readme(results: list[dict], updated_at: str) -> None:
         "offline": "🔴 Offline",
     }
     lines = [
-        "# Addons Map BR — Radar & Diretório (Nuvio / Stremio)",
+        "# Addons Map BR — Radar, Catálogo & Guia (Nuvio / Stremio)",
         "",
         "Monitoramento automatizado a cada 6 horas via GitHub Actions integrado à API oficial do [Stremio Addons](https://stremio-addons.net).",
         "",
         f"**Última verificação:** `{updated_at}`",
         "",
-        "| Fonte | Origem | Categoria | Status | Latência | Versão |",
+        "| Fonte | Origem | Categoria | Status | Latência | Configurável |",
         "| :--- | :--- | :--- | :--- | :---: | :---: |",
     ]
     for item in results:
         badge = badge_map.get(item["status"], "⚪ Desconhecido")
         latency = f"{item['latency_ms']} ms" if item["status"] != "offline" else "—"
+        cfg = "Sim" if item.get("configure_url") else "Direto"
         lines.append(
-            f"| **{item['name']}** | {item['type']} | {item['category']} | {badge} | `{latency}` | `{item['version']}` |"
+            f"| **{item['name']}** | {item['type']} | {item['category']} | {badge} | `{latency}` | {cfg} |"
         )
     lines.append("")
-    README_FILE.write_text("\n".join(lines), encoding="utf-8-sig")
+    README_FILE.write_text("\n".join(lines), encoding="utf-8")
 
 
 def main() -> None:
@@ -193,10 +219,9 @@ def main() -> None:
         },
         "sources": results,
     }
-    STATUS_FILE.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8-sig")
+    STATUS_FILE.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
     update_readme(results, now_str)
 
 
 if __name__ == "__main__":
     main()
-

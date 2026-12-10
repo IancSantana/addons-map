@@ -1,10 +1,10 @@
-﻿# Addons Map BR — Radar & Diretório (Nuvio / Stremio)
+# Addons Map BR — Radar, Catálogo & Guia (Nuvio / Stremio)
 
 Monitoramento automatizado a cada 6 horas via GitHub Actions integrado à API oficial do [Stremio Addons](https://stremio-addons.net).
 
-**Última verificação:** `10/12/2026 às 01:21 (BRT)`
+**Última verificação:** `10/12/2026 às 01:27 (BRT)`
 
-| Fonte | Origem | Categoria | Status | Latência | Versão |
+| Fonte | Origem | Categoria | Status | Latência | Configurável |
 | :--- | :--- | :--- | :--- | :---: | :---: |
 | **FenixFlix** | Addon Stremio | Filmes & Séries | 🟢 Online | `383 ms` | `1.3.3` |
 | **Iracemaflix** | Addon Stremio | Filmes & Séries | 🟡 Lento | `9270 ms` | `1.2.0` |
