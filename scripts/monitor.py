@@ -22,75 +22,48 @@ FALLBACK_LOGOS = {
     "saimuel-nuvio": "https://raw.githubusercontent.com/Saimuel/nuvio-repo/main/icon.png",
 }
 
-SAMPLES_BY_TYPE = {
-    "movie": [
-        {
-            "title": "Interestelar",
-            "imdb": "8.7",
-            "poster": "https://images.metahub.space/poster/small/tt0816692/img",
-            "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
-        },
-        {
-            "title": "Oppenheimer",
-            "imdb": "8.3",
-            "poster": "https://images.metahub.space/poster/small/tt15398776/img",
-            "desc": "A história do físico J. Robert Oppenheimer e o desenvolvimento da primeira bomba atômica."
-        },
-        {
-            "title": "Duna: Parte Dois",
-            "imdb": "8.5",
-            "poster": "https://images.metahub.space/poster/small/tt15239678/img",
-            "desc": "Paul Atreides se une aos Fremen em busca de vingança contra os conspiradores que destruíram sua família."
-        }
-    ],
-    "series": [
-        {
-            "title": "Breaking Bad",
-            "imdb": "9.5",
-            "poster": "https://images.metahub.space/poster/small/tt0903747/img",
-            "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
-        },
-        {
-            "title": "The Boys",
-            "imdb": "8.7",
-            "poster": "https://images.metahub.space/poster/small/tt1190634/img",
-            "desc": "Um grupo de vigilantes enfrenta super-heróis corruptos que abusam de seus poderes."
-        },
-        {
-            "title": "Stranger Things",
-            "imdb": "8.7",
-            "poster": "https://images.metahub.space/poster/small/tt4574334/img",
-            "desc": "O desaparecimento de um garoto revela experimentos secretos e forças sobrenaturais em Hawkins."
-        }
-    ],
-    "anime": [
-        {
-            "title": "One Piece",
-            "imdb": "9.0",
-            "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-            "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
-        },
-        {
-            "title": "Jujutsu Kaisen",
-            "imdb": "8.5",
-            "poster": "https://images.metahub.space/poster/small/tt12343534/img",
-            "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
-        },
-        {
-            "title": "Attack on Titan",
-            "imdb": "9.1",
-            "poster": "https://images.metahub.space/poster/small/tt2560140/img",
-            "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
-        }
-    ]
-}
+CURATED_ANIME_POOL = [
+    {"title": "One Piece", "imdb": "9.0", "poster": "https://images.metahub.space/poster/small/tt0388629/img", "desc": "Monkey D. Luffy navega pela Grand Line com sua tripulação em busca do tesouro supremo."},
+    {"title": "Jujutsu Kaisen", "imdb": "8.5", "poster": "https://images.metahub.space/poster/small/tt12343534/img", "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."},
+    {"title": "Attack on Titan", "imdb": "9.1", "poster": "https://images.metahub.space/poster/small/tt2560140/img", "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."},
+    {"title": "Demon Slayer", "imdb": "8.6", "poster": "https://images.metahub.space/poster/small/tt9335498/img", "desc": "Tanjiro Kamado se torna um caçador de onis para vingar sua família e curar sua irmã Nezuko."},
+    {"title": "Fullmetal Alchemist: Brotherhood", "imdb": "9.1", "poster": "https://images.metahub.space/poster/small/tt1355642/img", "desc": "Dois irmãos alquimistas buscam a Pedra Filosofal após um ritual proibido dar errado."},
+    {"title": "Solo Leveling", "imdb": "8.3", "poster": "https://images.metahub.space/poster/small/tt21209876/img", "desc": "O caçador mais fraco da humanidade ganha um sistema secreto que permite subir de nível sem limites."},
+    {"title": "Naruto Shippuden", "imdb": "8.7", "poster": "https://images.metahub.space/poster/small/tt0988824/img", "desc": "Naruto Uzumaki retorna à Vila da Folha para enfrentar a Akatsuki e resgatar Sasuke."},
+    {"title": "Death Note", "imdb": "8.9", "poster": "https://images.metahub.space/poster/small/tt0877057/img", "desc": "Um estudante encontra um caderno sobrenatural capaz de eliminar qualquer pessoa cujo nome seja escrito nele."},
+    {"title": "Chainsaw Man", "imdb": "8.4", "poster": "https://images.metahub.space/poster/small/tt13616990/img", "desc": "Denji se funde ao demônio-motosserra Pochita e passa a caçar demônios em Tóquio."},
+    {"title": "Hunter x Hunter", "imdb": "9.0", "poster": "https://images.metahub.space/poster/small/tt2098220/img", "desc": "Gon Freecss parte em uma jornada para se tornar um Hunter profissional e encontrar seu pai."},
+    {"title": "Dragon Ball Z", "imdb": "8.8", "poster": "https://images.metahub.space/poster/small/tt0214341/img", "desc": "Goku e os Guerreiros Z defendem a Terra contra ameaças intergalácticas cada vez mais poderosas."},
+    {"title": "My Hero Academia", "imdb": "8.2", "poster": "https://images.metahub.space/poster/small/tt5626028/img", "desc": "Em um mundo onde quase todos têm superpoderes, Izuku Midoriya herda a individualidade do maior herói."},
+]
+
+CURATED_MEDIA_POOL = [
+    {"title": "Interestelar", "imdb": "8.7", "poster": "https://images.metahub.space/poster/small/tt0816692/img", "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir o futuro da humanidade."},
+    {"title": "Breaking Bad", "imdb": "9.5", "poster": "https://images.metahub.space/poster/small/tt0903747/img", "desc": "Um professor de química passa a produzir metanfetamina para assegurar o futuro da família."},
+    {"title": "Oppenheimer", "imdb": "8.3", "poster": "https://images.metahub.space/poster/small/tt15398776/img", "desc": "A trajetória do físico J. Robert Oppenheimer na criação da primeira bomba atômica."},
+    {"title": "The Boys", "imdb": "8.7", "poster": "https://images.metahub.space/poster/small/tt1190634/img", "desc": "Um grupo de vigilantes enfrenta super-heróis corruptos controlados por uma megacorporação."},
+    {"title": "Duna: Parte Dois", "imdb": "8.5", "poster": "https://images.metahub.space/poster/small/tt15239678/img", "desc": "Paul Atreides se une aos Fremen em Arrakis para enfrentar os conspiradores que destruíram sua casa."},
+    {"title": "Stranger Things", "imdb": "8.7", "poster": "https://images.metahub.space/poster/small/tt4574334/img", "desc": "O desaparecimento de um garoto revela experimentos secretos e o Mundo Invertido em Hawkins."},
+    {"title": "Batman: O Cavaleiro das Trevas", "imdb": "9.0", "poster": "https://images.metahub.space/poster/small/tt0468569/img", "desc": "Batman enfrenta o caos imposto pelo Coringa nas ruas de Gotham City."},
+    {"title": "The Last of Us", "imdb": "8.7", "poster": "https://images.metahub.space/poster/small/tt3581920/img", "desc": "Joel e Ellie atravessam os Estados Unidos devastados por uma infecção fúngica."},
+    {"title": "A Origem", "imdb": "8.8", "poster": "https://images.metahub.space/poster/small/tt1375666/img", "desc": "Um ladrão especializado em extrair segredos do subconsciente recebe a missão de implantar uma ideia."},
+    {"title": "Game of Thrones", "imdb": "9.2", "poster": "https://images.metahub.space/poster/small/tt0944947/img", "desc": "Famílias nobres disputam o Trono de Ferro enquanto uma ameaça antiga desperta ao norte."},
+    {"title": "Homem-Aranha: Através do Aranhaverso", "imdb": "8.6", "poster": "https://images.metahub.space/poster/small/tt9362722/img", "desc": "Miles Morales atravessa o multiverso e encontra uma equipe encarregada de proteger sua existência."},
+    {"title": "Severance (Ruptura)", "imdb": "8.7", "poster": "https://images.metahub.space/poster/small/tt11280740/img", "desc": "Funcionários passam por um procedimento cirúrgico que separa as memórias do trabalho e da vida pessoal."},
+    {"title": "Cidade de Deus", "imdb": "8.6", "poster": "https://images.metahub.space/poster/small/tt0317248/img", "desc": "Dois jovens seguem caminhos opostos entre a fotografia e o crime organizado no Rio de Janeiro."},
+    {"title": "Dark", "imdb": "8.7", "poster": "https://images.metahub.space/poster/small/tt5753856/img", "desc": "O sumiço de crianças expõe segredos geracionais e viagens no tempo em uma cidade alemã."},
+    {"title": "Vingadores: Ultimato", "imdb": "8.4", "poster": "https://images.metahub.space/poster/small/tt4154796/img", "desc": "Os Vingadores restantes se reúnem para reverter as ações de Thanos e restaurar o universo."},
+    {"title": "Arcane", "imdb": "9.0", "poster": "https://images.metahub.space/poster/small/tt11126994/img", "desc": "Duas irmãs lutam em lados opostos de uma guerra entre tecnologias mágicas e convicções em Piltover e Zaun."},
+    {"title": "Parasita", "imdb": "8.5", "poster": "https://images.metahub.space/poster/small/tt6751668/img", "desc": "Uma família desempregada se infiltra gradualmente na rotina de uma família milionária em Seul."},
+    {"title": "Invencível", "imdb": "8.7", "poster": "https://images.metahub.space/poster/small/tt6741278/img", "desc": "Mark Grayson desenvolve poderes aos 17 anos sob a tutela de seu pai, o herói mais forte da Terra."},
+]
 
 
 def fetch_json(url: str, timeout: int = 10):
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AddonsMapBR/4.0",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AddonsMapBR/4.2",
             "Accept": "application/json",
         },
     )
@@ -99,6 +72,40 @@ def fetch_json(url: str, timeout: int = 10):
         elapsed_ms = round((time.perf_counter() - start) * 1000)
         body = resp.read().decode("utf-8-sig", errors="replace")
         return json.loads(body), elapsed_ms, resp.status
+
+
+def build_dynamic_pools() -> dict[str, list[dict]]:
+    media_pool = list(CURATED_MEDIA_POOL)
+    seen = {item["title"].lower() for item in media_pool}
+
+    cinemeta_urls = [
+        "https://v3-cinemeta.strem.io/catalog/movie/top.json",
+        "https://v3-cinemeta.strem.io/catalog/series/top.json",
+    ]
+    for url in cinemeta_urls:
+        try:
+            data, _, _ = fetch_json(url, timeout=8)
+            for m in (data.get("metas") or [])[:45]:
+                title = str(m.get("name") or "").strip()
+                poster = str(m.get("poster") or "").strip()
+                if not title or not poster.startswith("http") or title.lower() in seen:
+                    continue
+                seen.add(title.lower())
+                rating = str(m.get("imdbRating") or "8.1")
+                desc = str(m.get("description") or "Título popular disponível via catálogo Stremio.").strip()
+                media_pool.append({
+                    "title": title,
+                    "imdb": rating,
+                    "poster": poster,
+                    "desc": desc[:105] + ("..." if len(desc) > 105 else ""),
+                })
+        except Exception:
+            pass
+
+    return {
+        "anime": list(CURATED_ANIME_POOL),
+        "media": media_pool,
+    }
 
 
 def extract_features(manifest: dict, source_type: str) -> list[str]:
@@ -126,12 +133,57 @@ def extract_features(manifest: dict, source_type: str) -> list[str]:
     return features[:4] if features else ["Streams"]
 
 
-def fetch_samples(manifest_url: str, manifest: dict, features: list[str]) -> list[dict]:
+def is_utility_addon(manifest: dict, source: dict, features: list[str]) -> bool:
+    src_type = source.get("type", "")
+    if "Repositório" in src_type or isinstance(manifest.get("providers"), list):
+        return True
+
+    text_blob = f"{source.get('name', '')} {source.get('description', '')}".lower()
+    sub_keywords = ("legenda", "subtitle", "opensubtitles", "subdl", "subscene", "wizdom", "ktuvit", "podnapisi")
+    if any(k in text_blob for k in sub_keywords):
+        return True
+
+    has_media = any(f in features for f in ("Filmes", "Séries", "Animes", "TV"))
+    if "Legendas" in features and not has_media:
+        return True
+
+    return False
+
+
+def build_quick_summary(manifest: dict, source: dict, features: list[str]) -> str:
+    src_type = source.get("type", "")
+    text_blob = f"{source.get('name', '')} {source.get('description', '')}".lower()
+
+    if "Repositório" in src_type or isinstance(manifest.get("providers"), list):
+        providers = manifest.get("providers") if isinstance(manifest.get("providers"), list) else []
+        count_txt = f" ({len(providers)} provedores incluídos)" if providers else ""
+        return f"Repositório de plugins nativos para Nuvio{count_txt}. Cole o link na aba Plugins e ative as fontes desejadas."
+
+    if "Legendas" in features or "legenda" in text_blob or "subtitle" in text_blob:
+        return "Busca e sincroniza legendas em PT-BR automaticamente durante a reprodução pelo ID do IMDb ou hash do arquivo, sem precisar baixar nada manualmente."
+
+    base_desc = (source.get("description") or "").strip()
+    if base_desc:
+        return base_desc
+    return "Complemento utilitário para ampliar a compatibilidade e os recursos do player no Nuvio e Stremio."
+
+
+def fetch_unique_samples(
+    manifest_url: str,
+    manifest: dict,
+    features: list[str],
+    used_titles: set[str],
+    pools: dict[str, list[dict]],
+) -> list[dict]:
+    collected = []
     base_url = manifest_url.split("?")[0].rstrip("/")
+
     if base_url.endswith("/manifest.json"):
         addon_root = base_url[:-14]
         catalogs = manifest.get("catalogs") if isinstance(manifest.get("catalogs"), list) else []
-        for cat in catalogs[:2]:
+        for cat in catalogs[:3]:
+            if len(collected) >= 3:
+                break
             c_type = cat.get("type")
             c_id = cat.get("id")
             if not c_type or not c_id:
@@ -144,35 +196,39 @@ def fetch_samples(manifest_url: str, manifest: dict, features: list[str]) -> lis
                 continue
             try:
                 cat_data, _, _ = fetch_json(f"{addon_root}/catalog/{c_type}/{c_id}.json", timeout=5)
-                metas = cat_data.get("metas") or []
-                valid_samples = []
-                for m in metas:
-                    title = m.get("name")
-                    poster = m.get("poster")
-                    if not title or not poster or not str(poster).startswith("http"):
+                for m in (cat_data.get("metas") or []):
+                    title = str(m.get("name") or "").strip()
+                    poster = str(m.get("poster") or "").strip()
+                    norm_title = title.lower()
+                    if not title or not poster.startswith("http") or norm_title in used_titles:
                         continue
-                    rating = m.get("imdbRating") or "8.2"
-                    desc = (m.get("description") or "Disponível diretamente no catálogo deste addon.").strip()
-                    valid_samples.append({
-                        "title": str(title).strip(),
-                        "imdb": str(rating),
-                        "poster": str(poster).strip(),
+                    rating = str(m.get("imdbRating") or "8.2")
+                    desc = str(m.get("description") or "Disponível diretamente no catálogo deste addon.").strip()
+                    used_titles.add(norm_title)
+                    collected.append({
+                        "title": title,
+                        "imdb": rating,
+                        "poster": poster,
                         "desc": desc[:105] + ("..." if len(desc) > 105 else ""),
                     })
-                    if len(valid_samples) == 3:
-                        return valid_samples
+                    if len(collected) == 3:
+                        return collected
             except Exception:
                 pass
 
-    if "Animes" in features:
-        return SAMPLES_BY_TYPE["anime"]
-    if "Séries" in features and "Filmes" not in features:
-        return SAMPLES_BY_TYPE["series"]
-    return [
-        SAMPLES_BY_TYPE["movie"][0],
-        SAMPLES_BY_TYPE["series"][0],
-        SAMPLES_BY_TYPE["anime"][0],
-    ]
+    primary_pool = pools["anime"] if "Animes" in features else pools["media"]
+    secondary_pool = pools["media"] if primary_pool is pools["anime"] else pools["anime"]
+
+    for pool in (primary_pool, secondary_pool):
+        for item in pool:
+            if len(collected) >= 3:
+                break
+            norm_title = item["title"].lower()
+            if norm_title not in used_titles:
+                used_titles.add(norm_title)
+                collected.append(item)
+
+    return collected[:3]
 
 
 def derive_configure_url(manifest_url: str, manifest: dict, api_item: dict | None = None) -> str:
@@ -261,7 +317,12 @@ def load_previous_history() -> dict[str, list[str]]:
         return {}
 
 
-def check_source(source: dict, history_map: dict[str, list[str]]) -> dict:
+def check_source(
+    source: dict,
+    history_map: dict[str, list[str]],
+    used_titles: set[str],
+    pools: dict[str, list[dict]],
+) -> dict:
     url = source["url"]
     norm_url = url.rstrip("/")
     prev_history = list(history_map.get(norm_url, []))
@@ -275,7 +336,14 @@ def check_source(source: dict, history_map: dict[str, list[str]]) -> dict:
         final_logo = manifest_logo if isinstance(manifest_logo, str) and manifest_logo.startswith("http") else fallback_logo
         cfg_url = existing_cfg or derive_configure_url(url, data)
         features = extract_features(data, source.get("type", ""))
-        samples = fetch_samples(url, data, features)
+        utility_mode = is_utility_addon(data, source, features)
+
+        if utility_mode:
+            samples = []
+            quick_summary = build_quick_summary(data, source, features)
+        else:
+            samples = fetch_unique_samples(url, data, features, used_titles, pools)
+            quick_summary = ""
 
         if not is_valid:
             status = "degraded"
@@ -293,6 +361,8 @@ def check_source(source: dict, history_map: dict[str, list[str]]) -> dict:
             "logo": final_logo,
             "configure_url": cfg_url,
             "features": features,
+            "is_utility": utility_mode,
+            "quick_summary": quick_summary,
             "samples": samples,
             "history": updated_history,
             "status": status,
@@ -304,12 +374,16 @@ def check_source(source: dict, history_map: dict[str, list[str]]) -> dict:
     except urllib.error.HTTPError as exc:
         updated_history = (prev_history + ["offline"])[-12:]
         features = extract_features({}, source.get("type", ""))
+        utility_mode = is_utility_addon({}, source, features)
+        samples = [] if utility_mode else fetch_unique_samples("", {}, features, used_titles, pools)
         return {
             **source,
             "logo": fallback_logo,
             "configure_url": existing_cfg,
             "features": features,
-            "samples": SAMPLES_BY_TYPE["movie"],
+            "is_utility": utility_mode,
+            "quick_summary": build_quick_summary({}, source, features) if utility_mode else "",
+            "samples": samples,
             "history": updated_history,
             "status": "offline",
             "status_label": f"Offline ({exc.code})",
@@ -320,12 +394,16 @@ def check_source(source: dict, history_map: dict[str, list[str]]) -> dict:
     except Exception:
         updated_history = (prev_history + ["offline"])[-12:]
         features = extract_features({}, source.get("type", ""))
+        utility_mode = is_utility_addon({}, source, features)
+        samples = [] if utility_mode else fetch_unique_samples("", {}, features, used_titles, pools)
         return {
             **source,
             "logo": fallback_logo,
             "configure_url": existing_cfg,
             "features": features,
-            "samples": SAMPLES_BY_TYPE["movie"],
+            "is_utility": utility_mode,
+            "quick_summary": build_quick_summary({}, source, features) if utility_mode else "",
+            "samples": samples,
             "history": updated_history,
             "status": "offline",
             "status_label": "Offline",
@@ -369,7 +447,7 @@ def update_readme(results: list[dict], updated_at: str, online_count: int, total
         "[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)",
         "[![Ecossistema](https://img.shields.io/badge/Compat%C3%ADvel-Nuvio%20%7C%20Stremio-34d399?style=flat-square)](https://iancsantana.github.io/addons-map/)",
         "",
-        "**[Acessar o Painel Interativo (Carrossel OLED)](https://iancsantana.github.io/addons-map/)** • **[Guia para Iniciantes](https://iancsantana.github.io/addons-map/#tutorial)** • **[Sugerir Fonte](https://github.com/IancSantana/addons-map/issues)**",
+        "**[Acessar o Painel Interativo (Carrossel OLED)](https://iancsantana.github.io/addons-map/)** • **[Downloads Oficiais](https://iancsantana.github.io/addons-map/#downloads)** • **[Guia para Iniciantes](https://iancsantana.github.io/addons-map/#tutorial)**",
         "",
         "</div>",
         "",
@@ -407,6 +485,9 @@ def update_readme(results: list[dict], updated_at: str, online_count: int, total
 
 def main() -> None:
     history_map = load_previous_history()
+    pools = build_dynamic_pools()
+    used_titles: set[str] = set()
+
     curated_sources = json.loads(SOURCES_FILE.read_text(encoding="utf-8-sig"))
     for c in curated_sources:
         c["is_curated"] = True
@@ -421,7 +502,7 @@ def main() -> None:
             seen_urls.add(ext["url"].rstrip("/"))
             merged.append(ext)
 
-    results = [check_source(src, history_map) for src in merged]
+    results = [check_source(src, history_map, used_titles, pools) for src in merged]
     results.sort(key=rank_key)
 
     now_str = datetime.now(BRT).strftime("%d/%m/%Y às %H:%M (BRT)")

@@ -1,11 +1,11 @@
 ﻿{
-  "updated_at": "10/12/2026 às 01:34 (BRT)",
+  "updated_at": "10/12/2026 às 01:42 (BRT)",
   "summary": {
     "total": 33,
     "online": 31,
     "degraded": 0,
     "offline": 2,
-    "avg_latency_ms": 434
+    "avg_latency_ms": 396
   },
   "sources": [
     {
@@ -24,32 +24,35 @@
         "Séries",
         "TV"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
-          "title": "Interestelar",
-          "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
-          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
+          "title": "⚠️ FrostStream - Não autenticado",
+          "imdb": "8.2",
+          "poster": "https://i.imgur.com/yuG0ZIU.jpeg",
+          "desc": "⚠️ O FrostStream requer autenticação pessoal\nAcesse: froststream.cc"
         },
         {
-          "title": "Breaking Bad",
-          "imdb": "9.5",
-          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
-          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
+          "title": "The Bodyguard",
+          "imdb": "8.1",
+          "poster": "https://images.metahub.space/poster/small/tt6611324/img",
+          "desc": "A skilled bodyguard is assigned to protect a reclusive movie star from a stalker and must pose as his gir..."
         },
         {
-          "title": "One Piece",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+          "title": "Home Alone",
+          "imdb": "7.8",
+          "poster": "https://images.metahub.space/poster/small/tt0099785/img",
+          "desc": "An eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burgla..."
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 215,
+      "latency_ms": 225,
       "http_code": 200,
       "version": "2.4.0"
     },
@@ -69,32 +72,35 @@
         "Séries",
         "Animes"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
-          "title": "One Piece",
+          "title": "Hunter x Hunter",
           "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+          "poster": "https://images.metahub.space/poster/small/tt2098220/img",
+          "desc": "Gon Freecss parte em uma jornada para se tornar um Hunter profissional e encontrar seu pai."
         },
         {
-          "title": "Jujutsu Kaisen",
-          "imdb": "8.5",
-          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
-          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
+          "title": "Dragon Ball Z",
+          "imdb": "8.8",
+          "poster": "https://images.metahub.space/poster/small/tt0214341/img",
+          "desc": "Goku e os Guerreiros Z defendem a Terra contra ameaças intergalácticas cada vez mais poderosas."
         },
         {
-          "title": "Attack on Titan",
-          "imdb": "9.1",
-          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
-          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
+          "title": "My Hero Academia",
+          "imdb": "8.2",
+          "poster": "https://images.metahub.space/poster/small/tt5626028/img",
+          "desc": "Em um mundo onde quase todos têm superpoderes, Izuku Midoriya herda a individualidade do maior herói."
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 228,
+      "latency_ms": 234,
       "http_code": 200,
       "version": "0.1.1"
     },
@@ -112,6 +118,8 @@
       "features": [
         "Filmes"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
           "title": "The Sorcerer's Apprentice",
@@ -133,6 +141,7 @@
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
@@ -156,6 +165,8 @@
         "Filmes",
         "Séries"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
           "title": "Godzilla",
@@ -177,11 +188,12 @@
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 213,
+      "latency_ms": 194,
       "http_code": 200,
       "version": "1.0.3"
     },
@@ -200,32 +212,35 @@
         "Filmes",
         "Séries"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
           "title": "Interestelar",
           "imdb": "8.7",
           "poster": "https://images.metahub.space/poster/small/tt0816692/img",
-          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
+          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir o futuro da humanidade."
         },
         {
           "title": "Breaking Bad",
           "imdb": "9.5",
           "poster": "https://images.metahub.space/poster/small/tt0903747/img",
-          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
+          "desc": "Um professor de química passa a produzir metanfetamina para assegurar o futuro da família."
         },
         {
-          "title": "One Piece",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+          "title": "Oppenheimer",
+          "imdb": "8.3",
+          "poster": "https://images.metahub.space/poster/small/tt15398776/img",
+          "desc": "A trajetória do físico J. Robert Oppenheimer na criação da primeira bomba atômica."
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 443,
+      "latency_ms": 780,
       "http_code": 200,
       "version": "1.0.12"
     },
@@ -246,32 +261,16 @@
         "Animes",
         "Legendas"
       ],
-      "samples": [
-        {
-          "title": "One Piece",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
-        },
-        {
-          "title": "Jujutsu Kaisen",
-          "imdb": "8.5",
-          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
-          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
-        },
-        {
-          "title": "Attack on Titan",
-          "imdb": "9.1",
-          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
-          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
-        }
-      ],
+      "is_utility": true,
+      "quick_summary": "Busca e sincroniza legendas em PT-BR automaticamente durante a reprodução pelo ID do IMDb ou hash do arquivo, sem precisar baixar nada manualmente.",
+      "samples": [],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 257,
+      "latency_ms": 193,
       "http_code": 200,
       "version": "1.60.3"
     },
@@ -291,32 +290,35 @@
         "Séries",
         "Animes"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
-          "title": "One Piece",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+          "title": "Naruto Shippuden",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt0988824/img",
+          "desc": "Naruto Uzumaki retorna à Vila da Folha para enfrentar a Akatsuki e resgatar Sasuke."
         },
         {
-          "title": "Jujutsu Kaisen",
-          "imdb": "8.5",
-          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
-          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
+          "title": "Death Note",
+          "imdb": "8.9",
+          "poster": "https://images.metahub.space/poster/small/tt0877057/img",
+          "desc": "Um estudante encontra um caderno sobrenatural capaz de eliminar qualquer pessoa cujo nome seja escrito nele."
         },
         {
-          "title": "Attack on Titan",
-          "imdb": "9.1",
-          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
-          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
+          "title": "Chainsaw Man",
+          "imdb": "8.4",
+          "poster": "https://images.metahub.space/poster/small/tt13616990/img",
+          "desc": "Denji se funde ao demônio-motosserra Pochita e passa a caçar demônios em Tóquio."
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 562,
+      "latency_ms": 591,
       "http_code": 200,
       "version": "1.0.0"
     },
@@ -336,32 +338,16 @@
         "Séries",
         "Animes"
       ],
-      "samples": [
-        {
-          "title": "Yu☆Gi☆Oh! Duel Monsters GX",
-          "imdb": "8.2",
-          "poster": "https://image.tmdb.org/t/p/w500/dw9mYcs23tn3gxu2gbsYAfpX2Ye.jpg",
-          "desc": "Ambientado vários anos após a série anterior de Yu-Gi-Oh!, GX acompanha Jaden Yuki e uma nova geração de ..."
-        },
-        {
-          "title": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
-          "imdb": "8.2",
-          "poster": "https://image.tmdb.org/t/p/w500/bADzMfofNWYdxLnlqNuMkO6du34.jpg",
-          "desc": "Elma Edvaughn nasceu em uma família prestigiosa de mestres espadachins, mas seu futuro se despedaça quand..."
-        },
-        {
-          "title": "Tempal: Item no Chikara",
-          "imdb": "8.2",
-          "poster": "https://image.tmdb.org/t/p/w500/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg",
-          "desc": "Youngwoo Shin é um fracassado na vida real, fazendo bicos para mal conseguir pagar suas dívidas. Até sua ..."
-        }
-      ],
+      "is_utility": true,
+      "quick_summary": "Busca e sincroniza legendas em PT-BR automaticamente durante a reprodução pelo ID do IMDb ou hash do arquivo, sem precisar baixar nada manualmente.",
+      "samples": [],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 225,
+      "latency_ms": 235,
       "http_code": 200,
       "version": "1.1.20261209"
     },
@@ -382,32 +368,16 @@
         "Animes",
         "TV"
       ],
-      "samples": [
-        {
-          "title": "One Piece",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
-        },
-        {
-          "title": "Jujutsu Kaisen",
-          "imdb": "8.5",
-          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
-          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
-        },
-        {
-          "title": "Attack on Titan",
-          "imdb": "9.1",
-          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
-          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
-        }
-      ],
+      "is_utility": true,
+      "quick_summary": "Busca e sincroniza legendas em PT-BR automaticamente durante a reprodução pelo ID do IMDb ou hash do arquivo, sem precisar baixar nada manualmente.",
+      "samples": [],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 217,
+      "latency_ms": 258,
       "http_code": 200,
       "version": "3.3.0"
     },
@@ -426,32 +396,16 @@
         "Filmes",
         "Séries"
       ],
-      "samples": [
-        {
-          "title": "Interestelar",
-          "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
-          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
-        },
-        {
-          "title": "Breaking Bad",
-          "imdb": "9.5",
-          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
-          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
-        },
-        {
-          "title": "One Piece",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
-        }
-      ],
+      "is_utility": true,
+      "quick_summary": "Busca e sincroniza legendas em PT-BR automaticamente durante a reprodução pelo ID do IMDb ou hash do arquivo, sem precisar baixar nada manualmente.",
+      "samples": [],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 792,
+      "latency_ms": 196,
       "http_code": 200,
       "version": "0.3.1139"
     },
@@ -470,32 +424,16 @@
         "Filmes",
         "Séries"
       ],
-      "samples": [
-        {
-          "title": "Interestelar",
-          "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
-          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
-        },
-        {
-          "title": "Breaking Bad",
-          "imdb": "9.5",
-          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
-          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
-        },
-        {
-          "title": "One Piece",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
-        }
-      ],
+      "is_utility": true,
+      "quick_summary": "Busca e sincroniza legendas em PT-BR automaticamente durante a reprodução pelo ID do IMDb ou hash do arquivo, sem precisar baixar nada manualmente.",
+      "samples": [],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 242,
+      "latency_ms": 252,
       "http_code": 200,
       "version": "0.9.12"
     },
@@ -516,6 +454,8 @@
         "Animes",
         "TV"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
           "title": "2 Aile Arasında",
@@ -537,11 +477,12 @@
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 1169,
+      "latency_ms": 1177,
       "http_code": 200,
       "version": "6.3.1"
     },
@@ -561,6 +502,8 @@
         "Séries",
         "TV"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
           "title": "🤝 ZINTV BR - APOIE O CANAL",
@@ -582,11 +525,12 @@
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 390,
+      "latency_ms": 412,
       "http_code": 200,
       "version": "1.8.1"
     },
@@ -605,32 +549,16 @@
         "Séries",
         "Legendas"
       ],
-      "samples": [
-        {
-          "title": "Breaking Bad",
-          "imdb": "9.5",
-          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
-          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
-        },
-        {
-          "title": "The Boys",
-          "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt1190634/img",
-          "desc": "Um grupo de vigilantes enfrenta super-heróis corruptos que abusam de seus poderes."
-        },
-        {
-          "title": "Stranger Things",
-          "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt4574334/img",
-          "desc": "O desaparecimento de um garoto revela experimentos secretos e forças sobrenaturais em Hawkins."
-        }
-      ],
+      "is_utility": true,
+      "quick_summary": "Busca e sincroniza legendas em PT-BR automaticamente durante a reprodução pelo ID do IMDb ou hash do arquivo, sem precisar baixar nada manualmente.",
+      "samples": [],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 217,
+      "latency_ms": 207,
       "http_code": 200,
       "version": "1.0.0"
     },
@@ -648,34 +576,83 @@
       "features": [
         "TV"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
-          "title": "Interestelar",
+          "title": "The Boys",
           "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
-          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
+          "poster": "https://images.metahub.space/poster/small/tt1190634/img",
+          "desc": "Um grupo de vigilantes enfrenta super-heróis corruptos controlados por uma megacorporação."
         },
         {
-          "title": "Breaking Bad",
-          "imdb": "9.5",
-          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
-          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
+          "title": "Duna: Parte Dois",
+          "imdb": "8.5",
+          "poster": "https://images.metahub.space/poster/small/tt15239678/img",
+          "desc": "Paul Atreides se une aos Fremen em Arrakis para enfrentar os conspiradores que destruíram sua casa."
         },
         {
-          "title": "One Piece",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+          "title": "Stranger Things",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt4574334/img",
+          "desc": "O desaparecimento de um garoto revela experimentos secretos e o Mundo Invertido em Hawkins."
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 767,
+      "latency_ms": 743,
       "http_code": 200,
       "version": "0.5.7"
+    },
+    {
+      "id": "1c56552e-ce4f-400f-84ea-1647daf872f1",
+      "name": "Estações de rádios - Brasil",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "url": "https://radiobr-nuvio.onrender.com/manifest.json",
+      "configure_url": "https://radiobr-nuvio.onrender.com/configure",
+      "logo": "https://radiobr-nuvio.onrender.com/assets/logo.png",
+      "votes": 3,
+      "description": "RADIO BR reúne estações brasileiras com pesquisa, rádios em destaque, navegação por gênero e informações das emissoras para descobrir e reproduzi...",
+      "features": [
+        "TV"
+      ],
+      "is_utility": false,
+      "quick_summary": "",
+      "samples": [
+        {
+          "title": "Batman: O Cavaleiro das Trevas",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0468569/img",
+          "desc": "Batman enfrenta o caos imposto pelo Coringa nas ruas de Gotham City."
+        },
+        {
+          "title": "The Last of Us",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt3581920/img",
+          "desc": "Joel e Ellie atravessam os Estados Unidos devastados por uma infecção fúngica."
+        },
+        {
+          "title": "A Origem",
+          "imdb": "8.8",
+          "poster": "https://images.metahub.space/poster/small/tt1375666/img",
+          "desc": "Um ladrão especializado em extrair segredos do subconsciente recebe a missão de implantar uma ideia."
+        }
+      ],
+      "history": [
+        "online",
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 623,
+      "http_code": 200,
+      "version": "0.1.6"
     },
     {
       "id": "0601636c-4f58-4d44-9696-93eec08c48ac",
@@ -692,6 +669,8 @@
         "Filmes",
         "Séries"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
           "title": "Amo-te Imenso",
@@ -713,100 +692,60 @@
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 368,
+      "latency_ms": 895,
       "http_code": 200,
       "version": "0.2.0"
     },
     {
-      "id": "1c56552e-ce4f-400f-84ea-1647daf872f1",
-      "name": "Estações de rádios - Brasil",
+      "id": "3adff80a-219f-4481-96bc-540cfb4d71cb",
+      "name": "Kick Live",
       "type": "Diretório Oficial",
       "category": "Destaque PT-BR",
       "is_curated": true,
-      "url": "https://radiobr-nuvio.onrender.com/manifest.json",
-      "configure_url": "https://radiobr-nuvio.onrender.com/configure",
-      "logo": "https://radiobr-nuvio.onrender.com/assets/logo.png",
-      "votes": 3,
-      "description": "RADIO BR reúne estações brasileiras com pesquisa, rádios em destaque, navegação por gênero e informações das emissoras para descobrir e reproduzi...",
+      "url": "https://marcosl84.github.io/stremio-kick-addon/manifest.json",
+      "configure_url": "",
+      "logo": "https://kick.com/favicon.ico",
+      "votes": 0,
+      "description": "Canais ao vivo brasileiros da Twitch e Kick, atualizados automaticamente",
       "features": [
-        "TV"
+        "Catálogo"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
-          "title": "Interestelar",
-          "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
-          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
+          "title": "Gaules",
+          "imdb": "8.2",
+          "poster": "https://static-cdn.jtvnw.net/jtv_user_pictures/ea0fe422-84bd-4aee-9d10-fd4b0b3a7054-profile_image-300x300.png",
+          "desc": "RERUN: GTA VI - Siga @Gaules nas redes sociais!\n275 espectadores · Grand Theft Auto VI"
         },
         {
-          "title": "Breaking Bad",
-          "imdb": "9.5",
-          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
-          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
+          "title": "Felps",
+          "imdb": "8.2",
+          "poster": "https://static-cdn.jtvnw.net/jtv_user_pictures/c6d7b899-ac0a-48f6-847e-8f4ae81914ae-profile_image-300x300.png",
+          "desc": "380 | PU TS TA\n200 espectadores · Just Chatting"
         },
         {
-          "title": "One Piece",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+          "title": "Coringa",
+          "imdb": "8.2",
+          "poster": "https://files.kick.com/images/user/4204697/profile_image/conversion/eabdc59b-2f82-4ced-bcfa-953dca92aa9f-fullsize.webp",
+          "desc": "IRL 🇯🇵 | VOU COMPRAR UM R34 HOJE NO MAIOR LEILÃO DO JAPÃO\n86.226 espectadores · IRL"
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 607,
+      "latency_ms": 101,
       "http_code": 200,
-      "version": "0.1.6"
-    },
-    {
-      "id": "fenixflix",
-      "name": "FenixFlix",
-      "type": "Addon Stremio",
-      "category": "Destaque PT-BR",
-      "url": "https://fenixflix.fenixhub.online/manifest.json",
-      "description": "Catálogo e streams dublados e legendados em português.",
-      "is_curated": true,
-      "logo": "https://files.catbox.moe/mtoh35.png",
-      "configure_url": "https://fenixflix.fenixhub.online/configure",
-      "features": [
-        "Filmes",
-        "Séries",
-        "Animes"
-      ],
-      "samples": [
-        {
-          "title": "Cara-de-Barro",
-          "imdb": "8.2",
-          "poster": "https://image.tmdb.org/t/p/w500/fkZHzhSdw7Du19Uju2pHgTVUAJB.jpg",
-          "desc": "A queda de uma estrela de Hollywood em ascensão que se torna um homem monstruoso movido pela vingança, ex..."
-        },
-        {
-          "title": "Missão Resgate de Natal",
-          "imdb": "8.2",
-          "poster": "https://image.tmdb.org/t/p/w500/qOpCG3suOQrqPFPjdKvJnG9N6La.jpg",
-          "desc": "Quando o icônico saco vermelho do Papai Noel é roubado por uma elfa rebelde e rancorosa, o Natal corre pe..."
-        },
-        {
-          "title": "O Bosque Selvagem",
-          "imdb": "8.2",
-          "poster": "https://image.tmdb.org/t/p/w500/mcuUYNWGJHPEaRumOlgSZCzMRPc.jpg",
-          "desc": "A determinada adolescente Prue McKeel embarca em uma missão desesperada de resgate depois que seu irmão c..."
-        }
-      ],
-      "history": [
-        "online"
-      ],
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 173,
-      "http_code": 200,
-      "version": "1.3.3"
+      "version": "1.4.0"
     },
     {
       "id": "nika",
@@ -824,34 +763,65 @@
         "Animes",
         "Legendas"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
-          "title": "One Piece",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+          "title": "Demon Slayer",
+          "imdb": "8.6",
+          "poster": "https://images.metahub.space/poster/small/tt9335498/img",
+          "desc": "Tanjiro Kamado se torna um caçador de onis para vingar sua família e curar sua irmã Nezuko."
         },
         {
-          "title": "Jujutsu Kaisen",
-          "imdb": "8.5",
-          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
-          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
-        },
-        {
-          "title": "Attack on Titan",
+          "title": "Fullmetal Alchemist: Brotherhood",
           "imdb": "9.1",
-          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
-          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
+          "poster": "https://images.metahub.space/poster/small/tt1355642/img",
+          "desc": "Dois irmãos alquimistas buscam a Pedra Filosofal após um ritual proibido dar errado."
+        },
+        {
+          "title": "Solo Leveling",
+          "imdb": "8.3",
+          "poster": "https://images.metahub.space/poster/small/tt21209876/img",
+          "desc": "O caçador mais fraco da humanidade ganha um sistema secreto que permite subir de nível sem limites."
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 208,
+      "latency_ms": 202,
       "http_code": 200,
       "version": "1.0.5"
+    },
+    {
+      "id": "fenixflix",
+      "name": "FenixFlix",
+      "type": "Addon Stremio",
+      "category": "Destaque PT-BR",
+      "url": "https://fenixflix.fenixhub.online/manifest.json",
+      "description": "Catálogo e streams dublados e legendados em português.",
+      "is_curated": true,
+      "logo": "https://files.catbox.moe/mtoh35.png",
+      "configure_url": "https://fenixflix.fenixhub.online/configure",
+      "features": [
+        "Filmes",
+        "Séries",
+        "Animes"
+      ],
+      "is_utility": true,
+      "quick_summary": "Busca e sincroniza legendas em PT-BR automaticamente durante a reprodução pelo ID do IMDb ou hash do arquivo, sem precisar baixar nada manualmente.",
+      "samples": [],
+      "history": [
+        "online",
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 205,
+      "http_code": 200,
+      "version": "1.3.3"
     },
     {
       "id": "liet-nuvio",
@@ -867,77 +837,18 @@
         "Plugins Nuvio",
         "Provedores BR"
       ],
-      "samples": [
-        {
-          "title": "Interestelar",
-          "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
-          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
-        },
-        {
-          "title": "Breaking Bad",
-          "imdb": "9.5",
-          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
-          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
-        },
-        {
-          "title": "One Piece",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
-        }
-      ],
+      "is_utility": true,
+      "quick_summary": "Repositório de plugins nativos para Nuvio. Cole o link na aba Plugins e ative as fontes desejadas.",
+      "samples": [],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 265,
+      "latency_ms": 299,
       "http_code": 200,
       "version": "1.0.0"
-    },
-    {
-      "id": "3adff80a-219f-4481-96bc-540cfb4d71cb",
-      "name": "Kick Live",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "is_curated": true,
-      "url": "https://marcosl84.github.io/stremio-kick-addon/manifest.json",
-      "configure_url": "",
-      "logo": "https://kick.com/favicon.ico",
-      "votes": 0,
-      "description": "Canais ao vivo brasileiros da Twitch e Kick, atualizados automaticamente",
-      "features": [
-        "Catálogo"
-      ],
-      "samples": [
-        {
-          "title": "Coringa",
-          "imdb": "8.2",
-          "poster": "https://files.kick.com/images/user/4204697/profile_image/conversion/eabdc59b-2f82-4ced-bcfa-953dca92aa9f-fullsize.webp",
-          "desc": "IRL 🇯🇵 | VOU COMPRAR UM R34 HOJE NO MAIOR LEILÃO DO JAPÃO\n86.226 espectadores · IRL"
-        },
-        {
-          "title": "allanstag",
-          "imdb": "8.2",
-          "poster": "https://web.kick.com/api/v1/channels/54026929/thumbnail.jpeg?height=720",
-          "desc": "CHEGOU O DIA DE COMPRAR NOSSO CARRO! - IRL NO MAIOR LEILÃO DE CARROS DO JAPÃO 🇯🇵\n16.088 espectadores · IR..."
-        },
-        {
-          "title": "gabepeixe",
-          "imdb": "8.2",
-          "poster": "https://web.kick.com/api/v1/channels/63354224/thumbnail.jpeg?height=720",
-          "desc": "LEILAO NO JAPAO! LEVANDO UM CARRO! DIA 07 - PIX E SORTEIO PARA QUEM ASSISTE! !app !cinefy\n14.248 espectad..."
-        }
-      ],
-      "history": [
-        "online"
-      ],
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 293,
-      "http_code": 200,
-      "version": "1.4.0"
     },
     {
       "id": "iracemaflix",
@@ -955,12 +866,14 @@
         "Animes",
         "TV"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
           "title": "One Piece",
           "imdb": "9.0",
           "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+          "desc": "Monkey D. Luffy navega pela Grand Line com sua tripulação em busca do tesouro supremo."
         },
         {
           "title": "Jujutsu Kaisen",
@@ -976,11 +889,12 @@
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 1331,
+      "latency_ms": 570,
       "http_code": 200,
       "version": "1.2.0"
     },
@@ -1000,32 +914,35 @@
         "Séries",
         "Animes"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
-          "title": "One Piece",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+          "title": "Cidade de Deus",
+          "imdb": "8.6",
+          "poster": "https://images.metahub.space/poster/small/tt0317248/img",
+          "desc": "Dois jovens seguem caminhos opostos entre a fotografia e o crime organizado no Rio de Janeiro."
         },
         {
-          "title": "Jujutsu Kaisen",
-          "imdb": "8.5",
-          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
-          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
+          "title": "Dark",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt5753856/img",
+          "desc": "O sumiço de crianças expõe segredos geracionais e viagens no tempo em uma cidade alemã."
         },
         {
-          "title": "Attack on Titan",
-          "imdb": "9.1",
-          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
-          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
+          "title": "Vingadores: Ultimato",
+          "imdb": "8.4",
+          "poster": "https://images.metahub.space/poster/small/tt4154796/img",
+          "desc": "Os Vingadores restantes se reúnem para reverter as ações de Thanos e restaurar o universo."
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 400,
+      "latency_ms": 362,
       "http_code": 200,
       "version": "2.0.0"
     },
@@ -1044,6 +961,8 @@
         "Filmes",
         "Séries"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
           "title": "Dune: Part Two",
@@ -1065,11 +984,12 @@
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 207,
+      "latency_ms": 205,
       "http_code": 200,
       "version": "1.1.1"
     },
@@ -1089,32 +1009,35 @@
         "Séries",
         "TV"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
-          "title": "Interestelar",
-          "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
-          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
-        },
-        {
-          "title": "Breaking Bad",
-          "imdb": "9.5",
-          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
-          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
-        },
-        {
-          "title": "One Piece",
+          "title": "Arcane",
           "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+          "poster": "https://images.metahub.space/poster/small/tt11126994/img",
+          "desc": "Duas irmãs lutam em lados opostos de uma guerra entre tecnologias mágicas e convicções em Piltover e Zaun."
+        },
+        {
+          "title": "Parasita",
+          "imdb": "8.5",
+          "poster": "https://images.metahub.space/poster/small/tt6751668/img",
+          "desc": "Uma família desempregada se infiltra gradualmente na rotina de uma família milionária em Seul."
+        },
+        {
+          "title": "Invencível",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt6741278/img",
+          "desc": "Mark Grayson desenvolve poderes aos 17 anos sob a tutela de seu pai, o herói mais forte da Terra."
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 400,
+      "latency_ms": 388,
       "http_code": 200,
       "version": "6.2.0"
     },
@@ -1134,32 +1057,35 @@
         "Séries",
         "Animes"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
-          "title": "One Piece",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+          "title": "You Can See Everything",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt45368240/img",
+          "desc": "Thirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skept..."
         },
         {
-          "title": "Jujutsu Kaisen",
-          "imdb": "8.5",
-          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
-          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
+          "title": "Clayface",
+          "imdb": "7.4",
+          "poster": "https://images.metahub.space/poster/small/tt34890576/img",
+          "desc": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambiti..."
         },
         {
-          "title": "Attack on Titan",
-          "imdb": "9.1",
-          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
-          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
+          "title": "The Odyssey",
+          "imdb": "8.4",
+          "poster": "https://images.metahub.space/poster/small/tt33764258/img",
+          "desc": "After the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclop..."
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 833,
+      "latency_ms": 861,
       "http_code": 200,
       "version": "0.59.3"
     },
@@ -1177,32 +1103,35 @@
       "features": [
         "Streams"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
-          "title": "Interestelar",
-          "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
-          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
+          "title": "The Mosquito Bowl",
+          "imdb": "8.1",
+          "poster": "https://images.metahub.space/poster/small/tt36413910/img",
+          "desc": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, the..."
         },
         {
-          "title": "Breaking Bad",
-          "imdb": "9.5",
-          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
-          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
+          "title": "The Dog Stars",
+          "imdb": "6.2",
+          "poster": "https://images.metahub.space/poster/small/tt21285562/img",
+          "desc": "In a post-apocalyptic world, a virus wipes out humanity. Survivors face roaming scavengers called Reapers..."
         },
         {
-          "title": "One Piece",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+          "title": "Spider-Man: Brand New Day",
+          "imdb": "8.0",
+          "poster": "https://images.metahub.space/poster/small/tt22084616/img",
+          "desc": "A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangero..."
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 924,
+      "latency_ms": 401,
       "http_code": 200,
       "version": "2.39.0"
     },
@@ -1221,6 +1150,8 @@
         "Filmes",
         "Séries"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
           "title": "Community",
@@ -1242,11 +1173,12 @@
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 237,
+      "latency_ms": 192,
       "http_code": 200,
       "version": "3.0.0"
     },
@@ -1265,32 +1197,35 @@
         "Filmes",
         "Séries"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
-          "title": "The Odyssey",
-          "imdb": "8.4",
-          "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-          "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan ..."
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "imdb": "7.6",
+          "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+          "desc": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencin..."
         },
         {
-          "title": "Spider-Man: Brand New Day",
-          "imdb": "8.0",
-          "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-          "desc": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing hi..."
+          "title": "The Man with the Bag",
+          "imdb": "6.5",
+          "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+          "desc": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With h..."
         },
         {
-          "title": "Clayface",
-          "imdb": "7.4",
-          "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-          "desc": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a..."
+          "title": "Scene",
+          "imdb": "7.7",
+          "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+          "desc": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed..."
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 203,
+      "latency_ms": 222,
       "http_code": 200,
       "version": "3.1.7"
     },
@@ -1309,32 +1244,35 @@
         "Filmes",
         "Animes"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
-          "title": "One Piece",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+          "title": "Set up TOP Streaming",
+          "imdb": "8.2",
+          "poster": "https://top-streaming.stream/setup-poster.jpg",
+          "desc": "This addon has no lists yet. Open https://top-streaming.stream/, choose your country, platforms and lists..."
         },
         {
-          "title": "Jujutsu Kaisen",
-          "imdb": "8.5",
-          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
-          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
+          "title": "Whalefall",
+          "imdb": "8.1",
+          "poster": "https://images.metahub.space/poster/small/tt28535715/img",
+          "desc": "Follows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton spe..."
         },
         {
-          "title": "Attack on Titan",
-          "imdb": "9.1",
-          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
-          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
+          "title": "The Hunchback, Soul of Paris",
+          "imdb": "8.1",
+          "poster": "https://images.metahub.space/poster/small/tt37267166/img",
+          "desc": "As cholera threatens to ravage the city of Paris in 1830, a hunchback hunted for medical experiments is c..."
         }
       ],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 626,
+      "latency_ms": 633,
       "http_code": 200,
       "version": "5.0.0"
     },
@@ -1354,32 +1292,16 @@
         "Séries",
         "Legendas"
       ],
-      "samples": [
-        {
-          "title": "Interestelar",
-          "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
-          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
-        },
-        {
-          "title": "Breaking Bad",
-          "imdb": "9.5",
-          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
-          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
-        },
-        {
-          "title": "One Piece",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
-        }
-      ],
+      "is_utility": true,
+      "quick_summary": "Busca e sincroniza legendas em PT-BR automaticamente durante a reprodução pelo ID do IMDb ou hash do arquivo, sem precisar baixar nada manualmente.",
+      "samples": [],
       "history": [
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 225,
+      "latency_ms": 192,
       "http_code": 200,
       "version": "0.1.0"
     },
@@ -1397,27 +1319,11 @@
         "Plugins Nuvio",
         "Provedores BR"
       ],
-      "samples": [
-        {
-          "title": "Interestelar",
-          "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
-          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
-        },
-        {
-          "title": "Oppenheimer",
-          "imdb": "8.3",
-          "poster": "https://images.metahub.space/poster/small/tt15398776/img",
-          "desc": "A história do físico J. Robert Oppenheimer e o desenvolvimento da primeira bomba atômica."
-        },
-        {
-          "title": "Duna: Parte Dois",
-          "imdb": "8.5",
-          "poster": "https://images.metahub.space/poster/small/tt15239678/img",
-          "desc": "Paul Atreides se une aos Fremen em busca de vingança contra os conspiradores que destruíram sua família."
-        }
-      ],
+      "is_utility": true,
+      "quick_summary": "Repositório de plugins nativos para Nuvio. Cole o link na aba Plugins e ative as fontes desejadas.",
+      "samples": [],
       "history": [
+        "offline",
         "offline"
       ],
       "status": "offline",
@@ -1440,27 +1346,30 @@
       "features": [
         "Streams"
       ],
+      "is_utility": false,
+      "quick_summary": "",
       "samples": [
         {
-          "title": "Interestelar",
+          "title": "Game of Thrones",
+          "imdb": "9.2",
+          "poster": "https://images.metahub.space/poster/small/tt0944947/img",
+          "desc": "Famílias nobres disputam o Trono de Ferro enquanto uma ameaça antiga desperta ao norte."
+        },
+        {
+          "title": "Homem-Aranha: Através do Aranhaverso",
+          "imdb": "8.6",
+          "poster": "https://images.metahub.space/poster/small/tt9362722/img",
+          "desc": "Miles Morales atravessa o multiverso e encontra uma equipe encarregada de proteger sua existência."
+        },
+        {
+          "title": "Severance (Ruptura)",
           "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
-          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
-        },
-        {
-          "title": "Oppenheimer",
-          "imdb": "8.3",
-          "poster": "https://images.metahub.space/poster/small/tt15398776/img",
-          "desc": "A história do físico J. Robert Oppenheimer e o desenvolvimento da primeira bomba atômica."
-        },
-        {
-          "title": "Duna: Parte Dois",
-          "imdb": "8.5",
-          "poster": "https://images.metahub.space/poster/small/tt15239678/img",
-          "desc": "Paul Atreides se une aos Fremen em busca de vingança contra os conspiradores que destruíram sua família."
+          "poster": "https://images.metahub.space/poster/small/tt11280740/img",
+          "desc": "Funcionários passam por um procedimento cirúrgico que separa as memórias do trabalho e da vida pessoal."
         }
       ],
       "history": [
+        "offline",
         "offline"
       ],
       "status": "offline",
