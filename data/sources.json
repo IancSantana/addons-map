@@ -47,12 +47,55 @@
     "description": "Indexador brasileiro de torrents dublados e dual áudio (RedeTorrent, Comando, BaixaFilmesHD) compatível com Debrid."
   },
   {
+    "id": "comet",
+    "name": "Comet",
+    "type": "Addon Stremio",
+    "category": "Comunidade Global",
+    "url": "https://comet.elfhosted.com/manifest.json",
+    "configure_url": "https://comet.elfhosted.com/configure",
+    "description": "Buscador ultrarrápido de streams e cache Debrid com suporte a proxy integrado e filtros avançados de resolução."
+  },
+  {
+    "id": "mediafusion",
+    "name": "MediaFusion",
+    "type": "Addon Stremio",
+    "category": "Comunidade Global",
+    "url": "https://mediafusion.elfhosted.com/manifest.json",
+    "configure_url": "https://mediafusion.elfhosted.com/configure",
+    "description": "Agregador completo de filmes, séries, animes e esportes ao vivo com ampla cobertura internacional e suporte Debrid."
+  },
+  {
+    "id": "aiostreams",
+    "name": "AIOStreams",
+    "type": "Addon Stremio",
+    "category": "Comunidade Global",
+    "url": "https://aiostreams.elfhosted.com/manifest.json",
+    "configure_url": "https://aiostreams.elfhosted.com/configure",
+    "description": "Unifica vários addons em uma única lista organizada por qualidade, idioma e velocidade sem duplicar resultados."
+  },
+  {
     "id": "nika",
     "name": "Nika",
     "type": "Addon Stremio",
     "category": "Destaque PT-BR",
     "url": "https://b4b91c1c2864-nika.baby-beamup.club/manifest.json",
     "description": "Agregador leve focado em animes e lançamentos recentes com carregamento direto."
+  },
+  {
+    "id": "anime-kitsu",
+    "name": "Anime Kitsu",
+    "type": "Addon Stremio",
+    "category": "Comunidade Global",
+    "url": "https://anime-kitsu.strem.fun/manifest.json",
+    "description": "Catálogo especializado em animes com metadados completos, sinopses, temporadas e integração direta com streams."
+  },
+  {
+    "id": "opensubtitles-v3",
+    "name": "OpenSubtitles v3",
+    "type": "Addon Stremio",
+    "category": "Comunidade Global",
+    "url": "https://opensubtitles-v3.strem.io/manifest.json",
+    "description": "Base oficial de legendas em Português (PT-BR) e dezenas de idiomas sincronizadas automaticamente pelo ID do filme ou série."
   },
   {
     "id": "saimuel-nuvio",
@@ -71,7 +114,7 @@
     "category": "Plugins Nuvio / CS",
     "is_plugin_repo": true,
     "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/refs/heads/main/builds/repo.json",
-    "description": "Repositório brasileiro pionero para CloudStream e Nuvio com scrapers otimizados de NetCine, PobreFlix e canais nacionais.",
+    "description": "Repositório brasileiro pioneiro para CloudStream e Nuvio com scrapers otimizados de NetCine, PobreFlix e canais nacionais.",
     "quick_summary": "Extensões .cs3 brasileiras (NetCine, PobreFlix e mais). Compatível tanto com CloudStream (Extensões) quanto com versões atuais do Nuvio (Plugins)."
   },
   {
@@ -105,6 +148,16 @@
     "quick_summary": "Extensões comunitárias brasileiras prontas para instalar via URL no CloudStream ou na aba Plugins do Nuvio."
   },
   {
+    "id": "kraptor-cs",
+    "name": "Kraptor CloudStream Repo",
+    "type": "Repositório CloudStream",
+    "category": "Plugins Nuvio / CS",
+    "is_plugin_repo": true,
+    "url": "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/refs/heads/master/repo.json",
+    "description": "Repositório ativo com fontes em português e multi-idioma para filmes, séries e animes no CloudStream e Nuvio.",
+    "quick_summary": "Coleção atualizada de extensões para CloudStream e Nuvio com suporte a catálogos em português e servidores rápidos."
+  },
+  {
     "id": "yoru-nuvio",
     "name": "Yoru Nuvio Providers",
     "type": "Repositório Nuvio",
@@ -113,5 +166,35 @@
     "url": "https://raw.githubusercontent.com/yoruix/nuvio-providers/refs/heads/main/manifest.json",
     "description": "Pacote global de provedores de alta velocidade para Nuvio com múltiplos servidores de filmes e séries em 1080p/4K.",
     "quick_summary": "Repositório internacional de referência para Nuvio com dezenas de fontes rápidas de filmes e séries (ideal para combinar com legendas PT-BR)."
+  },
+  {
+    "id": "nuvio-community-plugins",
+    "name": "Nuvio Community Plugins",
+    "type": "Repositório Nuvio",
+    "category": "Plugins Nuvio / CS",
+    "is_plugin_repo": true,
+    "url": "https://raw.githubusercontent.com/hihihihihiiray/nuvio-plugins/refs/heads/main/manifest.json",
+    "description": "Pacote comunitário com provedores 4KHDHub, Airflix, AniNeko, ShowBox, TokyoInsider e VidEasy prontos para o Nuvio.",
+    "quick_summary": "Provedores JavaScript otimizados para Nuvio com links diretos até 4K e servidores dedicados de anime."
+  },
+  {
+    "id": "phisher-cs",
+    "name": "Phisher Mega Repo (CS)",
+    "type": "Repositório CloudStream",
+    "category": "Plugins Nuvio / CS",
+    "is_plugin_repo": true,
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "description": "Um dos maiores repositórios do ecossistema CloudStream com mais de 80 extensões de filmes, séries, animes e TV.",
+    "quick_summary": "Mega pacote internacional compatível com CloudStream e Nuvio reunindo dezenas de fontes de animes e cinema."
+  },
+  {
+    "id": "cloudstream-official-ext",
+    "name": "CloudStream Official Extensions",
+    "type": "Repositório CloudStream",
+    "category": "Plugins Nuvio / CS",
+    "is_plugin_repo": true,
+    "url": "https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json",
+    "description": "Repositório oficial mantido pela equipe principal do CloudStream.",
+    "quick_summary": "Repositório base oficial do CloudStream com extensões verificadas pela equipe desenvolvedora."
   }
 ]

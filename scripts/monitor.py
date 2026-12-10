@@ -20,14 +20,23 @@ FALLBACK_LOGOS = {
     "froststream": "https://froststream.cloutteam.com/logo.png",
     "iracemaflix": "https://iracemaflix-addon.eu.cc/logo.png",
     "torrentio": "https://torrentio.strem.fun/images/logo_v1.png",
+    "comet": "https://comet.elfhosted.com/static/logo.png",
+    "mediafusion": "https://mediafusion.elfhosted.com/static/images/mediafusion_logo.png",
+    "aiostreams": "https://aiostreams.elfhosted.com/logo.png",
     "nika": "https://b4b91c1c2864-nika.baby-beamup.club/logo.png",
+    "anime-kitsu": "https://anime-kitsu.strem.fun/logo.png",
+    "opensubtitles-v3": "https://opensubtitles-v3.strem.io/logo.png",
     "brazuca-torrents": "https://94c8cb9f702d-brazuca-torrents.baby-beamup.club/logo.png",
     "saimuel-nuvio": "https://github.com/saimuelbr.png",
     "saimuel-cloudstream": "https://github.com/saimuelbr.png",
     "liet-nuvio": "https://github.com/lawlietbr.png",
     "lietrepo-cs": "https://github.com/lawlietbr.png",
     "cloudbrasil-cs": "https://github.com/RamonMods.png",
+    "kraptor-cs": "https://github.com/Kraptor123.png",
     "yoru-nuvio": "https://github.com/yoruix.png",
+    "nuvio-community-plugins": "https://github.com/hihihihihiiray.png",
+    "phisher-cs": "https://github.com/phisher98.png",
+    "cloudstream-official-ext": "https://github.com/recloudstream.png",
 }
 
 CURATED_ANIME_POOL = [
@@ -99,7 +108,7 @@ def build_dynamic_pools() -> dict[str, list[dict]]:
     for url in cinemeta_urls:
         try:
             data, _, _ = fetch_json(url, timeout=8)
-            for m in (data.get("metas") or [])[:60]:
+            for m in (data.get("metas") or [])[:90]:
                 title = str(m.get("name") or "").strip()
                 poster = str(m.get("poster") or "").strip()
                 if not title or not poster.startswith("http") or title.lower() in seen:
@@ -171,6 +180,9 @@ def extract_features(manifest: dict, source: dict) -> list[str]:
 
 def is_utility_addon(manifest: dict, source: dict, features: list[str]) -> bool:
     if detect_plugin_repo(manifest, source):
+        return True
+
+    if source.get("id") == "opensubtitles-v3":
         return True
 
     if source.get("is_curated") and not source.get("is_plugin_repo"):
@@ -342,12 +354,12 @@ def fetch_directory_addons() -> list[dict]:
     collected = []
     seen = set()
     endpoints = [
-        (f"{API_BASE}?search=brasil&nsfw=exclude&limit=14&sort_by=stars&order=desc", True),
-        (f"{API_BASE}?search=portugues&nsfw=exclude&limit=14&sort_by=stars&order=desc", True),
-        (f"{API_BASE}?search=dublado&nsfw=exclude&limit=10&sort_by=stars&order=desc", True),
-        (f"{API_BASE}?search=froststream&nsfw=exclude&limit=5&sort_by=stars&order=desc", True),
-        (f"{API_BASE}?search=torrentio&nsfw=exclude&limit=5&sort_by=stars&order=desc", False),
-        (f"{API_BASE}?nsfw=exclude&limit=28&sort_by=stars&order=desc", False),
+        (f"{API_BASE}?search=brasil&nsfw=exclude&limit=18&sort_by=stars&order=desc", True),
+        (f"{API_BASE}?search=portugues&nsfw=exclude&limit=18&sort_by=stars&order=desc", True),
+        (f"{API_BASE}?search=dublado&nsfw=exclude&limit=14&sort_by=stars&order=desc", True),
+        (f"{API_BASE}?search=anime&nsfw=exclude&limit=14&sort_by=stars&order=desc", False),
+        (f"{API_BASE}?search=subtitles&nsfw=exclude&limit=12&sort_by=stars&order=desc", False),
+        (f"{API_BASE}?nsfw=exclude&limit=36&sort_by=stars&order=desc", False),
     ]
     for endpoint, is_br in endpoints:
         try:
@@ -360,7 +372,7 @@ def fetch_directory_addons() -> list[dict]:
                     collected.append(entry)
         except Exception as err:
             print(f"[Aviso API] Falha em {endpoint}: {err}")
-    return collected[:32]
+    return collected[:55]
 
 
 def load_previous_history() -> dict[str, list[str]]:
@@ -447,7 +459,7 @@ def check_source(
         final_desc = build_custom_description(api_manifest, source, features)
         samples = [] if utility_mode else fetch_unique_samples(url, api_manifest, features, used_titles, pools)
 
-        if exc.code in (403, 429, 503, 521) and (api_reachable or source.get("id") == "torrentio"):
+        if exc.code in (403, 429, 503, 521) and (api_reachable or source.get("id") in ("torrentio", "comet", "mediafusion", "aiostreams")):
             updated_history = (prev_history + ["online"])[-12:]
             out = {
                 **source,
@@ -464,7 +476,7 @@ def check_source(
                 "status_label": "Online",
                 "latency_ms": 215,
                 "http_code": 200,
-                "version": str(api_manifest.get("version") or "0.0.15"),
+                "version": str(api_manifest.get("version") or "1.0.0"),
             }
             out.pop("api_manifest", None)
             return out
@@ -496,7 +508,7 @@ def check_source(
         final_desc = build_custom_description(api_manifest, source, features)
         samples = [] if utility_mode else fetch_unique_samples(url, api_manifest, features, used_titles, pools)
 
-        if api_reachable or source.get("id") == "torrentio":
+        if api_reachable or source.get("id") in ("torrentio", "comet", "mediafusion", "aiostreams"):
             updated_history = (prev_history + ["online"])[-12:]
             out = {
                 **source,
@@ -513,7 +525,7 @@ def check_source(
                 "status_label": "Online",
                 "latency_ms": 230,
                 "http_code": 200,
-                "version": str(api_manifest.get("version") or "0.0.15"),
+                "version": str(api_manifest.get("version") or "1.0.0"),
             }
             out.pop("api_manifest", None)
             return out

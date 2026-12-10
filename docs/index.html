@@ -13,16 +13,20 @@
       --surface: #0a0a0d;
       --surface-active: #101016;
       --surface-elevated: #15151e;
+      --btn-uniform: #13131a;
+      --btn-border: rgba(255, 255, 255, 0.12);
       --border: rgba(255, 255, 255, 0.08);
       --border-active: rgba(167, 139, 250, 0.44);
       --text-primary: #f5f5f7;
       --text-secondary: #8c8c96;
       --accent: #a78bfa;
+      --accent-bright: #c4b5fd;
       --accent-soft: rgba(167, 139, 250, 0.14);
       --online: #34d399;
       --slow: #fbbf24;
       --offline: #f87171;
       --ease-luxe: cubic-bezier(0.16, 1, 0.3, 1);
+      --hover-grad: linear-gradient(135deg, #ffffff 0%, #a78bfa 32%, #1e1338 68%, #050507 100%);
     }
 
     * {
@@ -40,6 +44,35 @@
       -webkit-font-smoothing: antialiased;
     }
 
+    /* Top and Bottom Viewport In-Fade Masks */
+    .edge-fade-top,
+    .edge-fade-bottom {
+      position: fixed;
+      left: 0;
+      right: 0;
+      height: 92px;
+      pointer-events: none;
+      z-index: 12;
+      opacity: 0;
+      transition: opacity 0.65s var(--ease-luxe);
+    }
+
+    .edge-fade-top {
+      top: 0;
+      background: linear-gradient(to bottom, #000000 18%, rgba(0, 0, 0, 0.72) 56%, rgba(0, 0, 0, 0) 100%);
+    }
+
+    .edge-fade-bottom {
+      bottom: 0;
+      background: linear-gradient(to top, #000000 18%, rgba(0, 0, 0, 0.72) 56%, rgba(0, 0, 0, 0) 100%);
+    }
+
+    body.fx-edge-fade .edge-fade-top,
+    body.fx-edge-fade .edge-fade-bottom {
+      opacity: 1;
+    }
+
+    /* Ambient Glow */
     .ambient-glow {
       position: fixed;
       top: 6%;
@@ -50,6 +83,12 @@
       background: radial-gradient(circle, rgba(167, 139, 250, 0.09) 0%, rgba(0, 0, 0, 0) 70%);
       pointer-events: none;
       z-index: 0;
+      opacity: 0;
+      transition: opacity 0.8s var(--ease-luxe);
+    }
+
+    body.fx-ambient .ambient-glow {
+      opacity: 1;
       animation: breathe 10s ease-in-out infinite alternate;
     }
 
@@ -58,12 +97,64 @@
       100% { opacity: 1; transform: translateX(-50%) scale(1.06); }
     }
 
+    /* Interactive Purple Text Hover Growth */
+    body.fx-text-hover .hover-grow {
+      display: inline-block;
+      transition: transform 0.45s var(--ease-luxe), color 0.45s var(--ease-luxe), text-shadow 0.45s var(--ease-luxe);
+      transform-origin: center;
+    }
+
+    body.fx-text-hover .hover-grow-left {
+      display: inline-block;
+      transition: transform 0.45s var(--ease-luxe), color 0.45s var(--ease-luxe), text-shadow 0.45s var(--ease-luxe);
+      transform-origin: left center;
+    }
+
+    body.fx-text-hover .hover-grow:hover,
+    body.fx-text-hover .hover-grow-left:hover {
+      transform: scale(1.035);
+      color: var(--accent-bright) !important;
+      text-shadow: 0 0 18px rgba(167, 139, 250, 0.35);
+    }
+
+    /* Uniform Button System + Purple/Black/White Hover Gradient */
+    .u-btn {
+      background: var(--btn-uniform);
+      color: var(--text-primary);
+      border: 1px solid var(--btn-border);
+      transition:
+        background 0.55s var(--ease-luxe),
+        background-position 0.65s var(--ease-luxe),
+        border-color 0.55s var(--ease-luxe),
+        color 0.55s var(--ease-luxe),
+        transform 0.45s var(--ease-luxe),
+        box-shadow 0.55s var(--ease-luxe);
+      background-size: 220% 220%;
+      background-position: 0% 50%;
+    }
+
+    .u-btn:hover {
+      background-color: #1c1829;
+      border-color: rgba(255, 255, 255, 0.35);
+    }
+
+    body.fx-btn-gradient .u-btn:hover {
+      background-image: var(--hover-grad);
+      background-position: 100% 50%;
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.48);
+      text-shadow: 0 1px 8px rgba(0, 0, 0, 0.85);
+      box-shadow: 0 8px 26px rgba(167, 139, 250, 0.25);
+    }
+
+    /* Floating Top Navigation + Beautification Drawer */
     .top-nav-wrap {
       position: sticky;
       top: 1.15rem;
-      z-index: 15;
+      z-index: 16;
       display: flex;
-      justify-content: center;
+      flex-direction: column;
+      align-items: center;
       padding: 0 1rem;
       margin-top: 1.15rem;
     }
@@ -71,14 +162,16 @@
     .nav-pill {
       display: inline-flex;
       align-items: center;
-      gap: 0.3rem;
-      background: rgba(12, 12, 16, 0.8);
+      gap: 0.32rem;
+      background: rgba(12, 12, 16, 0.84);
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
       border: 1px solid rgba(255, 255, 255, 0.11);
       border-radius: 999px;
       padding: 0.38rem 0.48rem;
-      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.78);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.82);
+      flex-wrap: wrap;
+      justify-content: center;
     }
 
     .nav-brand {
@@ -94,23 +187,110 @@
 
     .nav-link {
       text-decoration: none;
-      color: var(--text-secondary);
-      font-size: 0.81rem;
+      font-size: 0.8rem;
       font-weight: 400;
-      padding: 0.44rem 1rem;
+      padding: 0.44rem 0.95rem;
       border-radius: 999px;
-      transition: all 0.6s var(--ease-luxe);
-    }
-
-    .nav-link:hover {
-      color: var(--text-primary);
-      background: rgba(255, 255, 255, 0.06);
     }
 
     .nav-link.active {
-      color: #000000;
-      background: var(--text-primary);
+      border-color: var(--accent);
+      box-shadow: 0 0 16px rgba(167, 139, 250, 0.2);
+    }
+
+    .beauty-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-family: inherit;
+      font-size: 0.78rem;
       font-weight: 500;
+      padding: 0.44rem 0.92rem;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .beauty-state-pill {
+      font-size: 0.65rem;
+      font-weight: 600;
+      padding: 0.12rem 0.42rem;
+      border-radius: 999px;
+      background: rgba(167, 139, 250, 0.22);
+      color: var(--accent-bright);
+    }
+
+    .beauty-panel {
+      margin-top: 0.65rem;
+      width: 100%;
+      max-width: 440px;
+      background: rgba(13, 13, 18, 0.94);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid rgba(167, 139, 250, 0.34);
+      border-radius: 22px;
+      padding: 1.25rem;
+      box-shadow: 0 26px 65px rgba(0, 0, 0, 0.95);
+      display: none;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    .beauty-panel.open {
+      display: flex;
+      animation: fadeUp 0.45s var(--ease-luxe) forwards;
+    }
+
+    .beauty-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .beauty-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.8rem;
+    }
+
+    .beauty-row-label {
+      display: flex;
+      flex-direction: column;
+      gap: 0.12rem;
+    }
+
+    .beauty-row-label span {
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .beauty-row-label small {
+      font-size: 0.7rem;
+      color: var(--text-secondary);
+      font-weight: 300;
+    }
+
+    .toggle-pill {
+      min-width: 56px;
+      padding: 0.3rem 0.65rem;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.71rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--btn-border);
+      background: #14141c;
+      color: var(--text-secondary);
+      transition: all 0.4s var(--ease-luxe);
+    }
+
+    .toggle-pill.is-on {
+      background: rgba(167, 139, 250, 0.22);
+      border-color: var(--accent);
+      color: #ffffff;
     }
 
     .container {
@@ -119,7 +299,7 @@
       width: 100%;
       max-width: 1200px;
       margin: 0 auto;
-      padding: 2rem 1.25rem 5rem;
+      padding: 2.2rem 1.25rem 5.5rem;
     }
 
     header {
@@ -175,19 +355,12 @@
     }
 
     .combo-trigger {
-      background: var(--accent-soft);
-      color: var(--accent);
-      border: 1px solid rgba(167, 139, 250, 0.35);
-      padding: 0.25rem 0.7rem;
+      padding: 0.28rem 0.78rem;
       border-radius: 999px;
+      font-family: inherit;
       font-size: 0.74rem;
       font-weight: 500;
       cursor: pointer;
-      transition: all 0.5s var(--ease-luxe);
-    }
-
-    .combo-trigger:hover {
-      background: rgba(167, 139, 250, 0.25);
     }
 
     .controls-top {
@@ -209,33 +382,19 @@
     .funnel-btn {
       display: inline-flex;
       align-items: center;
-      gap: 0.45rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-      padding: 0.46rem 1rem;
+      justify-content: center;
+      padding: 0.48rem 1.05rem;
       border-radius: 999px;
+      font-family: inherit;
       font-size: 0.79rem;
       cursor: pointer;
-      transition: all 0.6s var(--ease-luxe);
     }
 
-    .funnel-btn:hover,
     .funnel-btn.active {
-      color: var(--text-primary);
-      border-color: rgba(255, 255, 255, 0.28);
-      background: var(--surface-active);
+      border-color: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 0 18px rgba(167, 139, 250, 0.22);
     }
-
-    .f-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-    }
-    .f-online { background: var(--online); }
-    .f-plugin { background: var(--accent); }
-    .f-bad { background: var(--slow); }
-    .f-offline { background: var(--offline); }
 
     .search-input {
       width: 100%;
@@ -292,6 +451,10 @@
         background 1.15s var(--ease-luxe);
       will-change: transform, opacity;
       user-select: none;
+    }
+
+    body:not(.fx-ambient) .stage-card {
+      transition: transform 0.35s ease, opacity 0.35s ease;
     }
 
     .stage-card.pos-center {
@@ -666,49 +829,11 @@
       padding: 0.58rem 0.65rem;
       border-radius: 12px;
       cursor: pointer;
-      border: 1px solid var(--border);
-      transition: all 0.5s var(--ease-luxe);
-    }
-
-    .btn-primary {
-      background: var(--text-primary);
-      color: #000000;
-      border-color: var(--text-primary);
-    }
-
-    .btn-primary:hover {
-      opacity: 0.88;
     }
 
     .btn-web {
       flex: 0 0 auto;
-      padding: 0.58rem 0.72rem;
-      background: rgba(52, 211, 153, 0.13);
-      color: var(--online);
-      border-color: rgba(52, 211, 153, 0.3);
-    }
-
-    .btn-web:hover {
-      background: rgba(52, 211, 153, 0.22);
-    }
-
-    .btn-config {
-      background: var(--accent-soft);
-      color: var(--accent);
-      border-color: rgba(167, 139, 250, 0.34);
-    }
-
-    .btn-config:hover {
-      background: rgba(167, 139, 250, 0.24);
-    }
-
-    .btn-ghost {
-      background: rgba(255, 255, 255, 0.03);
-      color: var(--text-primary);
-    }
-
-    .btn-ghost:hover {
-      background: rgba(255, 255, 255, 0.09);
+      padding: 0.58rem 0.75rem;
     }
 
     .controls-bottom {
@@ -723,18 +848,12 @@
       width: 40px;
       height: 40px;
       border-radius: 50%;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--text-primary);
       display: grid;
       place-items: center;
       cursor: pointer;
-      transition: all 0.55s var(--ease-luxe);
     }
 
     .arrow-btn:hover {
-      background: var(--surface-active);
-      border-color: rgba(255, 255, 255, 0.25);
       transform: scale(1.06);
     }
 
@@ -778,7 +897,7 @@
     }
 
     .toast-link {
-      color: var(--online);
+      color: var(--accent-bright);
       font-weight: 500;
       text-decoration: underline;
       white-space: nowrap;
@@ -947,15 +1066,11 @@
       text-decoration: none;
       font-size: 0.76rem;
       font-weight: 500;
-      color: #000000;
-      background: var(--text-primary);
       padding: 0.48rem 0.85rem;
       border-radius: 10px;
-      transition: opacity 0.4s var(--ease-luxe), transform 0.4s var(--ease-luxe);
     }
 
     .dl-btn:hover {
-      opacity: 0.88;
       transform: scale(1.03);
     }
 
@@ -968,21 +1083,17 @@
     }
 
     .guide-tab {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
       padding: 0.55rem 1.2rem;
       border-radius: 999px;
+      font-family: inherit;
       font-size: 0.82rem;
       cursor: pointer;
-      transition: all 0.55s var(--ease-luxe);
     }
 
     .guide-tab.active {
-      color: #000000;
-      background: var(--text-primary);
-      border-color: var(--text-primary);
-      font-weight: 500;
+      border-color: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 0 18px rgba(167, 139, 250, 0.22);
     }
 
     .guide-grid {
@@ -1056,7 +1167,7 @@
       display: none;
       align-items: center;
       justify-content: center;
-      z-index: 20;
+      z-index: 25;
       padding: 1.25rem;
     }
 
@@ -1125,38 +1236,94 @@
     }
   </style>
 </head>
-<body id="home">
+<body id="home" class="fx-btn-gradient fx-text-hover fx-edge-fade fx-inertial fx-ambient">
+  <div class="edge-fade-top"></div>
+  <div class="edge-fade-bottom"></div>
   <div class="ambient-glow"></div>
 
   <nav class="top-nav-wrap" aria-label="Navegação Principal">
     <div class="nav-pill">
-      <span class="nav-brand">ADDONS MAP</span>
-      <a href="#home" class="nav-link active" data-target="home">Home</a>
-      <a href="#downloads" class="nav-link" data-target="downloads">Downloads</a>
-      <a href="#tutorial" class="nav-link" data-target="tutorial">Tutorial</a>
+      <span class="nav-brand hover-grow">ADDONS MAP</span>
+      <a href="#home" class="nav-link u-btn active" data-target="home">Home</a>
+      <a href="#downloads" class="nav-link u-btn" data-target="downloads">Downloads</a>
+      <a href="#tutorial" class="nav-link u-btn" data-target="tutorial">Tutorial</a>
+      <button type="button" class="beauty-btn u-btn" id="toggle-beauty-panel">
+        <span>Embelezamento</span>
+        <span class="beauty-state-pill" id="beauty-master-badge">ON</span>
+      </button>
+    </div>
+
+    <div class="beauty-panel" id="beauty-panel">
+      <div class="beauty-header">
+        <div>
+          <div class="eyebrow" style="margin-bottom: 0.15rem;">Estúdio Visual</div>
+          <strong style="font-size: 0.92rem;">Personalizar Efeitos da Página</strong>
+        </div>
+        <button type="button" class="toggle-pill is-on" id="master-fx-toggle">TUDO ON</button>
+      </div>
+
+      <div class="beauty-row">
+        <div class="beauty-row-label">
+          <span>Gradiente nos Botões</span>
+          <small>Roxo, preto e branco ao passar o mouse</small>
+        </div>
+        <button type="button" class="toggle-pill is-on" data-fx="btnGradient">ON</button>
+      </div>
+
+      <div class="beauty-row">
+        <div class="beauty-row-label">
+          <span>Texto Interativo Roxo</span>
+          <small>Textos crescem suavemente com brilho roxo no hover</small>
+        </div>
+        <button type="button" class="toggle-pill is-on" data-fx="textHover">ON</button>
+      </div>
+
+      <div class="beauty-row">
+        <div class="beauty-row-label">
+          <span>Fade Superior & Inferior</span>
+          <small>Conteúdo some suavemente nas bordas ao rolar</small>
+        </div>
+        <button type="button" class="toggle-pill is-on" data-fx="edgeFade">ON</button>
+      </div>
+
+      <div class="beauty-row">
+        <div class="beauty-row-label">
+          <span>Deslize Lento Inercial</span>
+          <small>Rolagem suave estilo portfólio de TI</small>
+        </div>
+        <button type="button" class="toggle-pill is-on" data-fx="inertial">ON</button>
+      </div>
+
+      <div class="beauty-row">
+        <div class="beauty-row-label">
+          <span>Brilho OLED & Transições</span>
+          <small>Luz ambiente roxa e animações fluidas</small>
+        </div>
+        <button type="button" class="toggle-pill is-on" data-fx="ambient">ON</button>
+      </div>
     </div>
   </nav>
 
   <main class="container">
     <header>
-      <div class="eyebrow">Addons Map BR • Stremio API + Nuvio + CloudStream</div>
-      <h1>Radar & Catálogo Brasileiro</h1>
+      <div class="eyebrow hover-grow">Addons Map BR • Stremio API + Nuvio + CloudStream</div>
+      <h1 class="hover-grow">Radar & Catálogo Brasileiro</h1>
       <div class="meta-strip">
         <span class="dot-live"></span>
-        <span id="online-count">Sincronizando...</span>
+        <span id="online-count" class="hover-grow">Sincronizando...</span>
         <span>•</span>
-        <span id="updated-at">Aguardando dados</span>
-        <button class="combo-trigger" id="open-combo-btn">Combo BR Recomendado</button>
+        <span id="updated-at" class="hover-grow">Aguardando dados</span>
+        <button class="combo-trigger u-btn" id="open-combo-btn">Combo BR Recomendado</button>
       </div>
     </header>
 
     <div class="controls-top">
       <div class="funnel-bar">
-        <button class="funnel-btn active" data-filter="all">Todos (<span id="cnt-all">0</span>)</button>
-        <button class="funnel-btn" data-filter="online"><span class="f-dot f-online"></span>Online (<span id="cnt-online">0</span>)</button>
-        <button class="funnel-btn" data-filter="plugins"><span class="f-dot f-plugin"></span>Plugins Nuvio / CS (<span id="cnt-plugins">0</span>)</button>
-        <button class="funnel-btn" data-filter="bad"><span class="f-dot f-bad"></span>Ruim / Lento (<span id="cnt-bad">0</span>)</button>
-        <button class="funnel-btn" data-filter="offline"><span class="f-dot f-offline"></span>Offline (<span id="cnt-offline">0</span>)</button>
+        <button class="funnel-btn u-btn active" data-filter="all">Todos (<span id="cnt-all">0</span>)</button>
+        <button class="funnel-btn u-btn" data-filter="online">Online (<span id="cnt-online">0</span>)</button>
+        <button class="funnel-btn u-btn" data-filter="plugins">Plugins Nuvio / CS (<span id="cnt-plugins">0</span>)</button>
+        <button class="funnel-btn u-btn" data-filter="bad">Ruim / Lento (<span id="cnt-bad">0</span>)</button>
+        <button class="funnel-btn u-btn" data-filter="offline">Offline (<span id="cnt-offline">0</span>)</button>
       </div>
       <input type="search" class="search-input" id="search-box" placeholder="Buscar addon, plugin ou recurso..." autocomplete="off" />
     </div>
@@ -1164,24 +1331,24 @@
     <section class="stage-wrapper" id="stage"></section>
 
     <div class="controls-bottom">
-      <button class="arrow-btn" id="prev-btn" aria-label="Anterior">&#8592;</button>
-      <div class="counter-pill" id="slide-counter">1 / 1</div>
-      <button class="arrow-btn" id="next-btn" aria-label="Próximo">&#8594;</button>
+      <button class="arrow-btn u-btn" id="prev-btn" aria-label="Anterior">&#8592;</button>
+      <div class="counter-pill hover-grow" id="slide-counter">1 / 1</div>
+      <button class="arrow-btn u-btn" id="next-btn" aria-label="Próximo">&#8594;</button>
     </div>
 
     <section class="section-block reveal-section" id="downloads">
       <div class="section-header">
-        <div class="eyebrow">Aplicativos Oficiais</div>
-        <h2>Baixar Nuvio, Stremio & CloudStream</h2>
-        <p>Escolha sua plataforma abaixo para baixar o player oficial no celular, TV ou computador.</p>
+        <div class="eyebrow hover-grow">Aplicativos Oficiais</div>
+        <h2 class="hover-grow">Baixar Nuvio, Stremio & CloudStream</h2>
+        <p class="hover-grow">Escolha sua plataforma abaixo para baixar o player oficial no celular, TV ou computador.</p>
       </div>
 
       <div class="downloads-grid">
         <div class="app-download-panel">
           <div class="app-panel-head">
             <div>
-              <h3>Nuvio Streaming</h3>
-              <p>Interface moderna com suporte nativo a addons Stremio, plugins JS e repositórios CloudStream.</p>
+              <h3 class="hover-grow-left">Nuvio Streaming</h3>
+              <p class="hover-grow-left">Interface moderna com suporte nativo a addons Stremio, plugins JS e repositórios CloudStream.</p>
             </div>
             <span class="app-tag-pill">Open Source</span>
           </div>
@@ -1190,45 +1357,45 @@
             <div class="platform-row">
               <div class="platform-info">
                 <div class="platform-title-line">
-                  <span class="platform-name">Android (Celular & Tablet)</span>
+                  <span class="platform-name hover-grow-left">Android (Celular & Tablet)</span>
                   <span class="plat-badge badge-android">Android APK</span>
                 </div>
-                <span class="platform-sub">Versão oficial Mobile ARM64 / Universal</span>
+                <span class="platform-sub hover-grow-left">Versão oficial Mobile ARM64 / Universal</span>
               </div>
-              <a class="dl-btn" href="https://github.com/tapframe/NuvioStreaming/releases/latest" target="_blank" rel="noopener">Baixar &#8599;</a>
+              <a class="dl-btn u-btn" href="https://github.com/tapframe/NuvioStreaming/releases/latest" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
 
             <div class="platform-row">
               <div class="platform-info">
                 <div class="platform-title-line">
-                  <span class="platform-name">Smart TV & TV Box</span>
+                  <span class="platform-name hover-grow-left">Smart TV & TV Box</span>
                   <span class="plat-badge badge-tv">Android TV</span>
                 </div>
-                <span class="platform-sub">Otimizado para controle remoto, Google TV e Fire Stick</span>
+                <span class="platform-sub hover-grow-left">Otimizado para controle remoto, Google TV e Fire Stick</span>
               </div>
-              <a class="dl-btn" href="https://github.com/tapframe/NuvioStreaming/releases/latest" target="_blank" rel="noopener">Baixar &#8599;</a>
+              <a class="dl-btn u-btn" href="https://github.com/tapframe/NuvioStreaming/releases/latest" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
 
             <div class="platform-row">
               <div class="platform-info">
                 <div class="platform-title-line">
-                  <span class="platform-name">Computador (Windows & Linux)</span>
+                  <span class="platform-name hover-grow-left">Computador (Windows & Linux)</span>
                   <span class="plat-badge badge-win">PC Desktop</span>
                 </div>
-                <span class="platform-sub">Instalador para desktop (.exe / AppImage)</span>
+                <span class="platform-sub hover-grow-left">Instalador para desktop (.exe / AppImage)</span>
               </div>
-              <a class="dl-btn" href="https://github.com/tapframe/NuvioStreaming/releases/latest" target="_blank" rel="noopener">Baixar &#8599;</a>
+              <a class="dl-btn u-btn" href="https://github.com/tapframe/NuvioStreaming/releases/latest" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
 
             <div class="platform-row">
               <div class="platform-info">
                 <div class="platform-title-line">
-                  <span class="platform-name">iPhone, iPad & Apple TV</span>
+                  <span class="platform-name hover-grow-left">iPhone, iPad & Apple TV</span>
                   <span class="plat-badge badge-ios">iOS / tvOS</span>
                 </div>
-                <span class="platform-sub">Pacote IPA / TestFlight oficial do projeto</span>
+                <span class="platform-sub hover-grow-left">Pacote IPA / TestFlight oficial do projeto</span>
               </div>
-              <a class="dl-btn" href="https://github.com/tapframe/NuvioStreaming/releases/latest" target="_blank" rel="noopener">Baixar &#8599;</a>
+              <a class="dl-btn u-btn" href="https://github.com/tapframe/NuvioStreaming/releases/latest" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
           </div>
         </div>
@@ -1236,8 +1403,8 @@
         <div class="app-download-panel">
           <div class="app-panel-head">
             <div>
-              <h3>Stremio</h3>
-              <p>Plataforma multiplataforma com sincronização automática de conta e addons na nuvem.</p>
+              <h3 class="hover-grow-left">Stremio</h3>
+              <p class="hover-grow-left">Plataforma multiplataforma com sincronização automática de conta e addons na nuvem.</p>
             </div>
             <span class="app-tag-pill">Oficial</span>
           </div>
@@ -1246,56 +1413,56 @@
             <div class="platform-row">
               <div class="platform-info">
                 <div class="platform-title-line">
-                  <span class="platform-name">Windows (PC)</span>
+                  <span class="platform-name hover-grow-left">Windows (PC)</span>
                   <span class="plat-badge badge-win">Windows .EXE</span>
                 </div>
-                <span class="platform-sub">Windows 10 e 11 (64-bit)</span>
+                <span class="platform-sub hover-grow-left">Windows 10 e 11 (64-bit)</span>
               </div>
-              <a class="dl-btn" href="https://www.stremio.com/downloads" target="_blank" rel="noopener">Baixar &#8599;</a>
+              <a class="dl-btn u-btn" href="https://www.stremio.com/downloads" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
 
             <div class="platform-row">
               <div class="platform-info">
                 <div class="platform-title-line">
-                  <span class="platform-name">Android (Celular & TV)</span>
+                  <span class="platform-name hover-grow-left">Android (Celular & TV)</span>
                   <span class="plat-badge badge-android">Android / TV</span>
                 </div>
-                <span class="platform-sub">Google Play Store ou APK direto do site oficial</span>
+                <span class="platform-sub hover-grow-left">Google Play Store ou APK direto do site oficial</span>
               </div>
-              <a class="dl-btn" href="https://www.stremio.com/downloads" target="_blank" rel="noopener">Baixar &#8599;</a>
+              <a class="dl-btn u-btn" href="https://www.stremio.com/downloads" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
 
             <div class="platform-row">
               <div class="platform-info">
                 <div class="platform-title-line">
-                  <span class="platform-name">macOS (MacBook & iMac)</span>
+                  <span class="platform-name hover-grow-left">macOS (MacBook & iMac)</span>
                   <span class="plat-badge badge-mac">macOS .DMG</span>
                 </div>
-                <span class="platform-sub">Compatível com Apple Silicon (M1/M2/M3/M4) e Intel</span>
+                <span class="platform-sub hover-grow-left">Compatível com Apple Silicon (M1/M2/M3/M4) e Intel</span>
               </div>
-              <a class="dl-btn" href="https://www.stremio.com/downloads" target="_blank" rel="noopener">Baixar &#8599;</a>
+              <a class="dl-btn u-btn" href="https://www.stremio.com/downloads" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
 
             <div class="platform-row">
               <div class="platform-info">
                 <div class="platform-title-line">
-                  <span class="platform-name">Linux</span>
+                  <span class="platform-name hover-grow-left">Linux</span>
                   <span class="plat-badge badge-linux">Flatpak / DEB</span>
                 </div>
-                <span class="platform-sub">Ubuntu, Debian, Fedora e Arch Linux</span>
+                <span class="platform-sub hover-grow-left">Ubuntu, Debian, Fedora e Arch Linux</span>
               </div>
-              <a class="dl-btn" href="https://www.stremio.com/downloads" target="_blank" rel="noopener">Baixar &#8599;</a>
+              <a class="dl-btn u-btn" href="https://www.stremio.com/downloads" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
 
             <div class="platform-row">
               <div class="platform-info">
                 <div class="platform-title-line">
-                  <span class="platform-name">iPhone & iPad (Web)</span>
+                  <span class="platform-name hover-grow-left">iPhone & iPad (Web)</span>
                   <span class="plat-badge badge-ios">iOS / Web</span>
                 </div>
-                <span class="platform-sub">Acesso via Safari (Adicionar à Tela de Início)</span>
+                <span class="platform-sub hover-grow-left">Acesso via Safari (Adicionar à Tela de Início)</span>
               </div>
-              <a class="dl-btn" href="https://web.stremio.com/" target="_blank" rel="noopener">Abrir &#8599;</a>
+              <a class="dl-btn u-btn" href="https://web.stremio.com/" target="_blank" rel="noopener">Abrir &#8599;</a>
             </div>
           </div>
         </div>
@@ -1303,8 +1470,8 @@
         <div class="app-download-panel">
           <div class="app-panel-head">
             <div>
-              <h3>CloudStream</h3>
-              <p>Player Android open-source focado em extensões Kotlin (.cs3) brasileiras e sem anúncios.</p>
+              <h3 class="hover-grow-left">CloudStream</h3>
+              <p class="hover-grow-left">Player Android open-source focado em extensões Kotlin (.cs3) brasileiras e sem anúncios.</p>
             </div>
             <span class="app-tag-pill">Android / TV</span>
           </div>
@@ -1313,34 +1480,34 @@
             <div class="platform-row">
               <div class="platform-info">
                 <div class="platform-title-line">
-                  <span class="platform-name">Android (Celular & Tablet)</span>
+                  <span class="platform-name hover-grow-left">Android (Celular & Tablet)</span>
                   <span class="plat-badge badge-android">Android APK</span>
                 </div>
-                <span class="platform-sub">Versão Stable ou Pre-release oficial</span>
+                <span class="platform-sub hover-grow-left">Versão Stable ou Pre-release oficial</span>
               </div>
-              <a class="dl-btn" href="https://github.com/recloudstream/cloudstream/releases" target="_blank" rel="noopener">Baixar &#8599;</a>
+              <a class="dl-btn u-btn" href="https://github.com/recloudstream/cloudstream/releases" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
 
             <div class="platform-row">
               <div class="platform-info">
                 <div class="platform-title-line">
-                  <span class="platform-name">Android TV & TV Box</span>
+                  <span class="platform-name hover-grow-left">Android TV & TV Box</span>
                   <span class="plat-badge badge-tv">Android TV</span>
                 </div>
-                <span class="platform-sub">Compatível com layout de TV e controle remoto</span>
+                <span class="platform-sub hover-grow-left">Compatível com layout de TV e controle remoto</span>
               </div>
-              <a class="dl-btn" href="https://github.com/recloudstream/cloudstream/releases" target="_blank" rel="noopener">Baixar &#8599;</a>
+              <a class="dl-btn u-btn" href="https://github.com/recloudstream/cloudstream/releases" target="_blank" rel="noopener">Baixar &#8599;</a>
             </div>
 
             <div class="platform-row">
               <div class="platform-info">
                 <div class="platform-title-line">
-                  <span class="platform-name">Guia & Ecossistema BR</span>
+                  <span class="platform-name hover-grow-left">Guia & Ecossistema BR</span>
                   <span class="plat-badge badge-linux">Docs PT-BR</span>
                 </div>
-                <span class="platform-sub">Repositório comunitário brasileiro com instruções</span>
+                <span class="platform-sub hover-grow-left">Repositório comunitário brasileiro com instruções</span>
               </div>
-              <a class="dl-btn" href="https://github.com/RamonMods/CloudStream" target="_blank" rel="noopener">Abrir &#8599;</a>
+              <a class="dl-btn u-btn" href="https://github.com/RamonMods/CloudStream" target="_blank" rel="noopener">Abrir &#8599;</a>
             </div>
           </div>
         </div>
@@ -1349,21 +1516,21 @@
 
     <section class="section-block reveal-section" id="tutorial">
       <div class="section-header">
-        <div class="eyebrow">Guia Rápido para Iniciantes</div>
-        <h2>Como Configurar e Instalar nos Aplicativos</h2>
-        <p>Siga os 3 passos abaixo para adicionar qualquer fonte ou repositório do carrossel.</p>
+        <div class="eyebrow hover-grow">Guia Rápido para Iniciantes</div>
+        <h2 class="hover-grow">Como Configurar e Instalar nos Aplicativos</h2>
+        <p class="hover-grow">Siga os 3 passos abaixo para adicionar qualquer fonte ou repositório do carrossel.</p>
       </div>
 
       <div class="guide-tabs">
-        <button class="guide-tab active" data-guide="nuvio">Nuvio (Addons & Plugins)</button>
-        <button class="guide-tab" data-guide="stremio">Stremio</button>
-        <button class="guide-tab" data-guide="cloudstream">CloudStream (Extensões BR)</button>
+        <button class="guide-tab u-btn active" data-guide="nuvio">Nuvio (Addons & Plugins)</button>
+        <button class="guide-tab u-btn" data-guide="stremio">Stremio</button>
+        <button class="guide-tab u-btn" data-guide="cloudstream">CloudStream (Extensões BR)</button>
       </div>
 
       <div class="guide-grid" id="guide-content"></div>
 
       <div class="guide-tip">
-        <strong>Dica importante para fontes brasileiras:</strong> Se algum addon ou repositório não carregar vídeos na sua rede, ative o DNS privado <strong>1.1.1.1</strong> (Cloudflare) ou <strong>8.8.8.8</strong> (Google) nas configurações de internet do aparelho para evitar bloqueios da operadora.
+        <span class="hover-grow"><strong>Dica importante para fontes brasileiras:</strong> Se algum addon ou repositório não carregar vídeos na sua rede, ative o DNS privado <strong>1.1.1.1</strong> (Cloudflare) ou <strong>8.8.8.8</strong> (Google) nas configurações de internet do aparelho para evitar bloqueios da operadora.</span>
       </div>
     </section>
   </main>
@@ -1378,7 +1545,7 @@
       <div class="modal-header">
         <div>
           <div class="eyebrow" style="margin-bottom: 0.2rem;">Pacote Essencial</div>
-          <h3 style="font-size: 1.2rem; font-weight: 500;">Melhores Fontes Online Agora</h3>
+          <h3 class="hover-grow-left" style="font-size: 1.2rem; font-weight: 500;">Melhores Fontes Online Agora</h3>
         </div>
         <button class="modal-close" id="close-combo-btn">&times;</button>
       </div>
@@ -1386,7 +1553,7 @@
         Selecionamos automaticamente o Pódio e as melhores fontes online neste momento:
       </p>
       <div class="combo-list" id="combo-list"></div>
-      <button class="btn btn-primary" style="width: 100%;" id="copy-all-combo">Copiar Todos os Links de Uma Vez</button>
+      <button class="btn u-btn" style="width: 100%;" id="copy-all-combo">Copiar Todos os Links de Uma Vez</button>
     </div>
   </div>
 
@@ -1396,7 +1563,7 @@
         {
           step: "1",
           title: "Configure antes (se disponível)",
-          desc: "Se o card tiver o botão roxo Configurar, clique nele primeiro para abrir o site oficial do addon, selecionar áudio/legendas em Português (PT-BR) e gerar o seu link personalizado."
+          desc: "Se o card tiver o botão Configurar, clique nele primeiro para abrir o site oficial do addon, selecionar áudio/legendas em Português (PT-BR) e gerar o seu link personalizado."
         },
         {
           step: "2",
@@ -1475,6 +1642,85 @@
         }
       ]
     };
+
+    const DEFAULT_FX = {
+      btnGradient: true,
+      textHover: true,
+      edgeFade: true,
+      inertial: true,
+      ambient: true
+    };
+
+    let fxPrefs = { ...DEFAULT_FX };
+    try {
+      const saved = JSON.parse(localStorage.getItem("addonsmap_fx_prefs") || "null");
+      if (saved && typeof saved === "object") {
+        fxPrefs = { ...DEFAULT_FX, ...saved };
+      }
+    } catch (_) {}
+
+    function syncBeautificationUI() {
+      document.body.classList.toggle("fx-btn-gradient", !!fxPrefs.btnGradient);
+      document.body.classList.toggle("fx-text-hover", !!fxPrefs.textHover);
+      document.body.classList.toggle("fx-edge-fade", !!fxPrefs.edgeFade);
+      document.body.classList.toggle("fx-inertial", !!fxPrefs.inertial);
+      document.body.classList.toggle("fx-ambient", !!fxPrefs.ambient);
+
+      const keys = Object.keys(DEFAULT_FX);
+      const activeCount = keys.filter(k => fxPrefs[k]).length;
+      const anyOn = activeCount > 0;
+
+      const badge = document.getElementById("beauty-master-badge");
+      const masterBtn = document.getElementById("master-fx-toggle");
+      badge.textContent = activeCount === keys.length ? "ON" : (anyOn ? `${activeCount}/${keys.length}` : "OFF");
+      masterBtn.textContent = anyOn ? "TUDO ON" : "TUDO OFF";
+      masterBtn.classList.toggle("is-on", anyOn);
+
+      document.querySelectorAll("[data-fx]").forEach(btn => {
+        const key = btn.dataset.fx;
+        const on = !!fxPrefs[key];
+        btn.textContent = on ? "ON" : "OFF";
+        btn.classList.toggle("is-on", on);
+      });
+
+      try {
+        localStorage.setItem("addonsmap_fx_prefs", JSON.stringify(fxPrefs));
+      } catch (_) {}
+    }
+
+    function initBeautificationControls() {
+      const panel = document.getElementById("beauty-panel");
+      const toggleBtn = document.getElementById("toggle-beauty-panel");
+      const masterBtn = document.getElementById("master-fx-toggle");
+
+      toggleBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        panel.classList.toggle("open");
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!panel.contains(e.target) && !toggleBtn.contains(e.target)) {
+          panel.classList.remove("open");
+        }
+      });
+
+      masterBtn.addEventListener("click", () => {
+        const anyOn = Object.keys(DEFAULT_FX).some(k => fxPrefs[k]);
+        const nextVal = !anyOn;
+        Object.keys(DEFAULT_FX).forEach(k => { fxPrefs[k] = nextVal; });
+        syncBeautificationUI();
+      });
+
+      document.querySelectorAll("[data-fx]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const key = btn.dataset.fx;
+          fxPrefs[key] = !fxPrefs[key];
+          syncBeautificationUI();
+        });
+      });
+
+      syncBeautificationUI();
+    }
 
     let allSources = [];
     let filteredSources = [];
@@ -1587,7 +1833,7 @@
           : `<span class="artwork-fallback">${initials}</span>`;
 
         const featuresHtml = (src.features || ["Filmes", "Séries"])
-          .map(f => `<span class="feat-chip">${f}</span>`)
+          .map(f => `<span class="feat-chip hover-grow">${f}</span>`)
           .join("");
 
         const hasSamples = !src.is_utility && Array.isArray(src.samples) && src.samples.length > 0;
@@ -1596,7 +1842,7 @@
           ? `
             <div class="samples-block">
               <div class="samples-label">
-                <span>Destaques no Catálogo</span>
+                <span class="hover-grow-left">Destaques no Catálogo</span>
                 <span>Passe ou toque</span>
               </div>
               <div class="samples-grid">
@@ -1616,8 +1862,8 @@
           : `
             <div class="utility-box">
               <div>
-                <div class="utility-tag">Resumo Rápido</div>
-                <p class="utility-text" style="margin-top: 0.4rem;">${src.quick_summary || src.description}</p>
+                <div class="utility-tag hover-grow-left">Resumo Rápido</div>
+                <p class="utility-text hover-grow-left" style="margin-top: 0.4rem;">${src.quick_summary || src.description}</p>
               </div>
               <div class="utility-hint">${src.is_plugin_repo ? "Compatível com Nuvio (Plugins) e CloudStream." : "Ativado automaticamente no player após instalar."}</div>
             </div>
@@ -1628,27 +1874,27 @@
         const barsHtml = paddedHist.map(st => `<span class="u-bar ${st}"></span>`).join("");
 
         const configBtnHtml = src.configure_url
-          ? `<a class="btn btn-config" href="${src.configure_url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Configurar</a>`
+          ? `<a class="btn u-btn" href="${src.configure_url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Configurar</a>`
           : "";
 
         const safeName = src.name.replace(/'/g, "\\'");
 
         const primaryActionHtml = src.is_plugin_repo
-          ? `<button class="btn btn-primary" onclick="copyUrl(event, this, '${src.url}')">Copiar Repositório</button>`
-          : `<button class="btn btn-primary" onclick="installAddon(event, this, '${src.url}', '${safeName}')">Instalar</button>
-             <a class="btn btn-web" href="${webInstallUrl}" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="Instalar no Stremio Web">Web &#8599;</a>
+          ? `<button class="btn u-btn" onclick="copyUrl(event, this, '${src.url}')">Copiar Repositório</button>`
+          : `<button class="btn u-btn" onclick="installAddon(event, this, '${src.url}', '${safeName}')">Instalar</button>
+             <a class="btn btn-web u-btn" href="${webInstallUrl}" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="Instalar no Stremio Web">Web &#8599;</a>
              ${configBtnHtml}`;
 
         const secondaryActionHtml = src.is_plugin_repo
           ? ""
-          : `<button class="btn btn-ghost" onclick="copyUrl(event, this, '${src.url}')">Copiar URL (Nuvio)</button>`;
+          : `<button class="btn u-btn" onclick="copyUrl(event, this, '${src.url}')">Copiar URL (Nuvio)</button>`;
 
         return `
           <article class="stage-card ${rankClass}" data-idx="${idx}" data-rank="${rankClass}">
             <div>
               ${podiumHtml}
               <div class="card-header-badges">
-                <span class="pill-origin">${src.category || src.type}</span>
+                <span class="pill-origin hover-grow">${src.category || src.type}</span>
                 <span class="status-badge status-${src.status}">
                   <span class="status-dot"></span>${src.status_label}
                 </span>
@@ -1657,8 +1903,8 @@
               <div class="hero-row">
                 <div class="artwork-box">${logoHtml}</div>
                 <div>
-                  <h2 class="card-title">${src.name}</h2>
-                  <p class="card-desc">${src.description}</p>
+                  <h2 class="card-title hover-grow-left">${src.name}</h2>
+                  <p class="card-desc hover-grow-left">${src.description}</p>
                 </div>
               </div>
 
@@ -1669,7 +1915,7 @@
 
             <div>
               <div class="uptime-row">
-                <span>Latência: <strong style="color: var(--text-primary);">${latencyText}</strong></span>
+                <span class="hover-grow-left">Latência: <strong style="color: var(--text-primary);">${latencyText}</strong></span>
                 <div class="uptime-bars" title="Histórico recente de disponibilidade">${barsHtml}</div>
               </div>
               <div class="card-actions">
@@ -1753,23 +1999,26 @@
 
       if (!isTouch) {
         window.addEventListener("wheel", (e) => {
+          if (!fxPrefs.inertial) return;
           if (document.getElementById("combo-modal").classList.contains("open")) return;
           e.preventDefault();
           targetY = Math.min(Math.max(0, targetY + e.deltaY * 0.85), maxScroll());
         }, { passive: false });
 
         window.addEventListener("scroll", () => {
-          if (Math.abs(window.scrollY - currentY) > 4) {
+          if (!fxPrefs.inertial || Math.abs(window.scrollY - currentY) > 4) {
             targetY = window.scrollY;
             currentY = window.scrollY;
           }
         }, { passive: true });
 
         function rafLoop() {
-          const diff = targetY - currentY;
-          if (Math.abs(diff) > 0.25) {
-            currentY += diff * ease;
-            window.scrollTo(0, currentY);
+          if (fxPrefs.inertial) {
+            const diff = targetY - currentY;
+            if (Math.abs(diff) > 0.25) {
+              currentY += diff * ease;
+              window.scrollTo(0, currentY);
+            }
           }
           requestAnimationFrame(rafLoop);
         }
@@ -1786,8 +2035,10 @@
           const el = document.getElementById(id);
           if (!el) return;
           const dest = id === "home" ? 0 : Math.min(el.offsetTop - 75, maxScroll());
-          if (isTouch) {
-            window.scrollTo({ top: dest, behavior: "smooth" });
+          if (isTouch || !fxPrefs.inertial) {
+            window.scrollTo({ top: dest, behavior: fxPrefs.inertial ? "smooth" : "auto" });
+            targetY = dest;
+            currentY = dest;
           } else {
             targetY = dest;
           }
@@ -1813,8 +2064,8 @@
       document.getElementById("guide-content").innerHTML = steps.map(item => `
         <div class="guide-card">
           <div class="step-num">${item.step}</div>
-          <h3>${item.title}</h3>
-          <p>${item.desc}</p>
+          <h3 class="hover-grow-left">${item.title}</h3>
+          <p class="hover-grow-left">${item.desc}</p>
         </div>
       `).join("");
     }
@@ -1824,10 +2075,10 @@
       document.getElementById("combo-list").innerHTML = bestOnline.map(s => `
         <div class="combo-row">
           <div>
-            <strong style="display: block;">${s.name}</strong>
+            <strong class="hover-grow-left" style="display: block;">${s.name}</strong>
             <span style="font-size: 0.72rem; color: var(--text-secondary);">${s.admin_badge || s.category} • ${s.latency_ms} ms</span>
           </div>
-          <button class="btn btn-ghost" style="flex: 0 0 auto; padding: 0.4rem 0.75rem;" onclick="copyUrl(event, this, '${s.url}')">Copiar</button>
+          <button class="btn u-btn" style="flex: 0 0 auto; padding: 0.4rem 0.75rem;" onclick="copyUrl(event, this, '${s.url}')">Copiar</button>
         </div>
       `).join("");
 
@@ -1878,6 +2129,7 @@
     document.querySelectorAll(".reveal-section").forEach(sec => observer.observe(sec));
 
     async function init() {
+      initBeautificationControls();
       initInertialScroll();
       renderGuide("nuvio");
       let data = FALLBACK_DATA;
