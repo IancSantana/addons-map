@@ -1,0 +1,34 @@
+﻿[
+  {
+    "id": "fenixflix",
+    "name": "FenixFlix",
+    "type": "Addon Stremio",
+    "category": "Filmes & Séries",
+    "url": "https://fenixflix.fenixhub.online/manifest.json",
+    "description": "Catálogo e streams dublados/legendados em português."
+  },
+  {
+    "id": "iracemaflix",
+    "name": "Iracemaflix",
+    "type": "Addon Stremio",
+    "category": "Filmes & Séries",
+    "url": "https://iracemaflix-addon.eu.cc/manifest.json",
+    "description": "Fontes brasileiras rápidas com suporte a filmes e séries."
+  },
+  {
+    "id": "nika",
+    "name": "Nika",
+    "type": "Addon Stremio",
+    "category": "Animes & Séries",
+    "url": "https://b4b91c1c2864-nika.baby-beamup.club/manifest.json",
+    "description": "Agregador focado em animes e lançamentos."
+  },
+  {
+    "id": "liet-nuvio",
+    "name": "Liet Nuvio",
+    "type": "Repositório Nuvio",
+    "category": "Plugins BR",
+    "url": "https://raw.githubusercontent.com/lawlietbr/liet-nuvio/refs/heads/main/manifest.json",
+    "description": "Repositório de provedores locais (Doramogo, My Wallpaper e mais)."
+  }
+]
