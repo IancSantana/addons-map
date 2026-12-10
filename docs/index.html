@@ -12,8 +12,9 @@
       --bg: #000000;
       --surface: #0a0a0d;
       --surface-active: #101016;
+      --surface-elevated: #15151e;
       --border: rgba(255, 255, 255, 0.08);
-      --border-active: rgba(167, 139, 250, 0.42);
+      --border-active: rgba(167, 139, 250, 0.44);
       --text-primary: #f5f5f7;
       --text-secondary: #8c8c96;
       --accent: #a78bfa;
@@ -41,11 +42,11 @@
 
     .ambient-glow {
       position: fixed;
-      top: 8%;
+      top: 6%;
       left: 50%;
       transform: translateX(-50%);
-      width: 720px;
-      height: 440px;
+      width: 760px;
+      height: 460px;
       background: radial-gradient(circle, rgba(167, 139, 250, 0.09) 0%, rgba(0, 0, 0, 0) 70%);
       pointer-events: none;
       z-index: 0;
@@ -61,15 +62,15 @@
       position: relative;
       z-index: 1;
       width: 100%;
-      max-width: 1180px;
+      max-width: 1200px;
       margin: 0 auto;
-      padding: 3rem 1.25rem 4.5rem;
+      padding: 2.75rem 1.25rem 4.5rem;
     }
 
     header {
       text-align: center;
-      max-width: 660px;
-      margin: 0 auto 2rem;
+      max-width: 680px;
+      margin: 0 auto 1.85rem;
       opacity: 0;
       transform: translateY(14px);
       animation: fadeUp 1s var(--ease-luxe) forwards;
@@ -84,7 +85,7 @@
       letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--accent);
-      margin-bottom: 0.55rem;
+      margin-bottom: 0.5rem;
       font-weight: 500;
     }
 
@@ -98,14 +99,16 @@
     .meta-strip {
       display: inline-flex;
       align-items: center;
-      gap: 0.85rem;
-      margin-top: 0.9rem;
-      font-size: 0.8rem;
+      gap: 0.75rem;
+      margin-top: 0.85rem;
+      font-size: 0.79rem;
       color: var(--text-secondary);
       background: var(--surface);
       border: 1px solid var(--border);
       padding: 0.42rem 1rem;
       border-radius: 999px;
+      flex-wrap: wrap;
+      justify-content: center;
     }
 
     .dot-live {
@@ -116,74 +119,67 @@
       box-shadow: 0 0 10px var(--online);
     }
 
-    .toolbar {
+    .combo-trigger {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(167, 139, 250, 0.35);
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.4s var(--ease-luxe);
+    }
+
+    .combo-trigger:hover {
+      background: rgba(167, 139, 250, 0.25);
+    }
+
+    /* Funnel Bar (Health Status Only) */
+    .funnel-bar {
       display: flex;
-      flex-direction: column;
+      justify-content: center;
       align-items: center;
-      gap: 1rem;
+      gap: 0.55rem;
+      flex-wrap: wrap;
       margin-bottom: 2rem;
     }
 
-    .search-box {
-      width: 100%;
-      max-width: 380px;
-      position: relative;
-    }
-
-    .search-input {
-      width: 100%;
+    .funnel-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
       background: var(--surface);
       border: 1px solid var(--border);
-      color: var(--text-primary);
-      padding: 0.62rem 1.1rem;
-      border-radius: 999px;
-      font-size: 0.84rem;
-      font-family: inherit;
-      outline: none;
-      text-align: center;
-      transition: all 0.5s var(--ease-luxe);
-    }
-
-    .search-input::placeholder {
       color: var(--text-secondary);
-    }
-
-    .search-input:focus {
-      border-color: var(--border-active);
-      background: var(--surface-active);
-      box-shadow: 0 0 24px rgba(167, 139, 250, 0.1);
-    }
-
-    .filters {
-      display: flex;
-      justify-content: center;
-      gap: 0.5rem;
-      flex-wrap: wrap;
-    }
-
-    .filter-btn {
-      background: transparent;
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-      padding: 0.44rem 0.95rem;
+      padding: 0.48rem 1.05rem;
       border-radius: 999px;
-      font-size: 0.79rem;
+      font-size: 0.8rem;
       cursor: pointer;
       transition: all 0.5s var(--ease-luxe);
     }
 
-    .filter-btn:hover,
-    .filter-btn.active {
+    .funnel-btn:hover,
+    .funnel-btn.active {
       color: var(--text-primary);
-      border-color: rgba(255, 255, 255, 0.24);
+      border-color: rgba(255, 255, 255, 0.26);
       background: var(--surface-active);
     }
+
+    .f-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+    }
+    .f-online { background: var(--online); }
+    .f-bad { background: var(--slow); }
+    .f-offline { background: var(--offline); }
 
     /* Stage Coverflow 3-Card Layout */
     .stage-wrapper {
       position: relative;
       width: 100%;
-      height: 500px;
+      height: 615px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -192,12 +188,12 @@
 
     .stage-card {
       position: absolute;
-      width: 340px;
-      min-height: 468px;
+      width: 375px;
+      min-height: 585px;
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 26px;
-      padding: 1.75rem 1.6rem;
+      border-radius: 28px;
+      padding: 1.55rem 1.45rem;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -218,19 +214,19 @@
       z-index: 3;
       background: var(--surface-active);
       border-color: var(--border-active);
-      box-shadow: 0 28px 70px -15px rgba(0, 0, 0, 0.95), 0 0 40px rgba(167, 139, 250, 0.08);
+      box-shadow: 0 30px 75px -15px rgba(0, 0, 0, 0.95), 0 0 42px rgba(167, 139, 250, 0.09);
     }
 
     .stage-card.pos-left {
-      transform: translateX(-355px) scale(0.84);
-      opacity: 0.46;
+      transform: translateX(-385px) scale(0.84);
+      opacity: 0.44;
       z-index: 2;
       cursor: pointer;
     }
 
     .stage-card.pos-right {
-      transform: translateX(355px) scale(0.84);
-      opacity: 0.46;
+      transform: translateX(385px) scale(0.84);
+      opacity: 0.44;
       z-index: 2;
       cursor: pointer;
     }
@@ -238,18 +234,18 @@
     .stage-card.pos-left:hover,
     .stage-card.pos-right:hover {
       opacity: 0.78;
-      border-color: rgba(255, 255, 255, 0.2);
+      border-color: rgba(255, 255, 255, 0.22);
     }
 
     .stage-card.pos-hidden-left {
-      transform: translateX(-640px) scale(0.7);
+      transform: translateX(-680px) scale(0.7);
       opacity: 0;
       z-index: 1;
       pointer-events: none;
     }
 
     .stage-card.pos-hidden-right {
-      transform: translateX(640px) scale(0.7);
+      transform: translateX(680px) scale(0.7);
       opacity: 0;
       z-index: 1;
       pointer-events: none;
@@ -263,27 +259,27 @@
     }
 
     .pill-origin {
-      font-size: 0.7rem;
+      font-size: 0.69rem;
       color: var(--text-secondary);
       background: rgba(255, 255, 255, 0.04);
-      padding: 0.3rem 0.65rem;
+      padding: 0.28rem 0.62rem;
       border-radius: 999px;
     }
 
     .status-badge {
       display: inline-flex;
       align-items: center;
-      gap: 0.38rem;
-      font-size: 0.74rem;
+      gap: 0.36rem;
+      font-size: 0.72rem;
       font-weight: 500;
-      padding: 0.3rem 0.7rem;
+      padding: 0.28rem 0.68rem;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.04);
     }
 
     .status-online { color: var(--online); }
-    .status-slow { color: var(--slow); }
-    .status-offline, .status-degraded { color: var(--offline); }
+    .status-slow, .status-degraded { color: var(--slow); }
+    .status-offline { color: var(--offline); }
 
     .status-dot {
       width: 6px;
@@ -292,95 +288,215 @@
       background: currentColor;
     }
 
+    .hero-row {
+      display: flex;
+      align-items: center;
+      gap: 0.95rem;
+      text-align: left;
+      margin-top: 1rem;
+    }
+
     .artwork-box {
-      position: relative;
-      width: 92px;
-      height: 92px;
-      margin: 1.15rem auto 0.95rem;
-      border-radius: 24px;
+      flex-shrink: 0;
+      width: 64px;
+      height: 64px;
+      border-radius: 18px;
       background: #14141b;
       border: 1px solid rgba(255, 255, 255, 0.1);
       display: grid;
       place-items: center;
       overflow: hidden;
-      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.65);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.65);
     }
 
     .artwork-box img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transition: transform 0.8s var(--ease-luxe);
-    }
-
-    .pos-center .artwork-box img {
-      transform: scale(1.03);
     }
 
     .artwork-fallback {
-      font-size: 1.7rem;
+      font-size: 1.3rem;
       font-weight: 600;
-      letter-spacing: -0.04em;
       color: var(--accent);
     }
 
     .card-title {
-      font-size: 1.28rem;
+      font-size: 1.18rem;
       font-weight: 500;
       letter-spacing: -0.02em;
-      margin-bottom: 0.4rem;
+      margin-bottom: 0.22rem;
     }
 
     .card-desc {
-      font-size: 0.83rem;
+      font-size: 0.79rem;
       color: var(--text-secondary);
-      line-height: 1.5;
+      line-height: 1.42;
       font-weight: 300;
       display: -webkit-box;
-      -webkit-line-clamp: 3;
+      -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
 
-    .metrics-bar {
+    .feature-tags {
       display: flex;
-      justify-content: space-around;
-      padding: 0.78rem 0;
-      margin-top: 1rem;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-top: 0.85rem;
+    }
+
+    .feat-chip {
+      font-size: 0.68rem;
+      color: var(--text-primary);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+    }
+
+    /* 3 Famous Contents Showcase */
+    .samples-block {
+      margin-top: 0.9rem;
+      text-align: left;
+    }
+
+    .samples-label {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-secondary);
+      margin-bottom: 0.45rem;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .samples-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.5rem;
+    }
+
+    .sample-item {
+      position: relative;
+      border-radius: 11px;
+      overflow: hidden;
+      background: #13131a;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      aspect-ratio: 2 / 2.75;
+      cursor: pointer;
+    }
+
+    .sample-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s var(--ease-luxe), filter 0.6s var(--ease-luxe);
+    }
+
+    .sample-imdb {
+      position: absolute;
+      top: 5px;
+      right: 5px;
+      background: rgba(0, 0, 0, 0.82);
+      backdrop-filter: blur(6px);
+      color: #fbbf24;
+      font-size: 0.64rem;
+      font-weight: 600;
+      padding: 0.16rem 0.38rem;
+      border-radius: 6px;
+      border: 1px solid rgba(251, 191, 36, 0.28);
+    }
+
+    .sample-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.96) 20%, rgba(0, 0, 0, 0.72) 70%, rgba(0, 0, 0, 0.35) 100%);
+      padding: 0.48rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      opacity: 0;
+      transition: opacity 0.4s var(--ease-luxe);
+    }
+
+    .sample-item:hover .sample-overlay,
+    .sample-item.active-sample .sample-overlay {
+      opacity: 1;
+    }
+
+    .sample-item:hover img {
+      transform: scale(1.06);
+    }
+
+    .sample-title {
+      font-size: 0.69rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.2;
+      margin-bottom: 0.22rem;
+    }
+
+    .sample-desc {
+      font-size: 0.61rem;
+      color: #c7c7d1;
+      line-height: 1.3;
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* Uptime History Bars + Metrics */
+    .uptime-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-top: 0.85rem;
+      padding-top: 0.7rem;
       border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       color: var(--text-secondary);
     }
 
-    .metrics-bar strong {
-      display: block;
-      color: var(--text-primary);
-      font-size: 0.84rem;
-      font-weight: 500;
-      margin-top: 0.12rem;
+    .uptime-bars {
+      display: flex;
+      gap: 3px;
+      align-items: center;
     }
+
+    .u-bar {
+      width: 4px;
+      height: 13px;
+      border-radius: 2px;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .u-bar.online { background: var(--online); }
+    .u-bar.slow, .u-bar.degraded { background: var(--slow); }
+    .u-bar.offline { background: var(--offline); }
 
     .card-actions {
       display: flex;
       flex-direction: column;
-      gap: 0.5rem;
-      margin-top: 1rem;
+      gap: 0.45rem;
+      margin-top: 0.85rem;
     }
 
     .actions-row {
       display: flex;
-      gap: 0.5rem;
+      gap: 0.45rem;
     }
 
     .btn {
       flex: 1;
       text-align: center;
       text-decoration: none;
-      font-size: 0.79rem;
+      font-size: 0.78rem;
       font-weight: 500;
-      padding: 0.64rem 0.8rem;
-      border-radius: 13px;
+      padding: 0.6rem 0.75rem;
+      border-radius: 12px;
       cursor: pointer;
       border: 1px solid var(--border);
       transition: all 0.45s var(--ease-luxe);
@@ -394,18 +510,16 @@
 
     .btn-primary:hover {
       opacity: 0.88;
-      transform: translateY(-1px);
     }
 
     .btn-config {
       background: var(--accent-soft);
       color: var(--accent);
-      border-color: rgba(167, 139, 250, 0.32);
+      border-color: rgba(167, 139, 250, 0.34);
     }
 
     .btn-config:hover {
       background: rgba(167, 139, 250, 0.24);
-      border-color: var(--accent);
     }
 
     .btn-ghost {
@@ -422,7 +536,7 @@
       align-items: center;
       justify-content: center;
       gap: 1.15rem;
-      margin-top: 1.25rem;
+      margin-top: 1.15rem;
     }
 
     .arrow-btn {
@@ -451,7 +565,7 @@
       border: 1px solid var(--border);
       padding: 0.45rem 1rem;
       border-radius: 999px;
-      min-width: 90px;
+      min-width: 92px;
       text-align: center;
     }
 
@@ -570,15 +684,75 @@
       font-weight: 500;
     }
 
-    @media (max-width: 860px) {
-      .stage-card { width: 310px; min-height: 455px; }
-      .stage-card.pos-left { transform: translateX(-235px) scale(0.8); opacity: 0.3; }
-      .stage-card.pos-right { transform: translateX(235px) scale(0.8); opacity: 0.3; }
+    /* Combo BR Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.82);
+      backdrop-filter: blur(10px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 20;
+      padding: 1.25rem;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--surface-active);
+      border: 1px solid var(--border-active);
+      border-radius: 24px;
+      max-width: 480px;
+      width: 100%;
+      padding: 1.85rem;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.95);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.75rem;
+    }
+
+    .modal-close {
+      background: transparent;
+      border: none;
+      color: var(--text-secondary);
+      font-size: 1.35rem;
+      cursor: pointer;
+    }
+
+    .combo-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      margin: 1.2rem 0;
+    }
+
+    .combo-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.75rem 0.95rem;
+      border-radius: 14px;
+      font-size: 0.83rem;
+    }
+
+    @media (max-width: 900px) {
+      .stage-card { width: 335px; min-height: 565px; }
+      .stage-card.pos-left { transform: translateX(-250px) scale(0.8); opacity: 0.28; }
+      .stage-card.pos-right { transform: translateX(250px) scale(0.8); opacity: 0.28; }
       .guide-grid { grid-template-columns: 1fr; }
     }
 
-    @media (max-width: 540px) {
-      .stage-card { width: 88vw; max-width: 330px; }
+    @media (max-width: 560px) {
+      .stage-card { width: 90vw; max-width: 355px; }
       .stage-card.pos-left, .stage-card.pos-right { opacity: 0; pointer-events: none; }
     }
   </style>
@@ -595,20 +769,15 @@
         <span id="online-count">Sincronizando...</span>
         <span>•</span>
         <span id="updated-at">Aguardando dados</span>
+        <button class="combo-trigger" id="open-combo-btn">Combo BR Recomendado</button>
       </div>
     </header>
 
-    <div class="toolbar">
-      <div class="search-box">
-        <input type="text" class="search-input" id="search-input" placeholder="Buscar addon (ex: Torrentio, FenixFlix, Dublado, Legendas)..." />
-      </div>
-      <div class="filters">
-        <button class="filter-btn active" data-filter="all">Todos</button>
-        <button class="filter-btn" data-filter="Destaque PT-BR">Destaques PT-BR</button>
-        <button class="filter-btn" data-filter="Addon Stremio">Addons Curados</button>
-        <button class="filter-btn" data-filter="Repositório Nuvio">Repositórios Nuvio</button>
-        <button class="filter-btn" data-filter="configurable">Configuráveis</button>
-      </div>
+    <div class="funnel-bar">
+      <button class="funnel-btn active" data-status="all">Todos (<span id="cnt-all">0</span>)</button>
+      <button class="funnel-btn" data-status="online"><span class="f-dot f-online"></span>Online (<span id="cnt-online">0</span>)</button>
+      <button class="funnel-btn" data-status="bad"><span class="f-dot f-bad"></span>Ruim / Lento (<span id="cnt-bad">0</span>)</button>
+      <button class="funnel-btn" data-status="offline"><span class="f-dot f-offline"></span>Offline (<span id="cnt-offline">0</span>)</button>
     </div>
 
     <section class="stage-wrapper" id="stage"></section>
@@ -638,6 +807,23 @@
       </div>
     </section>
   </main>
+
+  <div class="modal-backdrop" id="combo-modal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <div>
+          <div class="eyebrow" style="margin-bottom: 0.2rem;">Pacote Essencial</div>
+          <h3 style="font-size: 1.2rem; font-weight: 500;">Melhores Fontes Online Agora</h3>
+        </div>
+        <button class="modal-close" id="close-combo-btn">&times;</button>
+      </div>
+      <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.5;">
+        Selecionamos automaticamente as melhores fontes brasileiras e globais que estão 100% online neste momento:
+      </p>
+      <div class="combo-list" id="combo-list"></div>
+      <button class="btn btn-primary" style="width: 100%;" id="copy-all-combo">Copiar Todos os Links de Uma Vez</button>
+    </div>
+  </div>
 
   <script>
     const GUIDES = {
@@ -679,7 +865,7 @@
 
     const FALLBACK_DATA = {
       updated_at: "Carregando...",
-      summary: { total: 4, online: 4, offline: 0 },
+      summary: { total: 1, online: 1, degraded: 0, offline: 0 },
       sources: [
         {
           name: "FenixFlix",
@@ -688,58 +874,24 @@
           status: "online",
           status_label: "Online",
           latency_ms: 210,
-          version: "1.0.0",
+          features: ["Filmes", "Séries"],
+          history: ["online", "online", "online", "online"],
+          samples: [
+            { title: "Interestelar", imdb: "8.7", poster: "https://images.metahub.space/poster/small/tt0816692/img", desc: "Exploradores viajam por um buraco de minhoca no espaço." },
+            { title: "Breaking Bad", imdb: "9.5", poster: "https://images.metahub.space/poster/small/tt0903747/img", desc: "Um professor de química passa a produzir metanfetamina." },
+            { title: "One Piece", imdb: "9.0", poster: "https://images.metahub.space/poster/small/tt0388629/img", desc: "Luffy navega pela Grand Line em busca do tesouro supremo." }
+          ],
           configure_url: "",
           logo: "https://fenixflix.fenixhub.online/logo.png",
           url: "https://fenixflix.fenixhub.online/manifest.json",
           description: "Catálogo e streams dublados e legendados em português."
-        },
-        {
-          name: "Iracemaflix",
-          type: "Addon Stremio",
-          category: "Destaque PT-BR",
-          status: "online",
-          status_label: "Online",
-          latency_ms: 280,
-          version: "1.0.0",
-          configure_url: "",
-          logo: "https://iracemaflix-addon.eu.cc/logo.png",
-          url: "https://iracemaflix-addon.eu.cc/manifest.json",
-          description: "Fontes brasileiras rápidas com suporte a filmes e séries."
-        },
-        {
-          name: "Nika",
-          type: "Addon Stremio",
-          category: "Destaque PT-BR",
-          status: "online",
-          status_label: "Online",
-          latency_ms: 340,
-          version: "1.0.0",
-          configure_url: "",
-          logo: "https://b4b91c1c2864-nika.baby-beamup.club/logo.png",
-          url: "https://b4b91c1c2864-nika.baby-beamup.club/manifest.json",
-          description: "Agregador focado em animes e lançamentos."
-        },
-        {
-          name: "Liet Nuvio",
-          type: "Repositório Nuvio",
-          category: "Destaque PT-BR",
-          status: "online",
-          status_label: "Online",
-          latency_ms: 145,
-          version: "1.0.0",
-          configure_url: "",
-          logo: "https://raw.githubusercontent.com/lawlietbr/liet-nuvio/main/icon.png",
-          url: "https://raw.githubusercontent.com/lawlietbr/liet-nuvio/refs/heads/main/manifest.json",
-          description: "Repositório de provedores locais (Doramogo, My Wallpaper e mais)."
         }
       ]
     };
 
     let allSources = [];
     let filteredSources = [];
-    let activeFilter = "all";
-    let searchQuery = "";
+    let activeStatus = "all";
     let activeIndex = 0;
     let autoplayTimer = null;
 
@@ -758,24 +910,20 @@
       return (name || "AD").slice(0, 2).toUpperCase();
     }
 
-    function applyFilters() {
+    function applyStatusFunnel() {
       filteredSources = allSources.filter(src => {
-        const matchesTab =
-          activeFilter === "all" ||
-          (activeFilter === "configurable" && Boolean(src.configure_url)) ||
-          src.type === activeFilter ||
-          src.category === activeFilter;
-
-        const haystack = `${src.name} ${src.description} ${src.category} ${src.type}`.toLowerCase();
-        const matchesSearch = !searchQuery || haystack.includes(searchQuery);
-        return matchesTab && matchesSearch;
+        if (activeStatus === "all") return true;
+        if (activeStatus === "online") return src.status === "online";
+        if (activeStatus === "bad") return src.status === "slow" || src.status === "degraded";
+        if (activeStatus === "offline") return src.status === "offline";
+        return true;
       });
       buildStage();
     }
 
     function buildStage() {
       if (!filteredSources.length) {
-        stage.innerHTML = `<div style="color: var(--text-secondary); font-size: 0.9rem;">Nenhum addon encontrado para esse filtro.</div>`;
+        stage.innerHTML = `<div style="color: var(--text-secondary); font-size: 0.92rem;">Nenhuma fonte neste estado no momento.</div>`;
         slideCounter.textContent = "0 / 0";
         return;
       }
@@ -783,13 +931,30 @@
       stage.innerHTML = filteredSources.map((src, idx) => {
         const stremioLink = src.url.replace(/^https?:\/\//, "stremio://");
         const latencyText = src.status === "offline" ? "Offline" : `${src.latency_ms} ms`;
-        const extraMetricLabel = src.votes ? "Estrelas" : "Versão";
-        const extraMetricValue = src.votes ? `${src.votes}` : `v${src.version}`;
         const initials = getInitials(src.name);
 
         const logoHtml = src.logo
           ? `<img src="${src.logo}" alt="${src.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" /><span class="artwork-fallback" style="display:none;">${initials}</span>`
           : `<span class="artwork-fallback">${initials}</span>`;
+
+        const featuresHtml = (src.features || ["Streams"])
+          .map(f => `<span class="feat-chip">${f}</span>`)
+          .join("");
+
+        const samplesHtml = (src.samples || []).slice(0, 3).map(item => `
+          <div class="sample-item" onclick="event.stopPropagation(); this.classList.toggle('active-sample')" title="${item.title} (IMDb ${item.imdb})">
+            <img src="${item.poster}" alt="${item.title}" loading="lazy" />
+            <span class="sample-imdb">★ ${item.imdb}</span>
+            <div class="sample-overlay">
+              <div class="sample-title">${item.title}</div>
+              <div class="sample-desc">${item.desc}</div>
+            </div>
+          </div>
+        `).join("");
+
+        const hist = src.history && src.history.length ? src.history : [src.status];
+        const paddedHist = Array(Math.max(0, 12 - hist.length)).fill("empty").concat(hist.slice(-12));
+        const barsHtml = paddedHist.map(st => `<span class="u-bar ${st}"></span>`).join("");
 
         const configBtnHtml = src.configure_url
           ? `<a class="btn btn-config" href="${src.configure_url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Configurar</a>`
@@ -805,16 +970,29 @@
                 </span>
               </div>
 
-              <div class="artwork-box">${logoHtml}</div>
+              <div class="hero-row">
+                <div class="artwork-box">${logoHtml}</div>
+                <div>
+                  <h2 class="card-title">${src.name}</h2>
+                  <p class="card-desc">${src.description}</p>
+                </div>
+              </div>
 
-              <h2 class="card-title">${src.name}</h2>
-              <p class="card-desc">${src.description}</p>
+              <div class="feature-tags">${featuresHtml}</div>
+
+              <div class="samples-block">
+                <div class="samples-label">
+                  <span>Destaques no Catálogo</span>
+                  <span>Passe ou toque</span>
+                </div>
+                <div class="samples-grid">${samplesHtml}</div>
+              </div>
             </div>
 
             <div>
-              <div class="metrics-bar">
-                <div>Latência<strong>${latencyText}</strong></div>
-                <div>${extraMetricLabel}<strong>${extraMetricValue}</strong></div>
+              <div class="uptime-row">
+                <span>Latência: <strong style="color: var(--text-primary);">${latencyText}</strong></span>
+                <div class="uptime-bars" title="Histórico recente de disponibilidade">${barsHtml}</div>
               </div>
               <div class="card-actions">
                 <div class="actions-row">
@@ -880,7 +1058,7 @@
 
     function startAutoplay() {
       stopAutoplay();
-      autoplayTimer = setInterval(stepNext, 5600);
+      autoplayTimer = setInterval(stepNext, 6500);
     }
 
     function stopAutoplay() {
@@ -898,20 +1076,33 @@
       `).join("");
     }
 
+    function populateComboModal() {
+      const bestOnline = allSources.filter(s => s.status === "online").slice(0, 4);
+      document.getElementById("combo-list").innerHTML = bestOnline.map(s => `
+        <div class="combo-row">
+          <div>
+            <strong style="display: block;">${s.name}</strong>
+            <span style="font-size: 0.72rem; color: var(--text-secondary);">${s.category} • ${s.latency_ms} ms</span>
+          </div>
+          <button class="btn btn-ghost" style="flex: 0 0 auto; padding: 0.4rem 0.75rem;" onclick="copyUrl(event, this, '${s.url}')">Copiar</button>
+        </div>
+      `).join("");
+
+      document.getElementById("copy-all-combo").onclick = (e) => {
+        const urls = bestOnline.map(s => `${s.name}: ${s.url}`).join("\n");
+        copyUrl(e, e.target, urls);
+      };
+    }
+
     document.getElementById("next-btn").onclick = stepNext;
     document.getElementById("prev-btn").onclick = stepPrev;
 
-    document.getElementById("search-input").addEventListener("input", (e) => {
-      searchQuery = e.target.value.trim().toLowerCase();
-      applyFilters();
-    });
-
-    document.querySelectorAll(".filter-btn").forEach(btn => {
+    document.querySelectorAll(".funnel-btn").forEach(btn => {
       btn.onclick = () => {
-        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".funnel-btn").forEach(b => b.classList.remove("active"));
         btn.classList.add("active");
-        activeFilter = btn.dataset.filter;
-        applyFilters();
+        activeStatus = btn.dataset.status;
+        applyStatusFunnel();
       };
     });
 
@@ -922,6 +1113,11 @@
         renderGuide(tab.dataset.guide);
       };
     });
+
+    const modal = document.getElementById("combo-modal");
+    document.getElementById("open-combo-btn").onclick = () => modal.classList.add("open");
+    document.getElementById("close-combo-btn").onclick = () => modal.classList.remove("open");
+    modal.onclick = (e) => { if (e.target === modal) modal.classList.remove("open"); };
 
     stage.addEventListener("mouseenter", stopAutoplay);
     stage.addEventListener("mouseleave", startAutoplay);
@@ -935,12 +1131,20 @@
       } catch (_) {}
 
       allSources = data.sources || [];
-      document.getElementById("online-count").textContent =
-        `${data.summary.online} de ${data.summary.total} ativos`;
-      document.getElementById("updated-at").textContent =
-        `Atualizado: ${data.updated_at}`;
+      const onlineCnt = allSources.filter(s => s.status === "online").length;
+      const badCnt = allSources.filter(s => s.status === "slow" || s.status === "degraded").length;
+      const offlineCnt = allSources.filter(s => s.status === "offline").length;
 
-      applyFilters();
+      document.getElementById("cnt-all").textContent = allSources.length;
+      document.getElementById("cnt-online").textContent = onlineCnt;
+      document.getElementById("cnt-bad").textContent = badCnt;
+      document.getElementById("cnt-offline").textContent = offlineCnt;
+
+      document.getElementById("online-count").textContent = `${onlineCnt} online agora`;
+      document.getElementById("updated-at").textContent = `Atualizado: ${data.updated_at}`;
+
+      populateComboModal();
+      applyStatusFunnel();
       startAutoplay();
     }
 

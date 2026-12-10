@@ -1,51 +1,852 @@
 ﻿{
-  "updated_at": "10/12/2026 às 01:29 (BRT)",
+  "updated_at": "10/12/2026 às 01:34 (BRT)",
   "summary": {
-    "total": 34,
-    "online": 33,
-    "offline": 1,
-    "avg_latency_ms": 388
+    "total": 33,
+    "online": 31,
+    "degraded": 0,
+    "offline": 2,
+    "avg_latency_ms": 434
   },
   "sources": [
+    {
+      "id": "eee3522b-c60c-43ea-8e3c-66d91830d7a1",
+      "name": "FrostStream",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "url": "https://froststream.cc/manifest.json",
+      "configure_url": "",
+      "logo": "https://i.imgur.com/yuG0ZIU.jpeg",
+      "votes": 510,
+      "description": "Filmes, séries e canais ao vivo com reprodução rapida, multiplas fontes para assistir, e sobretudo sem travamentos e com ótima qualidade. Aprovei...",
+      "features": [
+        "Filmes",
+        "Séries",
+        "TV"
+      ],
+      "samples": [
+        {
+          "title": "Interestelar",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
+          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
+        },
+        {
+          "title": "Breaking Bad",
+          "imdb": "9.5",
+          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
+          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
+        },
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        }
+      ],
+      "history": [
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 215,
+      "http_code": 200,
+      "version": "2.4.0"
+    },
+    {
+      "id": "39e0ee2b-b513-4365-bcf4-149da08242cd",
+      "name": "Brazuca Torrents",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "url": "https://94c8cb9f702d-brazuca-torrents.baby-beamup.club/manifest.json",
+      "configure_url": "https://94c8cb9f702d-brazuca-torrents.baby-beamup.club/configure",
+      "logo": "https://i.imgur.com/KVpfrAk.png",
+      "votes": 417,
+      "description": "Fornece streams de filmes e series dublados de provedores de torrent. Suporta atualmente ApacheTorrent(+), BaixaFilmesTorrentHD(+), EraiRaws(+), ...",
+      "features": [
+        "Filmes",
+        "Séries",
+        "Animes"
+      ],
+      "samples": [
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        },
+        {
+          "title": "Jujutsu Kaisen",
+          "imdb": "8.5",
+          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
+          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
+        },
+        {
+          "title": "Attack on Titan",
+          "imdb": "9.1",
+          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
+          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
+        }
+      ],
+      "history": [
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 228,
+      "http_code": 200,
+      "version": "0.1.1"
+    },
+    {
+      "id": "f22dfecd-53fc-4550-a83b-6a96e7825b8d",
+      "name": "Mico-Leão Dublado 🇧🇷",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "url": "https://27a5b2bfe3c0-stremio-brazilian-addon.baby-beamup.club/manifest.json",
+      "configure_url": "",
+      "logo": "https://i.ibb.co/YyPbHVT/icon.png",
+      "votes": 155,
+      "description": "Assista a FILMES dublados em português de GRAÇA! HD e FULLHD!",
+      "features": [
+        "Filmes"
+      ],
+      "samples": [
+        {
+          "title": "The Sorcerer's Apprentice",
+          "imdb": "6.1",
+          "poster": "https://m.media-amazon.com/images/M/MV5BNDY3NzQ0NjYxM15BMl5BanBnXkFtZTcwMDkzODM2Mw@@._V1_SX300.jpg",
+          "desc": "Balthazar Blake (Nicolas Cage) é um feiticeiro mestre nos dias-modernos de Manhattan tentando defender a ..."
+        },
+        {
+          "title": "Shaft",
+          "imdb": "6.4",
+          "poster": "https://m.media-amazon.com/images/M/MV5BNmExNGZmYzItZTMzMi00YWJjLWJkYmQtMDg5MjgzYjYyZDk1XkEyXkFqcGdeQXVyNjg3MDMxNzU@._V1_SX300.jpg",
+          "desc": "John Shaft III (Jessie Usher) é um agente do FBI que recorre à seu pai distanciado, o legendário John Sha..."
+        },
+        {
+          "title": "Spenser Confidential",
+          "imdb": "6.2",
+          "poster": "https://m.media-amazon.com/images/M/MV5BMTdkOTEwYjMtNDA1YS00YzVlLTg0NWUtMmQzNDZhYWUxZmIyXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+          "desc": "Spenser é um ex-policial, mais conhecido por arrumar problemas do que resolvê-los, que acabou de sair da ..."
+        }
+      ],
+      "history": [
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 229,
+      "http_code": 200,
+      "version": "1.0.0"
+    },
+    {
+      "id": "16a45f1d-0b0e-49f8-9dd9-d8fa947ea56f",
+      "name": "CineTorrent",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "url": "https://150203dd784e-cinetorrent-addon.baby-beamup.club/manifest.json",
+      "configure_url": "",
+      "logo": "https://i.ibb.co/RDtR0q0/Logo.jpg",
+      "votes": 93,
+      "description": "Find Multi Language Torrent Streams for Movies and TV Shows supports (Brazilian Portuguese and English) - (TV Shows Support Comming Soon)",
+      "features": [
+        "Filmes",
+        "Séries"
+      ],
+      "samples": [
+        {
+          "title": "Godzilla",
+          "imdb": "8.2",
+          "poster": "https://image.tmdb.org/t/p/w342/iBZhbCVhLpyxAfW1B8ePUxjScrx.jpg",
+          "desc": "Disponível diretamente no catálogo deste addon."
+        },
+        {
+          "title": "Wonder Woman 1984",
+          "imdb": "8.2",
+          "poster": "https://image.tmdb.org/t/p/w342/8UlWHLMpgZm9bx6QYh0NFoq67TZ.jpg",
+          "desc": "Disponível diretamente no catálogo deste addon."
+        },
+        {
+          "title": "Godzilla: King of the Monsters",
+          "imdb": "8.2",
+          "poster": "https://image.tmdb.org/t/p/w342/mzOHg7Q5q9yUmY0b9Esu8Qe6Nnm.jpg",
+          "desc": "Disponível diretamente no catálogo deste addon."
+        }
+      ],
+      "history": [
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 213,
+      "http_code": 200,
+      "version": "1.0.3"
+    },
+    {
+      "id": "a5ea5a1d-2962-41e3-8885-4eb29023c8ac",
+      "name": "BeTor v3 Oficial",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "url": "https://stremio-betor.onrender.com/manifest.json",
+      "configure_url": "",
+      "logo": "https://i.imgur.com/a5QzrTr.png",
+      "votes": 44,
+      "description": "Busca de torrents brasileiros do BeTor",
+      "features": [
+        "Filmes",
+        "Séries"
+      ],
+      "samples": [
+        {
+          "title": "Interestelar",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
+          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
+        },
+        {
+          "title": "Breaking Bad",
+          "imdb": "9.5",
+          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
+          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
+        },
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        }
+      ],
+      "history": [
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 443,
+      "http_code": 200,
+      "version": "1.0.12"
+    },
+    {
+      "id": "f6641967-6d5d-44f6-96dc-abdb38993ef5",
+      "name": "PleiadesStream",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "url": "https://pleiadesstream.duckdns.org/addon/pleiades/manifest.json",
+      "configure_url": "https://pleiadesstream.duckdns.org/addon/pleiades/configure",
+      "logo": "https://pleiadesstream.duckdns.org/addon/pleiades/logo.png",
+      "votes": 35,
+      "description": "Doramas, animes e filmes, dublados e legendados.",
+      "features": [
+        "Filmes",
+        "Séries",
+        "Animes",
+        "Legendas"
+      ],
+      "samples": [
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        },
+        {
+          "title": "Jujutsu Kaisen",
+          "imdb": "8.5",
+          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
+          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
+        },
+        {
+          "title": "Attack on Titan",
+          "imdb": "9.1",
+          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
+          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
+        }
+      ],
+      "history": [
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 257,
+      "http_code": 200,
+      "version": "1.60.3"
+    },
+    {
+      "id": "35f9b120-96b8-40df-bd27-b5585cf037c3",
+      "name": "Sessão Fechada",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "url": "https://sessaofechada.duckdns.org/vitrine/manifest.json",
+      "configure_url": "",
+      "logo": "https://sessaofechada.duckdns.org/assets/logo.png",
+      "votes": 30,
+      "description": "Addon brasileiro com opções dubladas em destaque, curadoria de filmes, séries e animes, catálogos por horário e apps próprios para TV e celular. ...",
+      "features": [
+        "Filmes",
+        "Séries",
+        "Animes"
+      ],
+      "samples": [
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        },
+        {
+          "title": "Jujutsu Kaisen",
+          "imdb": "8.5",
+          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
+          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
+        },
+        {
+          "title": "Attack on Titan",
+          "imdb": "9.1",
+          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
+          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
+        }
+      ],
+      "history": [
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 562,
+      "http_code": 200,
+      "version": "1.0.0"
+    },
+    {
+      "id": "9fbcfc7e-c494-4086-bdfe-021f5387d08f",
+      "name": "AnimesFHD",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "url": "https://animesfhd.net/stremio/manifest.json",
+      "configure_url": "",
+      "logo": "https://animesfhd.net/assets/img/pwa/icon-512.png",
+      "votes": 25,
+      "description": "Animes legendados e dublados em PT-BR com lançamentos rápidos: episódios novos entram sozinhos, o dia todo, assim que saem. Populares, dublados e...",
+      "features": [
+        "Filmes",
+        "Séries",
+        "Animes"
+      ],
+      "samples": [
+        {
+          "title": "Yu☆Gi☆Oh! Duel Monsters GX",
+          "imdb": "8.2",
+          "poster": "https://image.tmdb.org/t/p/w500/dw9mYcs23tn3gxu2gbsYAfpX2Ye.jpg",
+          "desc": "Ambientado vários anos após a série anterior de Yu-Gi-Oh!, GX acompanha Jaden Yuki e uma nova geração de ..."
+        },
+        {
+          "title": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+          "imdb": "8.2",
+          "poster": "https://image.tmdb.org/t/p/w500/bADzMfofNWYdxLnlqNuMkO6du34.jpg",
+          "desc": "Elma Edvaughn nasceu em uma família prestigiosa de mestres espadachins, mas seu futuro se despedaça quand..."
+        },
+        {
+          "title": "Tempal: Item no Chikara",
+          "imdb": "8.2",
+          "poster": "https://image.tmdb.org/t/p/w500/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg",
+          "desc": "Youngwoo Shin é um fracassado na vida real, fazendo bicos para mal conseguir pagar suas dívidas. Até sua ..."
+        }
+      ],
+      "history": [
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 225,
+      "http_code": 200,
+      "version": "1.1.20261209"
+    },
+    {
+      "id": "0b103f6a-397d-482b-bd3b-c3a6c25df08d",
+      "name": "LegendasBR (PT-BR & Multi-Fonte)",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "url": "https://legendasbr.site/stremio/manifest.json",
+      "configure_url": "",
+      "logo": "https://legendas.legendasbr.site/logo.png",
+      "votes": 24,
+      "description": "Legendas em Português do Brasil (PT-BR) e Português (PT)",
+      "features": [
+        "Filmes",
+        "Séries",
+        "Animes",
+        "TV"
+      ],
+      "samples": [
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        },
+        {
+          "title": "Jujutsu Kaisen",
+          "imdb": "8.5",
+          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
+          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
+        },
+        {
+          "title": "Attack on Titan",
+          "imdb": "9.1",
+          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
+          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
+        }
+      ],
+      "history": [
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 217,
+      "http_code": 200,
+      "version": "3.3.0"
+    },
+    {
+      "id": "21b9d676-7b8b-4f18-8db3-50238ca34636",
+      "name": "FastCine",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "url": "https://addon.fastcine.cc/c/nbbh4zq3/manifest.json",
+      "configure_url": "https://addon.fastcine.cc/c/nbbh4zq3/configure",
+      "logo": "https://addon.fastcine.cc/icon-512.png",
+      "votes": 20,
+      "description": "Filmes e séries grátis do FastCine, dublados e legendados. Link pessoal: assiste um conteúdo por vez.",
+      "features": [
+        "Filmes",
+        "Séries"
+      ],
+      "samples": [
+        {
+          "title": "Interestelar",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
+          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
+        },
+        {
+          "title": "Breaking Bad",
+          "imdb": "9.5",
+          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
+          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
+        },
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        }
+      ],
+      "history": [
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 792,
+      "http_code": 200,
+      "version": "0.3.1139"
+    },
+    {
+      "id": "c9b4ec8e-5a89-4d84-9772-13e2579d48e0",
+      "name": "King Cine",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "url": "https://cf2d369ae40b-ivadz-piloto.baby-beamup.club/manifest.json",
+      "configure_url": "",
+      "logo": "https://raw.githubusercontent.com/Ivadzf/ivadz-piloto/main/logo.png",
+      "votes": 17,
+      "description": "King Cine — filmes e séries em PT-BR, dublado e legendado, com fontes de qualidade, direto no Nuvio e no Stremio.",
+      "features": [
+        "Filmes",
+        "Séries"
+      ],
+      "samples": [
+        {
+          "title": "Interestelar",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
+          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
+        },
+        {
+          "title": "Breaking Bad",
+          "imdb": "9.5",
+          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
+          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
+        },
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        }
+      ],
+      "history": [
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 242,
+      "http_code": 200,
+      "version": "0.9.12"
+    },
+    {
+      "id": "a2b6f159-0ae3-4477-834e-39d959b45ed6",
+      "name": "VipTorrent",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "url": "https://viptorrent.nadan.cloud/manifest.json",
+      "configure_url": "https://viptorrent.nadan.cloud/configure",
+      "logo": "https://iptv-img.nadan.cloud/logo.png",
+      "votes": 17,
+      "description": "Phim Chiếu Rạp, Phim Lẻ, Phim Bộ, Anime & Truyền Hình Trực Tuyến IPTV. Tích hợp Động cơ Cào Tự Chủ 100%, Phụ đề Tiếng Việt tự động & Tóm tắt Phim...",
+      "features": [
+        "Filmes",
+        "Séries",
+        "Animes",
+        "TV"
+      ],
+      "samples": [
+        {
+          "title": "2 Aile Arasında",
+          "imdb": "7.6",
+          "poster": "https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
+          "desc": "Đang cập nhật tóm tắt nội dung..."
+        },
+        {
+          "title": "Avengers: Ngày Tận Thế (Avengers: Doomsday)",
+          "imdb": "8.2",
+          "poster": "https://image.tmdb.org/t/p/w500/inryWtGNy6AYmZgV8qhMF1F9YUY.jpg",
+          "desc": "Avengers: Doomsday theo chân những người hùng được yêu mến đến từ ba vũ trụ khác nhau, khi họ bị cuốn vào..."
+        },
+        {
+          "title": "Người Nhện: Khởi Đầu Mới (Spider-Man: Brand New Day)",
+          "imdb": "8.4",
+          "poster": "https://image.tmdb.org/t/p/w500/wqGZVSCUSXE92WH2zyol2REaqT4.jpg",
+          "desc": "Không còn Tony Stark, MJ hay Ned kề cận, Peter buộc phải đơn thân độc mã đối diện với phe đối đầu bí ẩn. ..."
+        }
+      ],
+      "history": [
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 1169,
+      "http_code": 200,
+      "version": "6.3.1"
+    },
+    {
+      "id": "57ef0c79-b833-48b3-92c1-9329fb288b7d",
+      "name": "ZinTV BR",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "url": "https://streambr.onrender.com/manifest.json",
+      "configure_url": "",
+      "logo": "https://i.imgur.com/bKRaWKQ.jpeg",
+      "votes": 16,
+      "description": "Canais de TV aberta, rádios, cinema grátis e TV do mundo, além dos catálogos dos streamings do Brasil. Feito por drinkzin.",
+      "features": [
+        "Filmes",
+        "Séries",
+        "TV"
+      ],
+      "samples": [
+        {
+          "title": "🤝 ZINTV BR - APOIE O CANAL",
+          "imdb": "8.2",
+          "poster": "https://i.imgur.com/bKRaWKQ.jpeg",
+          "desc": "🤝 ESTE ADDON É MANTIDO POR DOAÇÕES DOS USUÁRIOS. ACESSE: LIVEPIX.GG/DRINKZIN E FAÇA SUA CONTRIBUIÇÃO PARA..."
+        },
+        {
+          "title": "1001 Noites (480p)",
+          "imdb": "8.2",
+          "poster": "https://i.imgur.com/dWA9y2J.png",
+          "desc": "Disponível diretamente no catálogo deste addon."
+        },
+        {
+          "title": "+MaisUm (720p)",
+          "imdb": "8.2",
+          "poster": "https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png",
+          "desc": "Disponível diretamente no catálogo deste addon."
+        }
+      ],
+      "history": [
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 390,
+      "http_code": 200,
+      "version": "1.8.1"
+    },
+    {
+      "id": "666b6525-9280-4d27-ac87-55b7e30dce64",
+      "name": "One Pace PT-BR Subs",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "url": "https://3715ec511f6d-onepace-ptbr-addon.baby-beamup.club/manifest.json",
+      "configure_url": "",
+      "logo": "https://raw.githubusercontent.com/rafaelmotac/onepace-ptbr-addon/main/logo.png",
+      "votes": 15,
+      "description": "Legendas em Português do Brasil para o One Pace. Baseado no repo oficial one-pace-public-subtitles.",
+      "features": [
+        "Séries",
+        "Legendas"
+      ],
+      "samples": [
+        {
+          "title": "Breaking Bad",
+          "imdb": "9.5",
+          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
+          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
+        },
+        {
+          "title": "The Boys",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt1190634/img",
+          "desc": "Um grupo de vigilantes enfrenta super-heróis corruptos que abusam de seus poderes."
+        },
+        {
+          "title": "Stranger Things",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt4574334/img",
+          "desc": "O desaparecimento de um garoto revela experimentos secretos e forças sobrenaturais em Hawkins."
+        }
+      ],
+      "history": [
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 217,
+      "http_code": 200,
+      "version": "1.0.0"
+    },
+    {
+      "id": "2911b22d-fd1f-4351-ac53-19435cd37bfa",
+      "name": "Rede Canais TV",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "url": "https://redecanaistv-addon-stremio.onrender.com/manifest.json",
+      "configure_url": "",
+      "logo": "",
+      "votes": 10,
+      "description": "Canais brasileiros organizados por categoria, com busca e suporte a fontes HLS autorizadas.",
+      "features": [
+        "TV"
+      ],
+      "samples": [
+        {
+          "title": "Interestelar",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
+          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
+        },
+        {
+          "title": "Breaking Bad",
+          "imdb": "9.5",
+          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
+          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
+        },
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        }
+      ],
+      "history": [
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 767,
+      "http_code": 200,
+      "version": "0.5.7"
+    },
+    {
+      "id": "0601636c-4f58-4d44-9696-93eec08c48ac",
+      "name": "TV Portuguesa",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "url": "https://tvs-de-portugal.fly.dev/portuguesa/manifest.json",
+      "configure_url": "https://tvs-de-portugal.fly.dev/portuguesa/configure",
+      "logo": "https://tvs-de-portugal.fly.dev/portuguesa/logo.png",
+      "votes": 3,
+      "description": "Filmes, séries e novelas portugueses, de novelasportuguesass.com e de tugaflix.run. Addon não oficial, sem qualquer ligação aos sites.",
+      "features": [
+        "Filmes",
+        "Séries"
+      ],
+      "samples": [
+        {
+          "title": "Amo-te Imenso",
+          "imdb": "8.2",
+          "poster": "https://images.metahub.space/poster/medium/tt12669950/img",
+          "desc": "Disponível diretamente no catálogo deste addon."
+        },
+        {
+          "title": "Revolução (Sem) Sangue",
+          "imdb": "8.2",
+          "poster": "https://images.metahub.space/poster/medium/tt18253426/img",
+          "desc": "Disponível diretamente no catálogo deste addon."
+        },
+        {
+          "title": "Balas & Bolinhos: Só Mais Uma Coisa",
+          "imdb": "8.2",
+          "poster": "https://images.metahub.space/poster/medium/tt25427082/img",
+          "desc": "Disponível diretamente no catálogo deste addon."
+        }
+      ],
+      "history": [
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 368,
+      "http_code": 200,
+      "version": "0.2.0"
+    },
+    {
+      "id": "1c56552e-ce4f-400f-84ea-1647daf872f1",
+      "name": "Estações de rádios - Brasil",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "url": "https://radiobr-nuvio.onrender.com/manifest.json",
+      "configure_url": "https://radiobr-nuvio.onrender.com/configure",
+      "logo": "https://radiobr-nuvio.onrender.com/assets/logo.png",
+      "votes": 3,
+      "description": "RADIO BR reúne estações brasileiras com pesquisa, rádios em destaque, navegação por gênero e informações das emissoras para descobrir e reproduzi...",
+      "features": [
+        "TV"
+      ],
+      "samples": [
+        {
+          "title": "Interestelar",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
+          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
+        },
+        {
+          "title": "Breaking Bad",
+          "imdb": "9.5",
+          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
+          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
+        },
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        }
+      ],
+      "history": [
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 607,
+      "http_code": 200,
+      "version": "0.1.6"
+    },
     {
       "id": "fenixflix",
       "name": "FenixFlix",
       "type": "Addon Stremio",
-      "category": "Filmes & Séries",
+      "category": "Destaque PT-BR",
       "url": "https://fenixflix.fenixhub.online/manifest.json",
-      "description": "Catálogo e streams dublados/legendados em português.",
+      "description": "Catálogo e streams dublados e legendados em português.",
+      "is_curated": true,
       "logo": "https://files.catbox.moe/mtoh35.png",
       "configure_url": "https://fenixflix.fenixhub.online/configure",
+      "features": [
+        "Filmes",
+        "Séries",
+        "Animes"
+      ],
+      "samples": [
+        {
+          "title": "Cara-de-Barro",
+          "imdb": "8.2",
+          "poster": "https://image.tmdb.org/t/p/w500/fkZHzhSdw7Du19Uju2pHgTVUAJB.jpg",
+          "desc": "A queda de uma estrela de Hollywood em ascensão que se torna um homem monstruoso movido pela vingança, ex..."
+        },
+        {
+          "title": "Missão Resgate de Natal",
+          "imdb": "8.2",
+          "poster": "https://image.tmdb.org/t/p/w500/qOpCG3suOQrqPFPjdKvJnG9N6La.jpg",
+          "desc": "Quando o icônico saco vermelho do Papai Noel é roubado por uma elfa rebelde e rancorosa, o Natal corre pe..."
+        },
+        {
+          "title": "O Bosque Selvagem",
+          "imdb": "8.2",
+          "poster": "https://image.tmdb.org/t/p/w500/mcuUYNWGJHPEaRumOlgSZCzMRPc.jpg",
+          "desc": "A determinada adolescente Prue McKeel embarca em uma missão desesperada de resgate depois que seu irmão c..."
+        }
+      ],
+      "history": [
+        "online"
+      ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 180,
+      "latency_ms": 173,
       "http_code": 200,
       "version": "1.3.3"
-    },
-    {
-      "id": "iracemaflix",
-      "name": "Iracemaflix",
-      "type": "Addon Stremio",
-      "category": "Filmes & Séries",
-      "url": "https://iracemaflix-addon.eu.cc/manifest.json",
-      "description": "Fontes brasileiras rápidas com suporte a filmes e séries.",
-      "logo": "https://files.catbox.moe/628bx9.png",
-      "configure_url": "",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 296,
-      "http_code": 200,
-      "version": "1.2.0"
     },
     {
       "id": "nika",
       "name": "Nika",
       "type": "Addon Stremio",
-      "category": "Animes & Séries",
+      "category": "Destaque PT-BR",
       "url": "https://b4b91c1c2864-nika.baby-beamup.club/manifest.json",
       "description": "Agregador focado em animes e lançamentos.",
+      "is_curated": true,
       "logo": "https://i.postimg.cc/tJ096yNt/mechas-brasil.png",
       "configure_url": "https://b4b91c1c2864-nika.baby-beamup.club/configure",
+      "features": [
+        "Filmes",
+        "Séries",
+        "Animes",
+        "Legendas"
+      ],
+      "samples": [
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        },
+        {
+          "title": "Jujutsu Kaisen",
+          "imdb": "8.5",
+          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
+          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
+        },
+        {
+          "title": "Attack on Titan",
+          "imdb": "9.1",
+          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
+          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
+        }
+      ],
+      "history": [
+        "online"
+      ],
       "status": "online",
       "status_label": "Online",
       "latency_ms": 208,
@@ -58,316 +859,173 @@
       "type": "Repositório Nuvio",
       "category": "Plugins BR",
       "url": "https://raw.githubusercontent.com/lawlietbr/liet-nuvio/refs/heads/main/manifest.json",
-      "description": "Repositório de provedores locais (Doramogo, My Wallpaper e mais).",
+      "description": "Repositório brasileiro de provedores para Nuvio (Doramogo, My Wallpaper e mais).",
+      "is_curated": true,
       "logo": "https://raw.githubusercontent.com/lawlietbr/liet-nuvio/main/icon.png",
       "configure_url": "",
+      "features": [
+        "Plugins Nuvio",
+        "Provedores BR"
+      ],
+      "samples": [
+        {
+          "title": "Interestelar",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
+          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
+        },
+        {
+          "title": "Breaking Bad",
+          "imdb": "9.5",
+          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
+          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
+        },
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        }
+      ],
+      "history": [
+        "online"
+      ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 80,
+      "latency_ms": 265,
       "http_code": 200,
       "version": "1.0.0"
-    },
-    {
-      "id": "a5ea5a1d-2962-41e3-8885-4eb29023c8ac",
-      "name": "BeTor v3 Oficial",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "url": "https://stremio-betor.onrender.com/manifest.json",
-      "configure_url": "",
-      "logo": "https://i.imgur.com/a5QzrTr.png",
-      "votes": 44,
-      "description": "Busca de torrents brasileiros do BeTor",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 420,
-      "http_code": 200,
-      "version": "1.0.12"
-    },
-    {
-      "id": "35f9b120-96b8-40df-bd27-b5585cf037c3",
-      "name": "Sessão Fechada",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "url": "https://sessaofechada.duckdns.org/vitrine/manifest.json",
-      "configure_url": "",
-      "logo": "https://sessaofechada.duckdns.org/assets/logo.png",
-      "votes": 30,
-      "description": "Addon brasileiro com opções dubladas em destaque, curadoria de filmes, séries e animes, catálogos por horário e apps próprios para TV e celular. ...",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 598,
-      "http_code": 200,
-      "version": "1.0.0"
-    },
-    {
-      "id": "0b103f6a-397d-482b-bd3b-c3a6c25df08d",
-      "name": "LegendasBR (PT-BR & Multi-Fonte)",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "url": "https://legendasbr.site/stremio/manifest.json",
-      "configure_url": "",
-      "logo": "https://legendas.legendasbr.site/logo.png",
-      "votes": 24,
-      "description": "Legendas em Português do Brasil (PT-BR) e Português (PT)",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 236,
-      "http_code": 200,
-      "version": "3.3.0"
-    },
-    {
-      "id": "57ef0c79-b833-48b3-92c1-9329fb288b7d",
-      "name": "ZinTV BR",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "url": "https://streambr.onrender.com/manifest.json",
-      "configure_url": "",
-      "logo": "https://i.imgur.com/bKRaWKQ.jpeg",
-      "votes": 16,
-      "description": "Canais de TV aberta, rádios, cinema grátis e TV do mundo, além dos catálogos dos streamings do Brasil. Feito por drinkzin.",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 762,
-      "http_code": 200,
-      "version": "1.8.1"
-    },
-    {
-      "id": "666b6525-9280-4d27-ac87-55b7e30dce64",
-      "name": "One Pace PT-BR Subs",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "url": "https://3715ec511f6d-onepace-ptbr-addon.baby-beamup.club/manifest.json",
-      "configure_url": "",
-      "logo": "https://raw.githubusercontent.com/rafaelmotac/onepace-ptbr-addon/main/logo.png",
-      "votes": 15,
-      "description": "Legendas em Português do Brasil para o One Pace. Baseado no repo oficial one-pace-public-subtitles.",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 208,
-      "http_code": 200,
-      "version": "1.0.0"
-    },
-    {
-      "id": "2911b22d-fd1f-4351-ac53-19435cd37bfa",
-      "name": "Rede Canais TV",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "url": "https://redecanaistv-addon-stremio.onrender.com/manifest.json",
-      "configure_url": "",
-      "logo": "",
-      "votes": 10,
-      "description": "Canais brasileiros organizados por categoria, com busca e suporte a fontes HLS autorizadas.",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 405,
-      "http_code": 200,
-      "version": "0.5.7"
-    },
-    {
-      "id": "1c56552e-ce4f-400f-84ea-1647daf872f1",
-      "name": "Estações de rádios - Brasil",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "url": "https://radiobr-nuvio.onrender.com/manifest.json",
-      "configure_url": "https://radiobr-nuvio.onrender.com/configure",
-      "logo": "https://radiobr-nuvio.onrender.com/assets/logo.png",
-      "votes": 3,
-      "description": "RADIO BR reúne estações brasileiras com pesquisa, rádios em destaque, navegação por gênero e informações das emissoras para descobrir e reproduzi...",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 364,
-      "http_code": 200,
-      "version": "0.1.6"
     },
     {
       "id": "3adff80a-219f-4481-96bc-540cfb4d71cb",
       "name": "Kick Live",
       "type": "Diretório Oficial",
       "category": "Destaque PT-BR",
+      "is_curated": true,
       "url": "https://marcosl84.github.io/stremio-kick-addon/manifest.json",
       "configure_url": "",
       "logo": "https://kick.com/favicon.ico",
       "votes": 0,
       "description": "Canais ao vivo brasileiros da Twitch e Kick, atualizados automaticamente",
+      "features": [
+        "Catálogo"
+      ],
+      "samples": [
+        {
+          "title": "Coringa",
+          "imdb": "8.2",
+          "poster": "https://files.kick.com/images/user/4204697/profile_image/conversion/eabdc59b-2f82-4ced-bcfa-953dca92aa9f-fullsize.webp",
+          "desc": "IRL 🇯🇵 | VOU COMPRAR UM R34 HOJE NO MAIOR LEILÃO DO JAPÃO\n86.226 espectadores · IRL"
+        },
+        {
+          "title": "allanstag",
+          "imdb": "8.2",
+          "poster": "https://web.kick.com/api/v1/channels/54026929/thumbnail.jpeg?height=720",
+          "desc": "CHEGOU O DIA DE COMPRAR NOSSO CARRO! - IRL NO MAIOR LEILÃO DE CARROS DO JAPÃO 🇯🇵\n16.088 espectadores · IR..."
+        },
+        {
+          "title": "gabepeixe",
+          "imdb": "8.2",
+          "poster": "https://web.kick.com/api/v1/channels/63354224/thumbnail.jpeg?height=720",
+          "desc": "LEILAO NO JAPAO! LEVANDO UM CARRO! DIA 07 - PIX E SORTEIO PARA QUEM ASSISTE! !app !cinefy\n14.248 espectad..."
+        }
+      ],
+      "history": [
+        "online"
+      ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 80,
+      "latency_ms": 293,
       "http_code": 200,
       "version": "1.4.0"
     },
     {
-      "id": "16a45f1d-0b0e-49f8-9dd9-d8fa947ea56f",
-      "name": "CineTorrent",
-      "type": "Diretório Oficial",
+      "id": "iracemaflix",
+      "name": "Iracemaflix",
+      "type": "Addon Stremio",
       "category": "Destaque PT-BR",
-      "url": "https://150203dd784e-cinetorrent-addon.baby-beamup.club/manifest.json",
+      "url": "https://iracemaflix-addon.eu.cc/manifest.json",
+      "description": "Fontes brasileiras rápidas com suporte a filmes e séries.",
+      "is_curated": true,
+      "logo": "https://files.catbox.moe/628bx9.png",
       "configure_url": "",
-      "logo": "https://i.ibb.co/RDtR0q0/Logo.jpg",
-      "votes": 93,
-      "description": "Find Multi Language Torrent Streams for Movies and TV Shows supports (Brazilian Portuguese and English) - (TV Shows Support Comming Soon)",
+      "features": [
+        "Filmes",
+        "Séries",
+        "Animes",
+        "TV"
+      ],
+      "samples": [
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        },
+        {
+          "title": "Jujutsu Kaisen",
+          "imdb": "8.5",
+          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
+          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
+        },
+        {
+          "title": "Attack on Titan",
+          "imdb": "9.1",
+          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
+          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
+        }
+      ],
+      "history": [
+        "online"
+      ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 213,
+      "latency_ms": 1331,
       "http_code": 200,
-      "version": "1.0.3"
-    },
-    {
-      "id": "0601636c-4f58-4d44-9696-93eec08c48ac",
-      "name": "TV Portuguesa",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "url": "https://tvs-de-portugal.fly.dev/portuguesa/manifest.json",
-      "configure_url": "https://tvs-de-portugal.fly.dev/portuguesa/configure",
-      "logo": "https://tvs-de-portugal.fly.dev/portuguesa/logo.png",
-      "votes": 3,
-      "description": "Filmes, séries e novelas portugueses, de novelasportuguesass.com e de tugaflix.run. Addon não oficial, sem qualquer ligação aos sites.",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 439,
-      "http_code": 200,
-      "version": "0.2.0"
-    },
-    {
-      "id": "39e0ee2b-b513-4365-bcf4-149da08242cd",
-      "name": "Brazuca Torrents",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "url": "https://94c8cb9f702d-brazuca-torrents.baby-beamup.club/manifest.json",
-      "configure_url": "https://94c8cb9f702d-brazuca-torrents.baby-beamup.club/configure",
-      "logo": "https://i.imgur.com/KVpfrAk.png",
-      "votes": 417,
-      "description": "Fornece streams de filmes e series dublados de provedores de torrent. Suporta atualmente ApacheTorrent(+), BaixaFilmesTorrentHD(+), EraiRaws(+), ...",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 193,
-      "http_code": 200,
-      "version": "0.1.1"
-    },
-    {
-      "id": "f22dfecd-53fc-4550-a83b-6a96e7825b8d",
-      "name": "Mico-Leão Dublado 🇧🇷",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "url": "https://27a5b2bfe3c0-stremio-brazilian-addon.baby-beamup.club/manifest.json",
-      "configure_url": "",
-      "logo": "https://i.ibb.co/YyPbHVT/icon.png",
-      "votes": 155,
-      "description": "Assista a FILMES dublados em português de GRAÇA! HD e FULLHD!",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 220,
-      "http_code": 200,
-      "version": "1.0.0"
-    },
-    {
-      "id": "f6641967-6d5d-44f6-96dc-abdb38993ef5",
-      "name": "PleiadesStream",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "url": "https://pleiadesstream.duckdns.org/addon/pleiades/manifest.json",
-      "configure_url": "https://pleiadesstream.duckdns.org/addon/pleiades/configure",
-      "logo": "https://pleiadesstream.duckdns.org/addon/pleiades/logo.png",
-      "votes": 35,
-      "description": "Doramas, animes e filmes, dublados e legendados.",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 190,
-      "http_code": 200,
-      "version": "1.60.3"
-    },
-    {
-      "id": "9fbcfc7e-c494-4086-bdfe-021f5387d08f",
-      "name": "AnimesFHD",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "url": "https://animesfhd.net/stremio/manifest.json",
-      "configure_url": "",
-      "logo": "https://animesfhd.net/assets/img/pwa/icon-512.png",
-      "votes": 25,
-      "description": "Animes legendados e dublados em PT-BR com lançamentos rápidos: episódios novos entram sozinhos, o dia todo, assim que saem. Populares, dublados e...",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 210,
-      "http_code": 200,
-      "version": "1.1.20261209"
-    },
-    {
-      "id": "21b9d676-7b8b-4f18-8db3-50238ca34636",
-      "name": "FastCine",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "url": "https://addon.fastcine.cc/c/nbbh4zq3/manifest.json",
-      "configure_url": "https://addon.fastcine.cc/c/nbbh4zq3/configure",
-      "logo": "https://addon.fastcine.cc/icon-512.png",
-      "votes": 20,
-      "description": "Filmes e séries grátis do FastCine, dublados e legendados. Link pessoal: assiste um conteúdo por vez.",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 218,
-      "http_code": 200,
-      "version": "0.3.1138"
-    },
-    {
-      "id": "c9b4ec8e-5a89-4d84-9772-13e2579d48e0",
-      "name": "King Cine",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "url": "https://cf2d369ae40b-ivadz-piloto.baby-beamup.club/manifest.json",
-      "configure_url": "",
-      "logo": "https://raw.githubusercontent.com/Ivadzf/ivadz-piloto/main/logo.png",
-      "votes": 17,
-      "description": "King Cine — filmes e séries em PT-BR, dublado e legendado, com fontes de qualidade, direto no Nuvio e no Stremio.",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 206,
-      "http_code": 200,
-      "version": "0.9.12"
-    },
-    {
-      "id": "a2b6f159-0ae3-4477-834e-39d959b45ed6",
-      "name": "VipTorrent",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "url": "https://viptorrent.nadan.cloud/manifest.json",
-      "configure_url": "https://viptorrent.nadan.cloud/configure",
-      "logo": "https://iptv-img.nadan.cloud/logo.png",
-      "votes": 17,
-      "description": "Phim Chiếu Rạp, Phim Lẻ, Phim Bộ, Anime & Truyền Hình Trực Tuyến IPTV. Tích hợp Động cơ Cào Tự Chủ 100%, Phụ đề Tiếng Việt tự động & Tóm tắt Phim...",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 1141,
-      "http_code": 200,
-      "version": "6.3.1"
-    },
-    {
-      "id": "d9f143e8-d49b-4c3e-bfe8-5e57f7a8ee03",
-      "name": "Torrentio",
-      "type": "Diretório Oficial",
-      "category": "Comunidade Global",
-      "url": "https://torrentio.strem.fun/manifest.json",
-      "configure_url": "https://torrentio.strem.fun/configure",
-      "logo": "https://torrentio.strem.fun/images/logo_v1.png",
-      "votes": 2558,
-      "description": "Provides torrent streams from scraped torrent providers. Currently supports YTS(+), EZTV(+), RARBG(+), 1337x(+), ThePirateBay(+), KickassTorrents...",
-      "status": "offline",
-      "status_label": "Offline",
-      "latency_ms": 0,
-      "http_code": 0,
-      "version": "-"
+      "version": "1.2.0"
     },
     {
       "id": "62efb655-3bd2-4e78-83a7-9d5f47db0286",
       "name": "Comet | ElfHosted",
       "type": "Diretório Oficial",
       "category": "Comunidade Global",
+      "is_curated": false,
       "url": "https://comet.elfhosted.com/manifest.json",
       "configure_url": "https://comet.elfhosted.com/configure",
       "logo": "https://raw.githubusercontent.com/g0ldyy/comet/refs/heads/main/comet/assets/icon.png",
       "votes": 1008,
       "description": "Stremio's fastest torrent/debrid search add-on.",
+      "features": [
+        "Filmes",
+        "Séries",
+        "Animes"
+      ],
+      "samples": [
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        },
+        {
+          "title": "Jujutsu Kaisen",
+          "imdb": "8.5",
+          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
+          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
+        },
+        {
+          "title": "Attack on Titan",
+          "imdb": "9.1",
+          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
+          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
+        }
+      ],
+      "history": [
+        "online"
+      ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 396,
+      "latency_ms": 400,
       "http_code": 200,
       "version": "2.0.0"
     },
@@ -376,14 +1034,42 @@
       "name": "Streaming Catalogs",
       "type": "Diretório Oficial",
       "category": "Comunidade Global",
+      "is_curated": false,
       "url": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
       "configure_url": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/configure",
       "logo": "https://play-lh.googleusercontent.com/TBRwjS_qfJCSj1m7zZB93FnpJM5fSpMA_wUlFDLxWAb45T9RmwBvQd5cWR5viJJOhkI",
       "votes": 957,
       "description": "Trending movies and series on Netflix, HBO Max, Disney+, Apple TV+ and more. Configure to choose your favourite services.",
+      "features": [
+        "Filmes",
+        "Séries"
+      ],
+      "samples": [
+        {
+          "title": "Dune: Part Two",
+          "imdb": "8.4",
+          "poster": "https://images.justwatch.com/poster/312362420/s332/img",
+          "desc": "Paul Atreides unites with the Fremen while on a warpath of revenge against the conspirators who destroyed..."
+        },
+        {
+          "title": "Love Actually",
+          "imdb": "7.5",
+          "poster": "https://images.justwatch.com/poster/90379677/s332/img",
+          "desc": "Follows the lives of eight very different couples in dealing with their love lives in various loosely int..."
+        },
+        {
+          "title": "The Holiday",
+          "imdb": "7.0",
+          "poster": "https://images.justwatch.com/poster/323374335/s332/img",
+          "desc": "Amanda lives in LA and is a movie trailer editor. Iris lives in Surrey and is a journalist. The two decid..."
+        }
+      ],
+      "history": [
+        "online"
+      ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 215,
+      "latency_ms": 207,
       "http_code": 200,
       "version": "1.1.1"
     },
@@ -392,14 +1078,43 @@
       "name": "MediaFusion | ElfHosted",
       "type": "Diretório Oficial",
       "category": "Comunidade Global",
+      "is_curated": false,
       "url": "https://mediafusion.elfhosted.com/manifest.json",
       "configure_url": "https://mediafusion.elfhosted.com/configure",
       "logo": "https://raw.githubusercontent.com/mhdzumair/MediaFusion/main/resources/images/mediafusion_logo.png",
       "votes": 865,
       "description": "MediaFusion — universal torrent & debrid streaming addon for Stremio",
+      "features": [
+        "Filmes",
+        "Séries",
+        "TV"
+      ],
+      "samples": [
+        {
+          "title": "Interestelar",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
+          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
+        },
+        {
+          "title": "Breaking Bad",
+          "imdb": "9.5",
+          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
+          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
+        },
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        }
+      ],
+      "history": [
+        "online"
+      ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 1172,
+      "latency_ms": 400,
       "http_code": 200,
       "version": "6.2.0"
     },
@@ -408,14 +1123,43 @@
       "name": "LAT-ADD",
       "type": "Diretório Oficial",
       "category": "Comunidade Global",
+      "is_curated": false,
       "url": "https://lat-add.lzid.me/manifest.json",
       "configure_url": "https://lat-add.lzid.me/configure",
       "logo": "https://panal.lat-add.com/logo_no_fondo.svg",
       "votes": 833,
       "description": "Addon exclusivo de contenido latino. Disfruta de películas, series y anime con reproducción directa y en máxima calidad. Requiere cuenta: crea la...",
+      "features": [
+        "Filmes",
+        "Séries",
+        "Animes"
+      ],
+      "samples": [
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        },
+        {
+          "title": "Jujutsu Kaisen",
+          "imdb": "8.5",
+          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
+          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
+        },
+        {
+          "title": "Attack on Titan",
+          "imdb": "9.1",
+          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
+          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
+        }
+      ],
+      "history": [
+        "online"
+      ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 889,
+      "latency_ms": 833,
       "http_code": 200,
       "version": "0.59.3"
     },
@@ -424,46 +1168,85 @@
       "name": "AIOStreams | ElfHosted",
       "type": "Diretório Oficial",
       "category": "Comunidade Global",
+      "is_curated": false,
       "url": "https://aiostreams.elfhosted.com/stremio/manifest.json",
       "configure_url": "https://aiostreams.elfhosted.com/stremio/configure",
       "logo": "https://raw.githubusercontent.com/Viren070/AIOStreams/refs/heads/main/packages/frontend/public/logo.png",
       "votes": 762,
       "description": "AIOStreams brings your Stremio addons, debrid services and Usenet together into one list, filtered, sorted and formatted your way, and plays it i...",
+      "features": [
+        "Streams"
+      ],
+      "samples": [
+        {
+          "title": "Interestelar",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
+          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
+        },
+        {
+          "title": "Breaking Bad",
+          "imdb": "9.5",
+          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
+          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
+        },
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        }
+      ],
+      "history": [
+        "online"
+      ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 925,
+      "latency_ms": 924,
       "http_code": 200,
       "version": "2.39.0"
-    },
-    {
-      "id": "eee3522b-c60c-43ea-8e3c-66d91830d7a1",
-      "name": "FrostStream",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "url": "https://froststream.cc/manifest.json",
-      "configure_url": "",
-      "logo": "https://i.imgur.com/yuG0ZIU.jpeg",
-      "votes": 510,
-      "description": "Filmes, séries e canais ao vivo com reprodução rapida, multiplas fontes para assistir, e sobretudo sem travamentos e com ótima qualidade. Aprovei...",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 421,
-      "http_code": 200,
-      "version": "2.4.0"
     },
     {
       "id": "ae31cb28-9fab-4440-8b21-9c2de8293720",
       "name": "NoTorrent",
       "type": "Diretório Oficial",
       "category": "Comunidade Global",
+      "is_curated": false,
       "url": "https://addon.notorrent2.workers.dev/manifest.json",
       "configure_url": "",
       "logo": "https://styles.redditmedia.com/t5_fvvpco/styles/profileIcon_c8ye4t9j6x2g1.png",
       "votes": 510,
       "description": "All TV shows from Netflix, Disney+, Prime Video, Apple TV+, Paramount+, HBO Max, Crunchyroll, and over 25K movies in English & Spanish.",
+      "features": [
+        "Filmes",
+        "Séries"
+      ],
+      "samples": [
+        {
+          "title": "Community",
+          "imdb": "8.2",
+          "poster": "https://image.tmdb.org/t/p/w260_and_h390_bestv2/3KUjDt8XY7w2Ku70UE0SECmv1zP.jpg",
+          "desc": "Disponível diretamente no catálogo deste addon."
+        },
+        {
+          "title": "The Mentalist",
+          "imdb": "8.2",
+          "poster": "https://image.tmdb.org/t/p/w260_and_h390_bestv2/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg",
+          "desc": "Disponível diretamente no catálogo deste addon."
+        },
+        {
+          "title": "Law & Order: Special Victims Unit",
+          "imdb": "8.2",
+          "poster": "https://image.tmdb.org/t/p/w260_and_h390_bestv2/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+          "desc": "Disponível diretamente no catálogo deste addon."
+        }
+      ],
+      "history": [
+        "online"
+      ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 218,
+      "latency_ms": 237,
       "http_code": 200,
       "version": "3.0.0"
     },
@@ -472,14 +1255,42 @@
       "name": "The Movie Database Addon",
       "type": "Diretório Oficial",
       "category": "Comunidade Global",
+      "is_curated": false,
       "url": "https://94c8cb9f702d-tmdb-addon.baby-beamup.club/manifest.json",
       "configure_url": "https://94c8cb9f702d-tmdb-addon.baby-beamup.club/configure",
       "logo": "https://94c8cb9f702d-tmdb-addon.baby-beamup.club/logo.png",
       "votes": 508,
       "description": "Stremio addon that provides rich metadata for movies and TV shows from TMDB, featuring customizable catalogs, multi-language support, favorites l...",
+      "features": [
+        "Filmes",
+        "Séries"
+      ],
+      "samples": [
+        {
+          "title": "The Odyssey",
+          "imdb": "8.4",
+          "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+          "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan ..."
+        },
+        {
+          "title": "Spider-Man: Brand New Day",
+          "imdb": "8.0",
+          "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+          "desc": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing hi..."
+        },
+        {
+          "title": "Clayface",
+          "imdb": "7.4",
+          "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+          "desc": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a..."
+        }
+      ],
+      "history": [
+        "online"
+      ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 230,
+      "latency_ms": 203,
       "http_code": 200,
       "version": "3.1.7"
     },
@@ -488,14 +1299,42 @@
       "name": "TOP Streaming",
       "type": "Diretório Oficial",
       "category": "Comunidade Global",
+      "is_curated": false,
       "url": "https://top-streaming.stream/manifest.json",
       "configure_url": "https://top-streaming.stream/configure",
       "logo": "https://top-streaming.stream/logo.png?v=11fe8e0aed",
       "votes": 506,
       "description": "Top 10 charts from 48 streaming platforms in 92 countries, refreshed every night, plus Letterboxd, MyAnimeList, Ranker, Shudder, IMDb and Simkl l...",
+      "features": [
+        "Filmes",
+        "Animes"
+      ],
+      "samples": [
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        },
+        {
+          "title": "Jujutsu Kaisen",
+          "imdb": "8.5",
+          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
+          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
+        },
+        {
+          "title": "Attack on Titan",
+          "imdb": "9.1",
+          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
+          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
+        }
+      ],
+      "history": [
+        "online"
+      ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 635,
+      "latency_ms": 626,
       "http_code": 200,
       "version": "5.0.0"
     },
@@ -504,48 +1343,131 @@
       "name": "opensubtitles PRO",
       "type": "Diretório Oficial",
       "category": "Comunidade Global",
+      "is_curated": false,
       "url": "https://opensubtitlesv3-pro.dexter21767.com/manifest.json",
       "configure_url": "https://opensubtitlesv3-pro.dexter21767.com/configure",
       "logo": "https://i.imgur.com/cGc1DXB.png",
       "votes": 435,
       "description": "ad-free and spam-free subtitles addon",
+      "features": [
+        "Filmes",
+        "Séries",
+        "Legendas"
+      ],
+      "samples": [
+        {
+          "title": "Interestelar",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
+          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
+        },
+        {
+          "title": "Breaking Bad",
+          "imdb": "9.5",
+          "poster": "https://images.metahub.space/poster/small/tt0903747/img",
+          "desc": "Um professor de química diagnosticado com câncer passa a produzir metanfetamina para sustentar a família."
+        },
+        {
+          "title": "One Piece",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy e sua tripulação navegam pela Grand Line em busca do tesouro supremo One Piece."
+        }
+      ],
+      "history": [
+        "online"
+      ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 211,
+      "latency_ms": 225,
       "http_code": 200,
       "version": "0.1.0"
     },
     {
-      "id": "b4997b34-3c04-44d3-9e2a-2adcfddd425f",
-      "name": "stremio-addons.net",
-      "type": "Diretório Oficial",
-      "category": "Comunidade Global",
-      "url": "https://stremio-addons.net/api/manifest.json",
+      "id": "saimuel-nuvio",
+      "name": "Saimuel Repo",
+      "type": "Repositório Nuvio",
+      "category": "Plugins BR",
+      "url": "https://raw.githubusercontent.com/Saimuel/nuvio-repo/main/manifest.json",
+      "description": "Repositório comunitário de scrapers em português para Nuvio.",
+      "is_curated": true,
+      "logo": "https://raw.githubusercontent.com/Saimuel/nuvio-repo/main/icon.png",
       "configure_url": "",
-      "logo": "https://stremio-addons.net/img/web-app-manifest-192x192.png",
-      "votes": 430,
-      "description": "Provides the Community Stremio Addons catalog from stremio-addons.net.",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 244,
-      "http_code": 200,
-      "version": "1.0.1"
+      "features": [
+        "Plugins Nuvio",
+        "Provedores BR"
+      ],
+      "samples": [
+        {
+          "title": "Interestelar",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
+          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
+        },
+        {
+          "title": "Oppenheimer",
+          "imdb": "8.3",
+          "poster": "https://images.metahub.space/poster/small/tt15398776/img",
+          "desc": "A história do físico J. Robert Oppenheimer e o desenvolvimento da primeira bomba atômica."
+        },
+        {
+          "title": "Duna: Parte Dois",
+          "imdb": "8.5",
+          "poster": "https://images.metahub.space/poster/small/tt15239678/img",
+          "desc": "Paul Atreides se une aos Fremen em busca de vingança contra os conspiradores que destruíram sua família."
+        }
+      ],
+      "history": [
+        "offline"
+      ],
+      "status": "offline",
+      "status_label": "Offline (404)",
+      "latency_ms": 99999,
+      "http_code": 404,
+      "version": "-"
     },
     {
-      "id": "8b4de2c0-3e51-45d1-b8e4-d924922162ad",
-      "name": "TorrentsDB",
+      "id": "d9f143e8-d49b-4c3e-bfe8-5e57f7a8ee03",
+      "name": "Torrentio",
       "type": "Diretório Oficial",
       "category": "Comunidade Global",
-      "url": "https://torrentsdb.com/manifest.json",
-      "configure_url": "https://torrentsdb.com/configure",
-      "logo": "https://torrentsdb.com/icon.svg",
-      "votes": 410,
-      "description": "Provides torrent streams from scraped torrent providers. Currently supports YTS(+), EZTV(+), 1337x(+), TorrentCSV(+), 1lou(+), Nyaa(+), Sk-CzTorr...",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 374,
-      "http_code": 200,
-      "version": "1.0.0"
+      "is_curated": false,
+      "url": "https://torrentio.strem.fun/manifest.json",
+      "configure_url": "https://torrentio.strem.fun/configure",
+      "logo": "https://torrentio.strem.fun/images/logo_v1.png",
+      "votes": 2558,
+      "description": "Provides torrent streams from scraped torrent providers. Currently supports YTS(+), EZTV(+), RARBG(+), 1337x(+), ThePirateBay(+), KickassTorrents...",
+      "features": [
+        "Streams"
+      ],
+      "samples": [
+        {
+          "title": "Interestelar",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
+          "desc": "Exploradores viajam por um buraco de minhoca no espaço para garantir a sobrevivência da humanidade."
+        },
+        {
+          "title": "Oppenheimer",
+          "imdb": "8.3",
+          "poster": "https://images.metahub.space/poster/small/tt15398776/img",
+          "desc": "A história do físico J. Robert Oppenheimer e o desenvolvimento da primeira bomba atômica."
+        },
+        {
+          "title": "Duna: Parte Dois",
+          "imdb": "8.5",
+          "poster": "https://images.metahub.space/poster/small/tt15239678/img",
+          "desc": "Paul Atreides se une aos Fremen em busca de vingança contra os conspiradores que destruíram sua família."
+        }
+      ],
+      "history": [
+        "offline"
+      ],
+      "status": "offline",
+      "status_label": "Offline",
+      "latency_ms": 99999,
+      "http_code": 0,
+      "version": "-"
     }
   ]
 }

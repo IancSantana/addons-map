@@ -3,15 +3,15 @@
     "id": "fenixflix",
     "name": "FenixFlix",
     "type": "Addon Stremio",
-    "category": "Filmes & Séries",
+    "category": "Destaque PT-BR",
     "url": "https://fenixflix.fenixhub.online/manifest.json",
-    "description": "Catálogo e streams dublados/legendados em português."
+    "description": "Catálogo e streams dublados e legendados em português."
   },
   {
     "id": "iracemaflix",
     "name": "Iracemaflix",
     "type": "Addon Stremio",
-    "category": "Filmes & Séries",
+    "category": "Destaque PT-BR",
     "url": "https://iracemaflix-addon.eu.cc/manifest.json",
     "description": "Fontes brasileiras rápidas com suporte a filmes e séries."
   },
@@ -19,7 +19,7 @@
     "id": "nika",
     "name": "Nika",
     "type": "Addon Stremio",
-    "category": "Animes & Séries",
+    "category": "Destaque PT-BR",
     "url": "https://b4b91c1c2864-nika.baby-beamup.club/manifest.json",
     "description": "Agregador focado em animes e lançamentos."
   },
@@ -29,6 +29,14 @@
     "type": "Repositório Nuvio",
     "category": "Plugins BR",
     "url": "https://raw.githubusercontent.com/lawlietbr/liet-nuvio/refs/heads/main/manifest.json",
-    "description": "Repositório de provedores locais (Doramogo, My Wallpaper e mais)."
+    "description": "Repositório brasileiro de provedores para Nuvio (Doramogo, My Wallpaper e mais)."
+  },
+  {
+    "id": "saimuel-nuvio",
+    "name": "Saimuel Repo",
+    "type": "Repositório Nuvio",
+    "category": "Plugins BR",
+    "url": "https://raw.githubusercontent.com/Saimuel/nuvio-repo/main/manifest.json",
+    "description": "Repositório comunitário de scrapers em português para Nuvio."
   }
 ]
