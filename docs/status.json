@@ -16,7 +16,7 @@
       "logo": "https://files.catbox.moe/mtoh35.png",
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 199,
+      "latency_ms": 383,
       "http_code": 200,
       "version": "1.3.3"
     },
@@ -28,9 +28,9 @@
       "url": "https://iracemaflix-addon.eu.cc/manifest.json",
       "description": "Fontes brasileiras rápidas com suporte a filmes e séries.",
       "logo": "https://files.catbox.moe/628bx9.png",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 424,
+      "status": "slow",
+      "status_label": "Lento",
+      "latency_ms": 9270,
       "http_code": 200,
       "version": "1.2.0"
     },
@@ -44,7 +44,7 @@
       "logo": "https://i.postimg.cc/tJ096yNt/mechas-brasil.png",
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 432,
+      "latency_ms": 51,
       "http_code": 200,
       "version": "1.0.5"
     },
@@ -58,7 +58,7 @@
       "logo": "https://raw.githubusercontent.com/lawlietbr/liet-nuvio/main/icon.png",
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 299,
+      "latency_ms": 60,
       "http_code": 200,
       "version": "1.0.0"
     },
@@ -73,7 +73,7 @@
       "description": "Busca de torrents brasileiros do BeTor",
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 495,
+      "latency_ms": 368,
       "http_code": 200,
       "version": "1.0.12"
     },
@@ -88,7 +88,7 @@
       "description": "Addon brasileiro com opções dubladas em destaque, curadoria de filmes, séries e animes, catálogos por horário e apps próprios para TV e celu...",
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 708,
+      "latency_ms": 304,
       "http_code": 200,
       "version": "1.0.0"
     },
@@ -101,11 +101,11 @@
       "logo": "https://legendas.legendasbr.site/logo.png",
       "votes": 24,
       "description": "Legendas em Português do Brasil (PT-BR) e Português (PT)",
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 360,
-      "http_code": 200,
-      "version": "3.3.0"
+      "status": "offline",
+      "status_label": "HTTP 403",
+      "latency_ms": 0,
+      "http_code": 403,
+      "version": "-"
     },
     {
       "id": "57ef0c79-b833-48b3-92c1-9329fb288b7d",
@@ -118,7 +118,7 @@
       "description": "Canais de TV aberta, rádios, cinema grátis e TV do mundo, além dos catálogos dos streamings do Brasil. Feito por drinkzin.",
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 481,
+      "latency_ms": 156,
       "http_code": 200,
       "version": "1.8.1"
     },
@@ -133,7 +133,7 @@
       "description": "Legendas em Português do Brasil para o One Pace. Baseado no repo oficial one-pace-public-subtitles.",
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 241,
+      "latency_ms": 453,
       "http_code": 200,
       "version": "1.0.0"
     },
@@ -148,7 +148,7 @@
       "description": "Canais brasileiros organizados por categoria, com busca e suporte a fontes HLS autorizadas.",
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 876,
+      "latency_ms": 151,
       "http_code": 200,
       "version": "0.5.7"
     },
@@ -163,7 +163,7 @@
       "description": "RADIO BR reúne estações brasileiras com pesquisa, rádios em destaque, navegação por gênero e informações das emissoras para descobrir e repr...",
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 404,
+      "latency_ms": 86,
       "http_code": 200,
       "version": "0.1.6"
     },
@@ -178,7 +178,7 @@
       "description": "Canais ao vivo brasileiros da Twitch e Kick, atualizados automaticamente",
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 336,
+      "latency_ms": 130,
       "http_code": 200,
       "version": "1.4.0"
     },
@@ -193,7 +193,7 @@
       "description": "Find Multi Language Torrent Streams for Movies and TV Shows supports (Brazilian Portuguese and English) - (TV Shows Support Comming Soon)",
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 261,
+      "latency_ms": 58,
       "http_code": 200,
       "version": "1.0.3"
     },
@@ -208,7 +208,7 @@
       "description": "Filmes, séries e novelas portugueses, de novelasportuguesass.com e de tugaflix.run. Addon não oficial, sem qualquer ligação aos sites.",
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 502,
+      "latency_ms": 161,
       "http_code": 200,
       "version": "0.2.0"
     },
@@ -221,11 +221,11 @@
       "logo": "https://torrentio.strem.fun/images/logo_v1.png",
       "votes": 2558,
       "description": "Provides torrent streams from scraped torrent providers. Currently supports YTS(+), EZTV(+), RARBG(+), 1337x(+), ThePirateBay(+), KickassTor...",
-      "status": "offline",
-      "status_label": "Offline",
-      "latency_ms": 0,
-      "http_code": 0,
-      "version": "-"
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 70,
+      "http_code": 200,
+      "version": "0.0.15"
     },
     {
       "id": "62efb655-3bd2-4e78-83a7-9d5f47db0286",
@@ -238,7 +238,7 @@
       "description": "Stremio's fastest torrent/debrid search add-on.",
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 543,
+      "latency_ms": 175,
       "http_code": 200,
       "version": "2.0.0"
     },
@@ -253,7 +253,7 @@
       "description": "Trending movies and series on Netflix, HBO Max, Disney+, Apple TV+ and more. Configure to choose your favourite services.",
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 203,
+      "latency_ms": 360,
       "http_code": 200,
       "version": "1.1.1"
     },
@@ -268,7 +268,7 @@
       "description": "MediaFusion — universal torrent & debrid streaming addon for Stremio",
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 397,
+      "latency_ms": 207,
       "http_code": 200,
       "version": "6.2.0"
     },
@@ -283,7 +283,7 @@
       "description": "Addon exclusivo de contenido latino. Disfruta de películas, series y anime con reproducción directa y en máxima calidad. Requiere cuenta: cr...",
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 910,
+      "latency_ms": 292,
       "http_code": 200,
       "version": "0.59.3"
     },
@@ -298,7 +298,7 @@
       "description": "AIOStreams brings your Stremio addons, debrid services and Usenet together into one list, filtered, sorted and formatted your way, and plays...",
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 412,
+      "latency_ms": 195,
       "http_code": 200,
       "version": "2.39.0"
     }
