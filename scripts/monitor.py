@@ -11,7 +11,7 @@ STATUS_FILE = ROOT / "docs" / "status.json"
 README_FILE = ROOT / "README.md"
 
 BRT = timezone(timedelta(hours=-3))
-STREMIO_ADDONS_API = "https://stremio-addons.net/api/addons?page=1&sort=votes"
+API_BASE = "https://stremio-addons.net/api/v0/addons"
 
 FALLBACK_LOGOS = {
     "fenixflix": "https://fenixflix.fenixhub.online/logo.png",
@@ -25,7 +25,7 @@ def fetch_json(url: str, timeout: int = 15):
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AddonsMapBR/2.0",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AddonsMapBR/2.1",
             "Accept": "application/json",
         },
     )
@@ -36,50 +36,64 @@ def fetch_json(url: str, timeout: int = 15):
         return json.loads(body), elapsed_ms, resp.status
 
 
-def fetch_directory_addons(limit: int = 12) -> list[dict]:
-    try:
-        payload, _, _ = fetch_json(STREMIO_ADDONS_API, timeout=15)
-        raw_items = payload.get("addons") or payload.get("data") or (payload if isinstance(payload, list) else [])
-        imported = []
-        for item in raw_items:
-            manifest = item.get("manifest") if isinstance(item.get("manifest"), dict) else {}
-            manifest_url = item.get("manifestUrl") or item.get("transportUrl") or item.get("url") or ""
-            if not manifest_url or not manifest_url.startswith("http"):
-                continue
+def parse_api_items(raw_items: list, is_br: bool = False) -> list[dict]:
+    parsed = []
+    for item in raw_items:
+        if item.get("nsfw") is True:
+            continue
+        manifest = item.get("manifest") if isinstance(item.get("manifest"), dict) else {}
+        manifest_url = item.get("manifestUrl") or ""
+        if not manifest_url or not manifest_url.startswith("http"):
+            continue
 
-            name = item.get("name") or manifest.get("name") or "Addon Stremio"
-            desc = item.get("description") or manifest.get("description") or "Addon da comunidade Stremio & Nuvio."
-            logo = item.get("logo") or item.get("icon") or manifest.get("logo") or ""
-            labels = item.get("labels") or []
-            votes = item.get("votes") or item.get("score") or 0
+        name = manifest.get("name") or item.get("slug") or "Addon Stremio"
+        desc = manifest.get("description") or "Addon da comunidade Stremio & Nuvio."
+        logo = manifest.get("logo") or manifest.get("icon") or ""
+        stars = item.get("stars") or 0
 
-            category = "Comunidade Global"
-            if any(k in (name + " " + desc).lower() for k in ["brasil", "pt-br", "portugu", "dublado", "legendas", "opensubtitles"]):
-                category = "Destaque PT-BR"
+        br_keywords = ["brasil", "brazil", "pt-br", "portugu", "dublado", "brazuca", "froststream", "kydra", "bxstreams"]
+        detected_br = is_br or any(k in (name + " " + desc).lower() for k in br_keywords)
 
-            imported.append({
-                "id": str(item.get("id") or manifest.get("id") or name.lower().replace(" ", "-")),
-                "name": name.strip(),
-                "type": "Diretório Oficial",
-                "category": category,
-                "url": manifest_url.strip(),
-                "logo": logo.strip() if isinstance(logo, str) else "",
-                "votes": votes,
-                "verified": "verified" in [str(l).lower() for l in labels],
-                "description": desc.strip()[:140] + ("..." if len(desc.strip()) > 140 else ""),
-            })
-            if len(imported) >= limit:
-                break
-        return imported
-    except Exception:
-        return []
+        parsed.append({
+            "id": str(item.get("uuid") or manifest.get("id") or item.get("slug") or name.lower()),
+            "name": name.strip(),
+            "type": "Diretório Oficial",
+            "category": "Destaque PT-BR" if detected_br else "Comunidade Global",
+            "url": manifest_url.strip(),
+            "logo": logo.strip() if isinstance(logo, str) else "",
+            "votes": stars,
+            "description": desc.strip()[:140] + ("..." if len(desc.strip()) > 140 else ""),
+        })
+    return parsed
+
+
+def fetch_directory_addons() -> list[dict]:
+    collected = []
+    seen = set()
+    endpoints = [
+        (f"{API_BASE}?search=brasil&nsfw=exclude&limit=10&sort_by=stars&order=desc", True),
+        (f"{API_BASE}?search=portugues&nsfw=exclude&limit=10&sort_by=stars&order=desc", True),
+        (f"{API_BASE}?nsfw=exclude&limit=12&sort_by=stars&order=desc", False),
+    ]
+    for endpoint, is_br in endpoints:
+        try:
+            payload, _, _ = fetch_json(endpoint, timeout=15)
+            rows = payload.get("addons") or payload.get("data") or []
+            for entry in parse_api_items(rows, is_br=is_br):
+                norm = entry["url"].rstrip("/")
+                if norm not in seen:
+                    seen.add(norm)
+                    collected.append(entry)
+        except Exception as err:
+            print(f"[Aviso API] Falha ao consultar {endpoint}: {err}")
+    return collected[:16]
 
 
 def check_source(source: dict) -> dict:
     url = source["url"]
     fallback_logo = source.get("logo") or FALLBACK_LOGOS.get(source.get("id", ""), "")
     try:
-        data, elapsed_ms, http_code = fetch_json(url, timeout=15)
+        data, elapsed_ms, http_code = fetch_json(url, timeout=12)
         is_valid = isinstance(data, dict) and ("id" in data or "providers" in data or "name" in data)
         manifest_logo = data.get("logo") or data.get("icon") or ""
         final_logo = manifest_logo if isinstance(manifest_logo, str) and manifest_logo.startswith("http") else fallback_logo
@@ -138,7 +152,7 @@ def update_readme(results: list[dict], updated_at: str) -> None:
     lines = [
         "# Addons Map BR — Radar & Diretório (Nuvio / Stremio)",
         "",
-        "Monitoramento automatizado a cada 6 horas via GitHub Actions integrado à API do `stremio-addons.net`.",
+        "Monitoramento automatizado a cada 6 horas via GitHub Actions integrado à API oficial do [Stremio Addons](https://stremio-addons.net).",
         "",
         f"**Última verificação:** `{updated_at}`",
         "",
@@ -157,7 +171,8 @@ def update_readme(results: list[dict], updated_at: str) -> None:
 
 def main() -> None:
     curated_sources = json.loads(SOURCES_FILE.read_text(encoding="utf-8"))
-    directory_sources = fetch_directory_addons(limit=10)
+    directory_sources = fetch_directory_addons()
+    print(f"Importados {len(directory_sources)} addons da API stremio-addons.net")
 
     seen_urls = {s["url"].rstrip("/") for s in curated_sources}
     merged = list(curated_sources)
