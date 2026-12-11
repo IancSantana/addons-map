@@ -11,7 +11,7 @@
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Ecossistema](https://img.shields.io/badge/Compat%C3%ADvel-Nuvio%20%7C%20Stremio%20%7C%20CloudStream-34d399?style=flat-square)](https://iancsantana.github.io/addons-map/)
 
-**[Acessar o Painel Interativo (Carrossel OLED)](https://iancsantana.github.io/addons-map/)** • **[Downloads Oficiais](https://iancsantana.github.io/addons-map/#downloads)** • **[Guia para Iniciantes](https://iancsantana.github.io/addons-map/#tutorial)**
+**[Acessar o Painel](https://iancsantana.github.io/addons-map/)** • **[Downloads Oficiais](https://iancsantana.github.io/addons-map/#downloads)** • **[Guia para Iniciantes](https://iancsantana.github.io/addons-map/#tutorial)**
 
 </div>
 
