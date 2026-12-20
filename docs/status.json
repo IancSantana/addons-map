@@ -1,11 +1,11 @@
 ﻿{
-  "updated_at": "20/12/2026 às 10:38 (BRT)",
+  "updated_at": "20/12/2026 às 14:57 (BRT)",
   "summary": {
     "total": 68,
-    "online": 61,
-    "degraded": 0,
-    "offline": 7,
-    "avg_latency_ms": 273
+    "online": 62,
+    "degraded": 3,
+    "offline": 6,
+    "avg_latency_ms": 630
   },
   "sources": [
     {
@@ -64,7 +64,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 381,
+      "latency_ms": 432,
       "http_code": 200,
       "version": "1.3.3"
     },
@@ -109,7 +109,7 @@
         }
       ],
       "history": [
-        "offline",
+        "online",
         "online",
         "online",
         "online",
@@ -124,7 +124,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 436,
+      "latency_ms": 229,
       "http_code": 200,
       "version": "3.0.0"
     },
@@ -151,29 +151,28 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "One Piece",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
-          "desc": "Monkey D. Luffy navega pela Grand Line com sua tripulação em busca do tesouro supremo."
+          "title": "Vingadores: Doutor Destino [Cinema]",
+          "imdb": "6.7",
+          "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/j8ThEXgdGWYg1uWdSqygOSnlIA2.jpg",
+          "desc": "Disponível diretamente no catálogo deste addon."
         },
         {
-          "title": "Jujutsu Kaisen",
-          "imdb": "8.5",
-          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
-          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
+          "title": "Supernatural Academy: Fate of the Dragon King [L]",
+          "imdb": "6.7",
+          "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3eO5lJxn0dd8MZJ2j76wA4LLqWb.jpg",
+          "desc": "Disponível diretamente no catálogo deste addon."
         },
         {
-          "title": "Attack on Titan",
-          "imdb": "9.1",
-          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
-          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
+          "title": "Supernatural Academy: Fate of the Dragon King",
+          "imdb": "6.7",
+          "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3eO5lJxn0dd8MZJ2j76wA4LLqWb.jpg",
+          "desc": "Disponível diretamente no catálogo deste addon."
         }
       ],
       "history": [
         "online",
         "online",
         "online",
-        "online",
         "offline",
         "offline",
         "offline",
@@ -181,13 +180,14 @@
         "online",
         "online",
         "offline",
-        "offline"
+        "offline",
+        "online"
       ],
-      "status": "offline",
-      "status_label": "Offline",
-      "latency_ms": 99999,
-      "http_code": 0,
-      "version": "-"
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 470,
+      "http_code": 200,
+      "version": "1.2.0"
     },
     {
       "id": "f22dfecd-53fc-4550-a83b-6a96e7825b8d",
@@ -228,7 +228,7 @@
         }
       ],
       "history": [
-        "slow",
+        "online",
         "online",
         "online",
         "online",
@@ -243,7 +243,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 159,
+      "latency_ms": 199,
       "http_code": 200,
       "version": "1.0.0"
     },
@@ -302,7 +302,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 60,
+      "latency_ms": 1384,
       "http_code": 200,
       "version": "1.0.3"
     },
@@ -322,6 +322,127 @@
       "features": [
         "Filmes",
         "Séries"
+      ],
+      "is_utility": false,
+      "quick_summary": "",
+      "samples": [
+        {
+          "title": "Game of Thrones",
+          "imdb": "9.2",
+          "poster": "https://images.metahub.space/poster/small/tt0944947/img",
+          "desc": "Famílias nobres disputam o Trono de Ferro enquanto uma ameaça antiga desperta ao norte."
+        },
+        {
+          "title": "Homem-Aranha: Através do Aranhaverso",
+          "imdb": "8.6",
+          "poster": "https://images.metahub.space/poster/small/tt9362722/img",
+          "desc": "Miles Morales atravessa o multiverso e encontra uma equipe encarregada de proteger sua existência."
+        },
+        {
+          "title": "Severance (Ruptura)",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt11280740/img",
+          "desc": "Funcionários passam por um procedimento cirúrgico que separa as memórias do trabalho e da vida pessoal."
+        }
+      ],
+      "history": [
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 111,
+      "http_code": 200,
+      "version": "1.0.12"
+    },
+    {
+      "id": "f6641967-6d5d-44f6-96dc-abdb38993ef5",
+      "name": "PleiadesStream",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "is_plugin_repo": false,
+      "url": "https://pleiadesstream.duckdns.org/addon/pleiades/manifest.json",
+      "configure_url": "https://pleiadesstream.duckdns.org/addon/pleiades/configure",
+      "logo": "https://pleiadesstream.duckdns.org/addon/pleiades/logo.png",
+      "votes": 37,
+      "api_reachable": false,
+      "description": "Doramas, animes e filmes, dublados e legendados.",
+      "features": [
+        "Filmes",
+        "Séries",
+        "Animes",
+        "Legendas"
+      ],
+      "is_utility": false,
+      "quick_summary": "",
+      "samples": [
+        {
+          "title": "National Lampoon's Christmas Vacation",
+          "imdb": "7.5",
+          "poster": "https://images.metahub.space/poster/small/tt0097958/img",
+          "desc": "The Griswold family's plans for a big family Christmas predictably turn into a big disaster."
+        },
+        {
+          "title": "The Bodyguard",
+          "imdb": "8.1",
+          "poster": "https://images.metahub.space/poster/small/tt6611324/img",
+          "desc": "A skilled bodyguard is assigned to protect a reclusive movie star from a stalker and must pose as his gir..."
+        },
+        {
+          "title": "Obsession",
+          "imdb": "7.8",
+          "poster": "https://images.metahub.space/poster/small/tt37287335/img",
+          "desc": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himse..."
+        }
+      ],
+      "history": [
+        "online",
+        "online",
+        "online",
+        "online",
+        "offline",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 445,
+      "http_code": 200,
+      "version": "1.60.3"
+    },
+    {
+      "id": "35f9b120-96b8-40df-bd27-b5585cf037c3",
+      "name": "Sessão Fechada",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "is_plugin_repo": false,
+      "url": "https://sessaofechada.duckdns.org/vitrine/manifest.json",
+      "configure_url": "",
+      "logo": "https://sessaofechada.duckdns.org/assets/logo.png",
+      "votes": 33,
+      "api_reachable": false,
+      "description": "Addon brasileiro com opções dubladas em destaque, curadoria de filmes, séries e animes, catálogos por horário e apps próprios para TV e celular. O acesso é pessoal e grátis: instale este e toque no aviso em qualquer filme, ou entre direto em sessaofechada.duckdns.org para pegar o seu link (pelo Telegram, Discord ou e-mail).",
+      "features": [
+        "Filmes",
+        "Séries",
+        "Animes"
       ],
       "is_utility": false,
       "quick_summary": "",
@@ -361,84 +482,23 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 161,
+      "latency_ms": 379,
       "http_code": 200,
-      "version": "1.0.12"
+      "version": "1.0.0"
     },
     {
-      "id": "f6641967-6d5d-44f6-96dc-abdb38993ef5",
-      "name": "PleiadesStream",
+      "id": "a69908c4-eb37-4b61-a243-94c88b456aef",
+      "name": "BXStream",
       "type": "Diretório Oficial",
       "category": "Destaque PT-BR",
       "is_curated": true,
       "is_plugin_repo": false,
-      "url": "https://pleiadesstream.duckdns.org/addon/pleiades/manifest.json",
-      "configure_url": "https://pleiadesstream.duckdns.org/addon/pleiades/configure",
-      "logo": "https://pleiadesstream.duckdns.org/addon/pleiades/logo.png",
-      "votes": 37,
+      "url": "https://bxstream.fun/manifest.json",
+      "configure_url": "https://bxstream.fun/configure",
+      "logo": "https://bxstream.fun/assets/bx-logo.jpg",
+      "votes": 30,
       "api_reachable": false,
-      "description": "Doramas, animes e filmes, dublados e legendados.",
-      "features": [
-        "Filmes",
-        "Séries",
-        "Animes",
-        "Legendas"
-      ],
-      "is_utility": false,
-      "quick_summary": "",
-      "samples": [
-        {
-          "title": "Elf",
-          "imdb": "7.1",
-          "poster": "https://images.metahub.space/poster/small/tt0319343/img",
-          "desc": "A man raised by Santa's elves travels from the North Pole to New York City to meet his biological father,..."
-        },
-        {
-          "title": "Project Hail Mary",
-          "imdb": "8.2",
-          "poster": "https://images.metahub.space/poster/small/tt12042730/img",
-          "desc": "A science teacher wakes up alone on a spaceship. As his memory returns, he uncovers a mission to stop a m..."
-        },
-        {
-          "title": "The Holiday",
-          "imdb": "7.0",
-          "poster": "https://images.metahub.space/poster/small/tt0457939/img",
-          "desc": "Amanda lives in LA and is a movie trailer editor. Iris lives in Surrey and is a journalist. The two decid..."
-        }
-      ],
-      "history": [
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "offline",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online"
-      ],
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 441,
-      "http_code": 200,
-      "version": "1.60.3"
-    },
-    {
-      "id": "35f9b120-96b8-40df-bd27-b5585cf037c3",
-      "name": "Sessão Fechada",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "is_curated": true,
-      "is_plugin_repo": false,
-      "url": "https://sessaofechada.duckdns.org/vitrine/manifest.json",
-      "configure_url": "",
-      "logo": "https://sessaofechada.duckdns.org/assets/logo.png",
-      "votes": 32,
-      "api_reachable": false,
-      "description": "Addon brasileiro com opções dubladas em destaque, curadoria de filmes, séries e animes, catálogos por horário e apps próprios para TV e celular. O acesso é pessoal e grátis: instale este e toque no aviso em qualquer filme, ou entre direto em sessaofechada.duckdns.org para pegar o seu link (pelo Telegram, Discord ou e-mail).",
+      "description": "Addon brasileiro de filmes, séries, animes, novelas e doramas em Português do Brasil. Para usar o BXStream, crie sua conta em: bxstream.fun",
       "features": [
         "Filmes",
         "Séries",
@@ -469,67 +529,6 @@
       "history": [
         "online",
         "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online"
-      ],
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 471,
-      "http_code": 200,
-      "version": "1.0.0"
-    },
-    {
-      "id": "a69908c4-eb37-4b61-a243-94c88b456aef",
-      "name": "BXStream",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "is_curated": true,
-      "is_plugin_repo": false,
-      "url": "https://bxstream.fun/manifest.json",
-      "configure_url": "https://bxstream.fun/configure",
-      "logo": "https://bxstream.fun/assets/bx-logo.jpg",
-      "votes": 30,
-      "api_reachable": false,
-      "description": "Addon brasileiro de filmes, séries, animes, novelas e doramas em Português do Brasil. Para usar o BXStream, crie sua conta em: bxstream.fun",
-      "features": [
-        "Filmes",
-        "Séries",
-        "Animes"
-      ],
-      "is_utility": false,
-      "quick_summary": "",
-      "samples": [
-        {
-          "title": "You Can See Everything",
-          "imdb": "7.9",
-          "poster": "https://images.metahub.space/poster/small/tt45368240/img",
-          "desc": "Thirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skept..."
-        },
-        {
-          "title": "En nombre de otro",
-          "imdb": "8.1",
-          "poster": "https://images.metahub.space/poster/small/tt38973703/img",
-          "desc": "Título popular disponível via catálogo Stremio."
-        },
-        {
-          "title": "The Odyssey",
-          "imdb": "8.4",
-          "poster": "https://images.metahub.space/poster/small/tt33764258/img",
-          "desc": "After the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclop..."
-        }
-      ],
-      "history": [
-        "online",
-        "online",
-        "online",
         "offline",
         "online",
         "online",
@@ -538,11 +537,12 @@
         "online",
         "online",
         "online",
+        "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 463,
+      "latency_ms": 524,
       "http_code": 200,
       "version": "2.0.6"
     },
@@ -561,29 +561,28 @@
       "description": "Filmes e séries grátis do FastCine (Fonte FastCine Grátis), dublados e legendados. No fim das versões: VIP grátis no Discord. Link pessoal: assiste um conteúdo por vez.",
       "features": [
         "Filmes",
-        "Séries",
-        "Animes"
+        "Séries"
       ],
       "is_utility": false,
       "quick_summary": "",
       "samples": [
         {
-          "title": "A Casa da Armadilha",
-          "imdb": "8.0",
-          "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/k1sUHYBO8heFYs0ni1bE8K3ioFq.jpg",
-          "desc": "Disponível diretamente no catálogo deste addon."
+          "title": "Resident Evil",
+          "imdb": "8.1",
+          "poster": "https://images.metahub.space/poster/small/tt35538033/img",
+          "desc": "Follows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself ca..."
         },
         {
-          "title": "A Carta de Natal",
-          "imdb": "8.0",
-          "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kU9HRH9WLoFc6GQNyYsNzkaVns2.jpg",
-          "desc": "Quando Olivia, uma designer de interiores bem-sucedida, descobre uma carta antiga do Papai Noel prometend..."
+          "title": "The Mosquito Bowl",
+          "imdb": "8.1",
+          "poster": "https://images.metahub.space/poster/small/tt36413910/img",
+          "desc": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, the..."
         },
         {
-          "title": "A Casa dos Segredos Enterrados",
+          "title": "The Muppet Show",
           "imdb": "8.0",
-          "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uTSvLQrZb02MayBilIg5U8ltRE3.jpg",
-          "desc": "Tom e a esposa alugam uma casa da década de 1950, projetada por um lendário arquiteto e ocultista. Enquan..."
+          "poster": "https://images.metahub.space/poster/small/tt37969426/img",
+          "desc": "Kermit and friends return in a modern take on their classic variety show format, mixing nostalgic charm w..."
         }
       ],
       "history": [
@@ -602,9 +601,9 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 460,
+      "latency_ms": 568,
       "http_code": 200,
-      "version": "0.9.1955"
+      "version": "0.9.1962"
     },
     {
       "id": "a2b6f159-0ae3-4477-834e-39d959b45ed6",
@@ -650,7 +649,6 @@
       "history": [
         "online",
         "online",
-        "online",
         "slow",
         "online",
         "online",
@@ -658,12 +656,13 @@
         "online",
         "slow",
         "slow",
+        "online",
         "online",
         "online"
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 804,
+      "latency_ms": 750,
       "http_code": 200,
       "version": "6.3.1"
     },
@@ -688,28 +687,28 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "Dune",
-          "imdb": "8.0",
-          "poster": "https://images.metahub.space/poster/small/tt1160419/img",
-          "desc": "Paul Atreides arrives on Arrakis after his father accepts the stewardship of the dangerous planet. Howeve..."
+          "title": "Clayface",
+          "imdb": "7.4",
+          "poster": "https://images.metahub.space/poster/small/tt34890576/img",
+          "desc": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambiti..."
         },
         {
-          "title": "How to Rob a Bank",
-          "imdb": "8.1",
-          "poster": "https://images.metahub.space/poster/small/tt35866986/img",
-          "desc": "Bank robbers are posting their heists on social media, causing police to chase them."
+          "title": "Wildwood",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt2056785/img",
+          "desc": "The adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped broth..."
         },
         {
-          "title": "Love Actually",
-          "imdb": "7.5",
-          "poster": "https://images.metahub.space/poster/small/tt0314331/img",
-          "desc": "Follows the lives of eight very different couples in dealing with their love lives in various loosely int..."
+          "title": "Home Alone",
+          "imdb": "7.8",
+          "poster": "https://images.metahub.space/poster/small/tt0099785/img",
+          "desc": "An eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burgla..."
         }
       ],
       "history": [
         "online",
-        "online",
         "slow",
+        "online",
         "online",
         "online",
         "online",
@@ -722,9 +721,69 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 352,
+      "latency_ms": 476,
       "http_code": 200,
       "version": "1.0.0"
+    },
+    {
+      "id": "7e236076-4bf2-4f18-b6b0-8797e8b61d5e",
+      "name": "OurSubX | Smart Subtitles",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "is_plugin_repo": false,
+      "url": "https://oursubx.vercel.app/manifest.json",
+      "configure_url": "https://oursubx.vercel.app/configure",
+      "logo": "https://oursubx.vercel.app/logo.png",
+      "votes": 7,
+      "api_reachable": false,
+      "description": "Smart subtitles for movies and series from SubDL and OpenSubtitles in 33 languages: Arabic, English, Spanish, French, German, Brazilian Portuguese, European Portuguese, Italian, Turkish, Hindi, Russian, Japanese, Korean, Chinese (Simplified and Traditional), Persian, Urdu, Dutch, Polish, Swedish, Danish, Norwegian, Finnish, Indonesian, Vietnamese, Thai, Hebrew, Greek, Czech, Romanian, Hungarian, Ukrainian and Malay. Pick one language or two; OurSubX automatically puts the best-synced subtitle for your exact video file first, with special sync matching for old and classic titles. Bring your own free API key from SubDL or OpenSubtitles. By Eyad Al-Juhani.",
+      "features": [
+        "Filmes",
+        "Séries",
+        "Legendas"
+      ],
+      "is_utility": false,
+      "quick_summary": "",
+      "samples": [
+        {
+          "title": "Spider-Man: Brand New Day",
+          "imdb": "8.0",
+          "poster": "https://images.metahub.space/poster/small/tt22084616/img",
+          "desc": "A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangero..."
+        },
+        {
+          "title": "Dune: Part Two",
+          "imdb": "8.4",
+          "poster": "https://images.metahub.space/poster/small/tt15239678/img",
+          "desc": "Paul Atreides unites with the Fremen while on a warpath of revenge against the conspirators who destroyed..."
+        },
+        {
+          "title": "The Dog Stars",
+          "imdb": "6.2",
+          "poster": "https://images.metahub.space/poster/small/tt21285562/img",
+          "desc": "In a post-apocalyptic world, a virus wipes out humanity. Survivors face roaming scavengers called Reapers..."
+        }
+      ],
+      "history": [
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "offline",
+        "offline",
+        "offline",
+        "offline",
+        "offline",
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 173,
+      "http_code": 200,
+      "version": "2.2.2"
     },
     {
       "id": "0601636c-4f58-4d44-9696-93eec08c48ac",
@@ -781,9 +840,67 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 150,
+      "latency_ms": 335,
       "http_code": 200,
       "version": "0.2.0"
+    },
+    {
+      "id": "3adff80a-219f-4481-96bc-540cfb4d71cb",
+      "name": "Kick Live",
+      "type": "Diretório Oficial",
+      "category": "Destaque PT-BR",
+      "is_curated": true,
+      "is_plugin_repo": false,
+      "url": "https://marcosl84.github.io/stremio-kick-addon/manifest.json",
+      "configure_url": "",
+      "logo": "https://kick.com/favicon.ico",
+      "votes": 3,
+      "api_reachable": false,
+      "description": "Canais ao vivo brasileiros da Twitch e Kick, atualizados automaticamente",
+      "features": [
+        "Catálogo"
+      ],
+      "is_utility": false,
+      "quick_summary": "",
+      "samples": [
+        {
+          "title": "liminhag0d",
+          "imdb": "8.2",
+          "poster": "https://static-cdn.jtvnw.net/jtv_user_pictures/308fa859-303d-44eb-a383-96eb6c18e78a-profile_image-300x300.png",
+          "desc": "AO VIVO! DOMINGAO DO LIMAO     !!Csgoskins !skinplace !noping\n845 espectadores · GeoGuessr"
+        },
+        {
+          "title": "ovelhera",
+          "imdb": "8.2",
+          "poster": "https://static-cdn.jtvnw.net/jtv_user_pictures/eee9c81d-1488-4cb4-b6fb-50f419115d0f-profile_image-300x300.png",
+          "desc": "🔴🟢🟡 (24/7) POKE AFK, MINE IDLE, LOL IDLE, CROWN LEAGUE E RADIO RASTA 😎 JOGUE  > !mine > !lolidle > CROWNL..."
+        },
+        {
+          "title": "rm9zx",
+          "imdb": "8.2",
+          "poster": "https://static-cdn.jtvnw.net/jtv_user_pictures/63fcd3e2-909a-408a-803e-3a34438331b3-profile_image-300x300.png",
+          "desc": "+18 AO VIVO COM BETWINNER ❗SOCIAIS ❗BETWINNER\n305 espectadores · Virtual Casino"
+        }
+      ],
+      "history": [
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 95,
+      "http_code": 200,
+      "version": "1.4.0"
     },
     {
       "id": "1c56552e-ce4f-400f-84ea-1647daf872f1",
@@ -805,22 +922,22 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "Spider-Man: Brand New Day",
+          "title": "Dune",
           "imdb": "8.0",
-          "poster": "https://images.metahub.space/poster/small/tt22084616/img",
-          "desc": "A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangero..."
+          "poster": "https://images.metahub.space/poster/small/tt1160419/img",
+          "desc": "Paul Atreides arrives on Arrakis after his father accepts the stewardship of the dangerous planet. Howeve..."
         },
         {
-          "title": "Dune: Part Two",
-          "imdb": "8.4",
-          "poster": "https://images.metahub.space/poster/small/tt15239678/img",
-          "desc": "Paul Atreides unites with the Fremen while on a warpath of revenge against the conspirators who destroyed..."
+          "title": "How to Rob a Bank",
+          "imdb": "8.1",
+          "poster": "https://images.metahub.space/poster/small/tt35866986/img",
+          "desc": "Bank robbers are posting their heists on social media, causing police to chase them."
         },
         {
-          "title": "The Dog Stars",
-          "imdb": "6.2",
-          "poster": "https://images.metahub.space/poster/small/tt21285562/img",
-          "desc": "In a post-apocalyptic world, a virus wipes out humanity. Survivors face roaming scavengers called Reapers..."
+          "title": "Love Actually",
+          "imdb": "7.5",
+          "poster": "https://images.metahub.space/poster/small/tt0314331/img",
+          "desc": "Follows the lives of eight very different couples in dealing with their love lives in various loosely int..."
         }
       ],
       "history": [
@@ -839,7 +956,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 61,
+      "latency_ms": 128,
       "http_code": 200,
       "version": "0.1.6"
     },
@@ -871,16 +988,16 @@
           "desc": "Uma família de Chicago planeja passar o Natal em Paris. Porém, em meio às confusões da viagem, um dos fil..."
         },
         {
-          "title": "A Viagem de Chihiro",
-          "imdb": "8.2",
-          "poster": "https://classificacao-stremio.vercel.app/poster/L-dub/w342/hhoKhsyJ3hFaxEm5pMdZRiTu2lJ.jpg",
-          "desc": "Chihiro e seus pais estão se mudando para uma cidade diferente. A caminho da nova casa, o pai decide pega..."
-        },
-        {
           "title": "Harry Potter e a Pedra Filosofal",
           "imdb": "8.2",
           "poster": "https://classificacao-stremio.vercel.app/poster/L-dub/w342/4rtsbE9aQ1qw4gv7yYwaNYfWFoS.jpg",
           "desc": "Harry Potter é um garoto órfão que vive infeliz com seus tios, os Dursley. Em seu aniversário de 11 anos ..."
+        },
+        {
+          "title": "A Viagem de Chihiro",
+          "imdb": "8.2",
+          "poster": "https://classificacao-stremio.vercel.app/poster/L-dub/w342/hhoKhsyJ3hFaxEm5pMdZRiTu2lJ.jpg",
+          "desc": "Chihiro e seus pais estão se mudando para uma cidade diferente. A caminho da nova casa, o pai decide pega..."
         }
       ],
       "history": [
@@ -899,48 +1016,28 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 90,
+      "latency_ms": 173,
       "http_code": 200,
       "version": "4.41.0"
     },
     {
-      "id": "3adff80a-219f-4481-96bc-540cfb4d71cb",
-      "name": "Kick Live",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
+      "id": "yoru-nuvio",
+      "name": "Yoru Nuvio Providers",
+      "type": "Repositório Nuvio",
+      "category": "Plugins Nuvio / CS",
+      "is_plugin_repo": true,
+      "url": "https://raw.githubusercontent.com/yoruix/nuvio-providers/refs/heads/main/manifest.json",
+      "description": "Pacote global de provedores de alta velocidade para Nuvio com múltiplos servidores de filmes e séries em 1080p/4K.",
+      "quick_summary": "Repositório internacional de referência para Nuvio com dezenas de fontes rápidas de filmes e séries (ideal para combinar com legendas PT-BR).",
       "is_curated": true,
-      "is_plugin_repo": false,
-      "url": "https://marcosl84.github.io/stremio-kick-addon/manifest.json",
+      "logo": "https://github.com/yoruix.png",
       "configure_url": "",
-      "logo": "https://kick.com/favicon.ico",
-      "votes": 3,
-      "api_reachable": false,
-      "description": "Canais ao vivo brasileiros da Twitch e Kick, atualizados automaticamente",
       "features": [
-        "Catálogo"
+        "Plugins Nuvio",
+        "Provedores BR"
       ],
-      "is_utility": false,
-      "quick_summary": "",
-      "samples": [
-        {
-          "title": "liminhag0d",
-          "imdb": "8.2",
-          "poster": "https://static-cdn.jtvnw.net/jtv_user_pictures/308fa859-303d-44eb-a383-96eb6c18e78a-profile_image-300x300.png",
-          "desc": "AO VIVO! DOMINGAO DO LIMAO     !!Csgoskins !skinplace !noping\n472 espectadores · GeoGuessr"
-        },
-        {
-          "title": "MaluRGB",
-          "imdb": "8.2",
-          "poster": "https://static-cdn.jtvnw.net/jtv_user_pictures/903db6f0-5f0d-4cac-bf67-2e8054eddfed-profile_image-300x300.png",
-          "desc": "FALTAM 4 DIAS PRAS FÉRIAS <3 COMPRAR RC É NO P4 !RubinOT !site !P4\n353 espectadores · Tibia"
-        },
-        {
-          "title": "Maiza",
-          "imdb": "8.2",
-          "poster": "https://static-cdn.jtvnw.net/jtv_user_pictures/f05f3081-fb43-40b5-b7b8-18cbb0d140c4-profile_image-300x300.png",
-          "desc": "✅ DROP ON + SORTEIO ✅ MEGA-BASE DIA +4.1K !drop !KLEIPOINTS #subtitles #kleiambassador #ptbr #pt #brasil ..."
-        }
-      ],
+      "is_utility": true,
+      "samples": [],
       "history": [
         "online",
         "online",
@@ -957,9 +1054,47 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 96,
+      "latency_ms": 38,
       "http_code": 200,
-      "version": "1.4.0"
+      "version": "1.0.0"
+    },
+    {
+      "id": "saimuel-nuvio",
+      "name": "Saimuel Nuvio Repo",
+      "type": "Repositório Nuvio",
+      "category": "Plugins Nuvio / CS",
+      "is_plugin_repo": true,
+      "url": "https://raw.githubusercontent.com/saimuelbr/saimuel-nuvio-repo/refs/heads/main/manifest.json",
+      "description": "Primeiro repositório brasileiro nativo para Nuvio, reunindo provedores dublados como RedeFlix e fontes web em PT-BR.",
+      "quick_summary": "Plugins JS nativos para o Nuvio (RedeFlix e catálogos dublados). Copie o link abaixo, abra Nuvio > Configurações > Plugins e cole em Repositórios.",
+      "is_curated": true,
+      "logo": "https://github.com/saimuelbr.png",
+      "configure_url": "",
+      "features": [
+        "Plugins Nuvio",
+        "Provedores BR"
+      ],
+      "is_utility": true,
+      "samples": [],
+      "history": [
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 43,
+      "http_code": 200,
+      "version": "1.0.0"
     },
     {
       "id": "phisher-cs",
@@ -995,141 +1130,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 24,
-      "http_code": 200,
-      "version": "1"
-    },
-    {
-      "id": "cloudstream-official-ext",
-      "name": "CloudStream Official Extensions",
-      "type": "Repositório CloudStream",
-      "category": "Plugins Nuvio / CS",
-      "is_plugin_repo": true,
-      "url": "https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json",
-      "description": "Repositório oficial mantido pela equipe principal do CloudStream.",
-      "quick_summary": "Repositório base oficial do CloudStream com extensões verificadas pela equipe desenvolvedora.",
-      "is_curated": true,
-      "logo": "https://github.com/recloudstream.png",
-      "configure_url": "",
-      "features": [
-        "CloudStream",
-        "Nuvio Plugins"
-      ],
-      "is_utility": true,
-      "samples": [],
-      "history": [
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online"
-      ],
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 35,
-      "http_code": 200,
-      "version": "1"
-    },
-    {
-      "id": "brazuca-torrents",
-      "name": "Brazuca Torrents",
-      "type": "Addon Stremio",
-      "category": "Destaque PT-BR",
-      "url": "https://94c8cb9f702d-brazuca-torrents.baby-beamup.club/manifest.json",
-      "description": "Indexador brasileiro de torrents dublados e dual áudio (RedeTorrent, Comando, BaixaFilmesHD) compatível com Debrid.",
-      "is_curated": true,
-      "logo": "https://i.imgur.com/KVpfrAk.png",
-      "configure_url": "https://94c8cb9f702d-brazuca-torrents.baby-beamup.club/configure",
-      "is_plugin_repo": false,
-      "features": [
-        "Filmes",
-        "Séries",
-        "Animes"
-      ],
-      "is_utility": false,
-      "quick_summary": "",
-      "samples": [
-        {
-          "title": "Naruto Shippuden",
-          "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt0988824/img",
-          "desc": "Naruto Uzumaki retorna à Vila da Folha para enfrentar a Akatsuki e resgatar Sasuke."
-        },
-        {
-          "title": "Death Note",
-          "imdb": "8.9",
-          "poster": "https://images.metahub.space/poster/small/tt0877057/img",
-          "desc": "Um estudante encontra um caderno sobrenatural capaz de eliminar qualquer pessoa cujo nome seja escrito nele."
-        },
-        {
-          "title": "Chainsaw Man",
-          "imdb": "8.4",
-          "poster": "https://images.metahub.space/poster/small/tt13616990/img",
-          "desc": "Denji se funde ao demônio-motosserra Pochita e passa a caçar demônios em Tóquio."
-        }
-      ],
-      "history": [
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online"
-      ],
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 52,
-      "http_code": 200,
-      "version": "0.1.1"
-    },
-    {
-      "id": "lietrepo-cs",
-      "name": "Lietrepo (CloudStream BR)",
-      "type": "Repositório CloudStream",
-      "category": "Plugins Nuvio / CS",
-      "is_plugin_repo": true,
-      "url": "https://raw.githubusercontent.com/lawlietbr/lietrepo/main/builds/repo.json",
-      "description": "Pacote com 8 scrapers brasileiros ativos: AnimeFire, AniTube, Goyabu, DattebayoBR, CineAgora, Doramogo, EmbedTV e MendigoFlix.",
-      "quick_summary": "Um dos repositórios BR mais completos para animes e filmes (AnimeFire, AniTube, Goyabu, CineAgora). Cole em Extensões no CloudStream ou Plugins no Nuvio.",
-      "is_curated": true,
-      "logo": "https://github.com/lawlietbr.png",
-      "configure_url": "",
-      "features": [
-        "CloudStream",
-        "Nuvio Plugins"
-      ],
-      "is_utility": true,
-      "samples": [],
-      "history": [
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online"
-      ],
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 58,
+      "latency_ms": 43,
       "http_code": 200,
       "version": "1"
     },
@@ -1205,25 +1206,25 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 61,
+      "latency_ms": 68,
       "http_code": 200,
       "version": "1"
     },
     {
-      "id": "yoru-nuvio",
-      "name": "Yoru Nuvio Providers",
-      "type": "Repositório Nuvio",
+      "id": "cloudstream-official-ext",
+      "name": "CloudStream Official Extensions",
+      "type": "Repositório CloudStream",
       "category": "Plugins Nuvio / CS",
       "is_plugin_repo": true,
-      "url": "https://raw.githubusercontent.com/yoruix/nuvio-providers/refs/heads/main/manifest.json",
-      "description": "Pacote global de provedores de alta velocidade para Nuvio com múltiplos servidores de filmes e séries em 1080p/4K.",
-      "quick_summary": "Repositório internacional de referência para Nuvio com dezenas de fontes rápidas de filmes e séries (ideal para combinar com legendas PT-BR).",
+      "url": "https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json",
+      "description": "Repositório oficial mantido pela equipe principal do CloudStream.",
+      "quick_summary": "Repositório base oficial do CloudStream com extensões verificadas pela equipe desenvolvedora.",
       "is_curated": true,
-      "logo": "https://github.com/yoruix.png",
+      "logo": "https://github.com/recloudstream.png",
       "configure_url": "",
       "features": [
-        "Plugins Nuvio",
-        "Provedores BR"
+        "CloudStream",
+        "Nuvio Plugins"
       ],
       "is_utility": true,
       "samples": [],
@@ -1243,9 +1244,9 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 61,
+      "latency_ms": 70,
       "http_code": 200,
-      "version": "1.0.0"
+      "version": "1"
     },
     {
       "id": "liet-nuvio",
@@ -1281,7 +1282,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 63,
+      "latency_ms": 71,
       "http_code": 200,
       "version": "1.0.0"
     },
@@ -1340,83 +1341,25 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 67,
+      "latency_ms": 74,
       "http_code": 200,
       "version": "0.0.10"
     },
     {
-      "id": "torrentio",
-      "name": "Torrentio",
-      "type": "Addon Stremio",
-      "category": "Comunidade Global",
-      "url": "https://torrentio.strem.fun/manifest.json",
-      "configure_url": "https://torrentio.strem.fun/configure",
-      "description": "Principal agregador global de torrents e cache Debrid (Real-Debrid, TorBox, AllDebrid) com suporte a Comando, BluDV, YTS e Nyaa.",
-      "is_curated": true,
-      "logo": "https://torrentio.strem.fun/images/logo_v1.png",
-      "is_plugin_repo": false,
-      "features": [
-        "Filmes",
-        "Séries",
-        "Animes"
-      ],
-      "is_utility": false,
-      "quick_summary": "",
-      "samples": [
-        {
-          "title": "Demon Slayer",
-          "imdb": "8.6",
-          "poster": "https://images.metahub.space/poster/small/tt9335498/img",
-          "desc": "Tanjiro Kamado se torna um caçador de onis para vingar sua família e curar sua irmã Nezuko."
-        },
-        {
-          "title": "Fullmetal Alchemist: Brotherhood",
-          "imdb": "9.1",
-          "poster": "https://images.metahub.space/poster/small/tt1355642/img",
-          "desc": "Dois irmãos alquimistas buscam a Pedra Filosofal após um ritual proibido dar errado."
-        },
-        {
-          "title": "Solo Leveling",
-          "imdb": "8.3",
-          "poster": "https://images.metahub.space/poster/small/tt21209876/img",
-          "desc": "O caçador mais fraco da humanidade ganha um sistema secreto que permite subir de nível sem limites."
-        }
-      ],
-      "history": [
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online"
-      ],
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 71,
-      "http_code": 200,
-      "version": "0.0.15"
-    },
-    {
-      "id": "saimuel-nuvio",
-      "name": "Saimuel Nuvio Repo",
-      "type": "Repositório Nuvio",
+      "id": "lietrepo-cs",
+      "name": "Lietrepo (CloudStream BR)",
+      "type": "Repositório CloudStream",
       "category": "Plugins Nuvio / CS",
       "is_plugin_repo": true,
-      "url": "https://raw.githubusercontent.com/saimuelbr/saimuel-nuvio-repo/refs/heads/main/manifest.json",
-      "description": "Primeiro repositório brasileiro nativo para Nuvio, reunindo provedores dublados como RedeFlix e fontes web em PT-BR.",
-      "quick_summary": "Plugins JS nativos para o Nuvio (RedeFlix e catálogos dublados). Copie o link abaixo, abra Nuvio > Configurações > Plugins e cole em Repositórios.",
+      "url": "https://raw.githubusercontent.com/lawlietbr/lietrepo/main/builds/repo.json",
+      "description": "Pacote com 8 scrapers brasileiros ativos: AnimeFire, AniTube, Goyabu, DattebayoBR, CineAgora, Doramogo, EmbedTV e MendigoFlix.",
+      "quick_summary": "Um dos repositórios BR mais completos para animes e filmes (AnimeFire, AniTube, Goyabu, CineAgora). Cole em Extensões no CloudStream ou Plugins no Nuvio.",
       "is_curated": true,
-      "logo": "https://github.com/saimuelbr.png",
+      "logo": "https://github.com/lawlietbr.png",
       "configure_url": "",
       "features": [
-        "Plugins Nuvio",
-        "Provedores BR"
+        "CloudStream",
+        "Nuvio Plugins"
       ],
       "is_utility": true,
       "samples": [],
@@ -1436,9 +1379,9 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 74,
+      "latency_ms": 78,
       "http_code": 200,
-      "version": "1.0.0"
+      "version": "1"
     },
     {
       "id": "opensubtitles-v3",
@@ -1475,45 +1418,46 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 103,
+      "latency_ms": 106,
       "http_code": 200,
       "version": "1.0.0"
     },
     {
-      "id": "aiostreams",
-      "name": "AIOStreams",
+      "id": "torrentio",
+      "name": "Torrentio",
       "type": "Addon Stremio",
       "category": "Comunidade Global",
-      "url": "https://aiostreams.elfhosted.com/manifest.json",
-      "configure_url": "https://aiostreams.elfhosted.com/configure",
-      "description": "Unifica vários addons em uma única lista organizada por qualidade, idioma e velocidade sem duplicar resultados.",
+      "url": "https://torrentio.strem.fun/manifest.json",
+      "configure_url": "https://torrentio.strem.fun/configure",
+      "description": "Principal agregador global de torrents e cache Debrid (Real-Debrid, TorBox, AllDebrid) com suporte a Comando, BluDV, YTS e Nyaa.",
       "is_curated": true,
-      "logo": "https://aiostreams.elfhosted.com/logo.png",
+      "logo": "https://torrentio.strem.fun/images/logo_v1.png",
       "is_plugin_repo": false,
       "features": [
         "Filmes",
-        "Séries"
+        "Séries",
+        "Animes"
       ],
       "is_utility": false,
       "quick_summary": "",
       "samples": [
         {
-          "title": "Batman: O Cavaleiro das Trevas",
+          "title": "One Piece",
           "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt0468569/img",
-          "desc": "Batman enfrenta o caos imposto pelo Coringa nas ruas de Gotham City."
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "desc": "Monkey D. Luffy navega pela Grand Line com sua tripulação em busca do tesouro supremo."
         },
         {
-          "title": "The Last of Us",
-          "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt3581920/img",
-          "desc": "Joel e Ellie atravessam os Estados Unidos devastados por uma infecção fúngica."
+          "title": "Jujutsu Kaisen",
+          "imdb": "8.5",
+          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
+          "desc": "Yuji Itadori engole um talismã amaldiçoado e entra para uma escola secreta de feiticeiros."
         },
         {
-          "title": "A Origem",
-          "imdb": "8.8",
-          "poster": "https://images.metahub.space/poster/small/tt1375666/img",
-          "desc": "Um ladrão especializado em extrair segredos do subconsciente recebe a missão de implantar uma ideia."
+          "title": "Attack on Titan",
+          "imdb": "9.1",
+          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
+          "desc": "A humanidade luta pela sobrevivência dentro de muralhas gigantes contra titãs devoradores."
         }
       ],
       "history": [
@@ -1532,9 +1476,67 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 162,
+      "latency_ms": 113,
       "http_code": 200,
-      "version": "1.0.0"
+      "version": "0.0.15"
+    },
+    {
+      "id": "comet",
+      "name": "Comet",
+      "type": "Addon Stremio",
+      "category": "Comunidade Global",
+      "url": "https://comet.elfhosted.com/manifest.json",
+      "configure_url": "https://comet.elfhosted.com/configure",
+      "description": "Buscador ultrarrápido de streams e cache Debrid com suporte a proxy integrado e filtros avançados de resolução.",
+      "is_curated": true,
+      "logo": "https://raw.githubusercontent.com/g0ldyy/comet/refs/heads/main/comet/assets/icon.png",
+      "is_plugin_repo": false,
+      "features": [
+        "Filmes",
+        "Séries",
+        "Animes"
+      ],
+      "is_utility": false,
+      "quick_summary": "",
+      "samples": [
+        {
+          "title": "Naruto Shippuden",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt0988824/img",
+          "desc": "Naruto Uzumaki retorna à Vila da Folha para enfrentar a Akatsuki e resgatar Sasuke."
+        },
+        {
+          "title": "Death Note",
+          "imdb": "8.9",
+          "poster": "https://images.metahub.space/poster/small/tt0877057/img",
+          "desc": "Um estudante encontra um caderno sobrenatural capaz de eliminar qualquer pessoa cujo nome seja escrito nele."
+        },
+        {
+          "title": "Chainsaw Man",
+          "imdb": "8.4",
+          "poster": "https://images.metahub.space/poster/small/tt13616990/img",
+          "desc": "Denji se funde ao demônio-motosserra Pochita e passa a caçar demônios em Tóquio."
+        }
+      ],
+      "history": [
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 184,
+      "http_code": 200,
+      "version": "2.0.0"
     },
     {
       "id": "mediafusion",
@@ -1590,20 +1592,77 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 506,
+      "latency_ms": 263,
       "http_code": 200,
       "version": "6.3.0"
     },
     {
-      "id": "comet",
-      "name": "Comet",
+      "id": "aiostreams",
+      "name": "AIOStreams",
       "type": "Addon Stremio",
       "category": "Comunidade Global",
-      "url": "https://comet.elfhosted.com/manifest.json",
-      "configure_url": "https://comet.elfhosted.com/configure",
-      "description": "Buscador ultrarrápido de streams e cache Debrid com suporte a proxy integrado e filtros avançados de resolução.",
+      "url": "https://aiostreams.elfhosted.com/manifest.json",
+      "configure_url": "https://aiostreams.elfhosted.com/configure",
+      "description": "Unifica vários addons em uma única lista organizada por qualidade, idioma e velocidade sem duplicar resultados.",
       "is_curated": true,
-      "logo": "https://raw.githubusercontent.com/g0ldyy/comet/refs/heads/main/comet/assets/icon.png",
+      "logo": "https://aiostreams.elfhosted.com/logo.png",
+      "is_plugin_repo": false,
+      "features": [
+        "Filmes",
+        "Séries"
+      ],
+      "is_utility": false,
+      "quick_summary": "",
+      "samples": [
+        {
+          "title": "Batman: O Cavaleiro das Trevas",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt0468569/img",
+          "desc": "Batman enfrenta o caos imposto pelo Coringa nas ruas de Gotham City."
+        },
+        {
+          "title": "The Last of Us",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt3581920/img",
+          "desc": "Joel e Ellie atravessam os Estados Unidos devastados por uma infecção fúngica."
+        },
+        {
+          "title": "A Origem",
+          "imdb": "8.8",
+          "poster": "https://images.metahub.space/poster/small/tt1375666/img",
+          "desc": "Um ladrão especializado em extrair segredos do subconsciente recebe a missão de implantar uma ideia."
+        }
+      ],
+      "history": [
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 573,
+      "http_code": 200,
+      "version": "1.0.0"
+    },
+    {
+      "id": "brazuca-torrents",
+      "name": "Brazuca Torrents",
+      "type": "Addon Stremio",
+      "category": "Destaque PT-BR",
+      "url": "https://94c8cb9f702d-brazuca-torrents.baby-beamup.club/manifest.json",
+      "description": "Indexador brasileiro de torrents dublados e dual áudio (RedeTorrent, Comando, BaixaFilmesHD) compatível com Debrid.",
+      "is_curated": true,
+      "logo": "https://i.imgur.com/KVpfrAk.png",
+      "configure_url": "https://94c8cb9f702d-brazuca-torrents.baby-beamup.club/configure",
       "is_plugin_repo": false,
       "features": [
         "Filmes",
@@ -1614,81 +1673,22 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "Hunter x Hunter",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt2098220/img",
-          "desc": "Gon Freecss parte em uma jornada para se tornar um Hunter profissional e encontrar seu pai."
-        },
-        {
-          "title": "Dragon Ball Z",
-          "imdb": "8.8",
-          "poster": "https://images.metahub.space/poster/small/tt0214341/img",
-          "desc": "Goku e os Guerreiros Z defendem a Terra contra ameaças intergalácticas cada vez mais poderosas."
-        },
-        {
-          "title": "My Hero Academia",
-          "imdb": "8.2",
-          "poster": "https://images.metahub.space/poster/small/tt5626028/img",
-          "desc": "Em um mundo onde quase todos têm superpoderes, Izuku Midoriya herda a individualidade do maior herói."
-        }
-      ],
-      "history": [
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online"
-      ],
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 545,
-      "http_code": 200,
-      "version": "2.0.0"
-    },
-    {
-      "id": "nika",
-      "name": "Nika",
-      "type": "Addon Stremio",
-      "category": "Destaque PT-BR",
-      "url": "https://b4b91c1c2864-nika.baby-beamup.club/manifest.json",
-      "description": "Agregador leve focado em animes e lançamentos recentes com carregamento direto.",
-      "is_curated": true,
-      "logo": "https://b4b91c1c2864-nika.baby-beamup.club/assets/nika-icon.png?v=1.0.5-logo",
-      "configure_url": "https://b4b91c1c2864-nika.baby-beamup.club/configure",
-      "is_plugin_repo": false,
-      "features": [
-        "Filmes",
-        "Séries",
-        "Animes",
-        "Legendas"
-      ],
-      "is_utility": false,
-      "quick_summary": "",
-      "samples": [
-        {
-          "title": "Game of Thrones",
-          "imdb": "9.2",
-          "poster": "https://images.metahub.space/poster/small/tt0944947/img",
-          "desc": "Famílias nobres disputam o Trono de Ferro enquanto uma ameaça antiga desperta ao norte."
-        },
-        {
-          "title": "Homem-Aranha: Através do Aranhaverso",
+          "title": "Demon Slayer",
           "imdb": "8.6",
-          "poster": "https://images.metahub.space/poster/small/tt9362722/img",
-          "desc": "Miles Morales atravessa o multiverso e encontra uma equipe encarregada de proteger sua existência."
+          "poster": "https://images.metahub.space/poster/small/tt9335498/img",
+          "desc": "Tanjiro Kamado se torna um caçador de onis para vingar sua família e curar sua irmã Nezuko."
         },
         {
-          "title": "Severance (Ruptura)",
-          "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt11280740/img",
-          "desc": "Funcionários passam por um procedimento cirúrgico que separa as memórias do trabalho e da vida pessoal."
+          "title": "Fullmetal Alchemist: Brotherhood",
+          "imdb": "9.1",
+          "poster": "https://images.metahub.space/poster/small/tt1355642/img",
+          "desc": "Dois irmãos alquimistas buscam a Pedra Filosofal após um ritual proibido dar errado."
+        },
+        {
+          "title": "Solo Leveling",
+          "imdb": "8.3",
+          "poster": "https://images.metahub.space/poster/small/tt21209876/img",
+          "desc": "O caçador mais fraco da humanidade ganha um sistema secreto que permite subir de nível sem limites."
         }
       ],
       "history": [
@@ -1707,9 +1707,9 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 1405,
+      "latency_ms": 833,
       "http_code": 200,
-      "version": "1.0.5"
+      "version": "0.1.1"
     },
     {
       "id": "f6761179-2547-46b0-afe3-c073d83ffbd1",
@@ -1721,7 +1721,7 @@
       "url": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
       "configure_url": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/configure",
       "logo": "https://play-lh.googleusercontent.com/TBRwjS_qfJCSj1m7zZB93FnpJM5fSpMA_wUlFDLxWAb45T9RmwBvQd5cWR5viJJOhkI",
-      "votes": 981,
+      "votes": 983,
       "api_reachable": false,
       "description": "Trending movies and series on Netflix, HBO Max, Disney+, Apple TV+ and more. Configure to choose your favourite services.",
       "features": [
@@ -1766,7 +1766,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 316,
+      "latency_ms": 53,
       "http_code": 200,
       "version": "1.1.1"
     },
@@ -1780,7 +1780,7 @@
       "url": "https://aiostreams.elfhosted.com/stremio/manifest.json",
       "configure_url": "https://aiostreams.elfhosted.com/stremio/configure",
       "logo": "https://raw.githubusercontent.com/Viren070/AIOStreams/refs/heads/main/packages/frontend/public/logo.png",
-      "votes": 770,
+      "votes": 771,
       "api_reachable": false,
       "description": "AIOStreams brings your Stremio addons, debrid services and Usenet together into one list, filtered, sorted and formatted your way, and plays it in S...",
       "features": [
@@ -1790,12 +1790,6 @@
       "is_utility": false,
       "quick_summary": "",
       "samples": [
-        {
-          "title": "Holiday Ever After: A Disney World Wish Come True",
-          "imdb": "8.1",
-          "poster": "https://images.metahub.space/poster/small/tt39126701/img",
-          "desc": "A woman's perfect Disney World Christmas turns chaotic when she finds her awful blind date staying next d..."
-        },
         {
           "title": "Indiana Jones and the Dial of Destiny",
           "imdb": "6.5",
@@ -1807,6 +1801,12 @@
           "imdb": "7.2",
           "poster": "https://images.metahub.space/poster/small/tt13609648/img",
           "desc": "From Focus Features and Working Title comes an irresistible new take on Jane Austen's iconic Sense and Se..."
+        },
+        {
+          "title": "The Santa Clause",
+          "imdb": "6.6",
+          "poster": "https://images.metahub.space/poster/small/tt0111070/img",
+          "desc": "When a man inadvertently makes Santa fall off his roof on Christmas Eve, he finds himself magically recru..."
         }
       ],
       "history": [
@@ -1825,7 +1825,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 146,
+      "latency_ms": 184,
       "http_code": 200,
       "version": "2.39.2"
     },
@@ -1850,12 +1850,6 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "The Santa Clause",
-          "imdb": "6.6",
-          "poster": "https://images.metahub.space/poster/small/tt0111070/img",
-          "desc": "When a man inadvertently makes Santa fall off his roof on Christmas Eve, he finds himself magically recru..."
-        },
-        {
           "title": "It's a Wonderful Life",
           "imdb": "8.6",
           "poster": "https://images.metahub.space/poster/small/tt0038650/img",
@@ -1866,6 +1860,12 @@
           "imdb": "8.1",
           "poster": "https://images.metahub.space/poster/small/tt36475261/img",
           "desc": "Elizabeth Bennet and wealthy landowner Fitzwilliam Darcy navigate pride and prejudice as obstacles in the..."
+        },
+        {
+          "title": "The Murder of JonBenét Ramsey",
+          "imdb": "8.1",
+          "poster": "https://images.metahub.space/poster/small/tt31614143/img",
+          "desc": "A wealthy couple's seemingly idyllic life crumbles when disaster strikes on Christmas 1996. The series ex..."
         }
       ],
       "history": [
@@ -1884,7 +1884,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 83,
+      "latency_ms": 107,
       "http_code": 200,
       "version": "3.0.0"
     },
@@ -1909,22 +1909,22 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "The Hunger Games: Sunrise on the Reaping",
-          "imdb": "7.6",
-          "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-          "desc": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencin..."
+          "title": "Dexter: Resurrection",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt33043892/img",
+          "desc": "Dexter Morgan awakens from a coma and sets out for New York City, determined to find Harrison and make th..."
         },
         {
-          "title": "Scene",
-          "imdb": "7.8",
-          "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-          "desc": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed..."
+          "title": "Nocturne",
+          "imdb": "8.1",
+          "poster": "https://images.metahub.space/poster/small/tt26598805/img",
+          "desc": "Ex-soldier Jonah Lynn leaves Philadelphia for a quiet life. When serial killer Jurek Walter threatens his..."
         },
         {
-          "title": "The Man with the Bag",
-          "imdb": "5.8",
-          "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-          "desc": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With h..."
+          "title": "The Hunting Wives",
+          "imdb": "6.8",
+          "poster": "https://images.metahub.space/poster/small/tt31038430/img",
+          "desc": "Sophie O'Neil moves to deep East Texas and succumbs to socialite Margo's charms. Her life is soon consume..."
         }
       ],
       "history": [
@@ -1943,49 +1943,31 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 61,
+      "latency_ms": 181,
       "http_code": 200,
       "version": "3.1.7"
     },
     {
-      "id": "f97cf1d9-5e6b-41d5-8b31-873aa7876ce2",
-      "name": "TOP Streaming",
+      "id": "b4997b34-3c04-44d3-9e2a-2adcfddd425f",
+      "name": "stremio-addons.net",
       "type": "Diretório Oficial",
       "category": "Comunidade Global",
       "is_curated": false,
       "is_plugin_repo": false,
-      "url": "https://top-streaming.stream/manifest.json",
-      "configure_url": "https://top-streaming.stream/configure",
-      "logo": "https://top-streaming.stream/logo.png?v=11fe8e0aed",
-      "votes": 509,
+      "url": "https://stremio-addons.net/api/manifest.json",
+      "configure_url": "",
+      "logo": "https://stremio-addons.net/img/web-app-manifest-192x192.png",
+      "votes": 440,
       "api_reachable": false,
-      "description": "Top 10 charts from 52 streaming platforms in 92 countries, refreshed every night, plus Letterboxd, MyAnimeList, Ranker, Shudder, IMDb and Simkl list...",
+      "description": "Provides the Community Stremio Addons catalog from stremio-addons.net.",
       "features": [
         "Filmes",
-        "Animes"
+        "Séries",
+        "TV"
       ],
-      "is_utility": false,
-      "quick_summary": "",
-      "samples": [
-        {
-          "title": "Set up TOP Streaming",
-          "imdb": "8.2",
-          "poster": "https://top-streaming.stream/setup-poster.jpg",
-          "desc": "This addon has no lists yet. Open https://top-streaming.stream/, choose your country, platforms and lists..."
-        },
-        {
-          "title": "I Play Rocky",
-          "imdb": "8.1",
-          "poster": "https://images.metahub.space/poster/small/tt11995650/img",
-          "desc": "A failing actor writes the ultimate underdog story and must fight for his chance to play the role of a li..."
-        },
-        {
-          "title": "Die Hard",
-          "imdb": "8.2",
-          "poster": "https://images.metahub.space/poster/small/tt0095016/img",
-          "desc": "A New York City cop tries to save his wife and several others taken hostage by terrorists during a Christ..."
-        }
-      ],
+      "is_utility": true,
+      "quick_summary": "stremio-addons.net busca e sincroniza legendas automaticamente durante a reprodução pelo ID do IMDb ou hash do arquivo, sem precisar baixar nada manualmente.",
+      "samples": [],
       "history": [
         "online",
         "online",
@@ -2002,9 +1984,9 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 636,
+      "latency_ms": 23,
       "http_code": 200,
-      "version": "5.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "30360210-4bec-4dc0-b9db-819fa04e4186",
@@ -2043,50 +2025,9 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 92,
+      "latency_ms": 81,
       "http_code": 200,
       "version": "0.1.0"
-    },
-    {
-      "id": "b4997b34-3c04-44d3-9e2a-2adcfddd425f",
-      "name": "stremio-addons.net",
-      "type": "Diretório Oficial",
-      "category": "Comunidade Global",
-      "is_curated": false,
-      "is_plugin_repo": false,
-      "url": "https://stremio-addons.net/api/manifest.json",
-      "configure_url": "",
-      "logo": "https://stremio-addons.net/img/web-app-manifest-192x192.png",
-      "votes": 439,
-      "api_reachable": false,
-      "description": "Provides the Community Stremio Addons catalog from stremio-addons.net.",
-      "features": [
-        "Filmes",
-        "Séries",
-        "TV"
-      ],
-      "is_utility": true,
-      "quick_summary": "stremio-addons.net busca e sincroniza legendas automaticamente durante a reprodução pelo ID do IMDb ou hash do arquivo, sem precisar baixar nada manualmente.",
-      "samples": [],
-      "history": [
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online"
-      ],
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 46,
-      "http_code": 200,
-      "version": "1.0.1"
     },
     {
       "id": "8b4de2c0-3e51-45d1-b8e4-d924922162ad",
@@ -2110,12 +2051,6 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "The Invite",
-          "imdb": "7.5",
-          "poster": "https://images.metahub.space/poster/small/tt14173636/img",
-          "desc": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinne..."
-        },
-        {
           "title": "Heart of the Beast",
           "imdb": "7.1",
           "poster": "https://images.metahub.space/poster/small/tt7526136/img",
@@ -2126,6 +2061,12 @@
           "imdb": "6.4",
           "poster": "https://images.metahub.space/poster/small/tt0170016/img",
           "desc": "On the outskirts of Whoville lives a green, revenge-seeking Grinch who plans to ruin Christmas for all of..."
+        },
+        {
+          "title": "La bola negra",
+          "imdb": "7.0",
+          "poster": "https://images.metahub.space/poster/small/tt35511966/img",
+          "desc": "Explores what it means to be gay throughout different eras, focusing on \"three existences\" that are conne..."
         }
       ],
       "history": [
@@ -2144,129 +2085,9 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 152,
+      "latency_ms": 179,
       "http_code": 200,
       "version": "1.0.0"
-    },
-    {
-      "id": "d0a1c9c9-cb69-4998-8a3f-3e39f0374d35",
-      "name": "HdHub",
-      "type": "Diretório Oficial",
-      "category": "Comunidade Global",
-      "is_curated": false,
-      "is_plugin_repo": false,
-      "url": "https://hdhub.thevolecitor.qzz.io/eyJ0b3Jib3giOiJ1bnNldCIsInF1YWxpdGllcyI6IjIxNjBwLDEwODBwLDcyMHAiLCJzb3J0IjoiZGVzYyJ9/manifest.json",
-      "configure_url": "https://hdhub.thevolecitor.qzz.io/eyJ0b3Jib3giOiJ1bnNldCIsInF1YWxpdGllcyI6IjIxNjBwLDEwODBwLDcyMHAiLCJzb3J0IjoiZGVzYyJ9/configure",
-      "logo": "https://hdhub.thevolecitor.qzz.io/logo.png",
-      "votes": 290,
-      "api_reachable": false,
-      "description": "Watch movies and series from HdHub.",
-      "features": [
-        "Filmes",
-        "Séries"
-      ],
-      "is_utility": false,
-      "quick_summary": "",
-      "samples": [
-        {
-          "title": "The Murder of JonBenét Ramsey",
-          "imdb": "8.1",
-          "poster": "https://images.metahub.space/poster/small/tt31614143/img",
-          "desc": "A wealthy couple's seemingly idyllic life crumbles when disaster strikes on Christmas 1996. The series ex..."
-        },
-        {
-          "title": "Dexter: Resurrection",
-          "imdb": "9.0",
-          "poster": "https://images.metahub.space/poster/small/tt33043892/img",
-          "desc": "Dexter Morgan awakens from a coma and sets out for New York City, determined to find Harrison and make th..."
-        },
-        {
-          "title": "Nocturne",
-          "imdb": "8.1",
-          "poster": "https://images.metahub.space/poster/small/tt26598805/img",
-          "desc": "Ex-soldier Jonah Lynn leaves Philadelphia for a quiet life. When serial killer Jurek Walter threatens his..."
-        }
-      ],
-      "history": [
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online"
-      ],
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 1015,
-      "http_code": 200,
-      "version": "1.0.7"
-    },
-    {
-      "id": "ced4180f-34c9-4d71-b387-e49c9aafcee2",
-      "name": "PenguPlay",
-      "type": "Diretório Oficial",
-      "category": "Comunidade Global",
-      "is_curated": false,
-      "is_plugin_repo": false,
-      "url": "https://pengu.uk/manifest.json",
-      "configure_url": "https://pengu.uk/configure",
-      "logo": "https://pengu.uk/penguplay-icon.png",
-      "votes": 279,
-      "api_reachable": false,
-      "description": "Stream movies and series in Stremio with configurable provider and quality filters.",
-      "features": [
-        "Filmes",
-        "Séries",
-        "Animes",
-        "TV"
-      ],
-      "is_utility": false,
-      "quick_summary": "",
-      "samples": [
-        {
-          "title": "The Hunting Wives",
-          "imdb": "6.8",
-          "poster": "https://images.metahub.space/poster/small/tt31038430/img",
-          "desc": "Sophie O'Neil moves to deep East Texas and succumbs to socialite Margo's charms. Her life is soon consume..."
-        },
-        {
-          "title": "From",
-          "imdb": "7.7",
-          "poster": "https://images.metahub.space/poster/small/tt9813792/img",
-          "desc": "A town with a hidden secret experiences strange occurrences that intensify at night. Mysterious forces di..."
-        },
-        {
-          "title": "The Body",
-          "imdb": "8.1",
-          "poster": "https://images.metahub.space/poster/small/tt8014982/img",
-          "desc": "A group of misbehaving Catholic school girls experience prophetic visions after a dance-team initiation g..."
-        }
-      ],
-      "history": [
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "offline",
-        "online",
-        "online",
-        "online",
-        "online"
-      ],
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 260,
-      "http_code": 200,
-      "version": "1.5.0"
     },
     {
       "id": "083d97ff-0073-4539-aa27-006358127e99",
@@ -2322,7 +2143,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 369,
+      "latency_ms": 500,
       "http_code": 200,
       "version": "5.1.0"
     },
@@ -2348,22 +2169,22 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "Black Clover",
-          "imdb": "8.2",
-          "poster": "https://images.metahub.space/poster/small/tt7441658/img",
-          "desc": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, th..."
+          "title": "Tulsa King",
+          "imdb": "7.9",
+          "poster": "https://images.metahub.space/poster/small/tt16358384/img",
+          "desc": "After being released from prison after 25 years, New York Mafia capo Dwight \"The General\" Manfredi is exi..."
         },
         {
-          "title": "Blade Runner 2099",
+          "title": "The Gilded Age",
           "imdb": "8.1",
-          "poster": "https://images.metahub.space/poster/small/tt18224594/img",
-          "desc": "Takes place fifty years after the events of \"Blade Runner 2049\"."
+          "poster": "https://images.metahub.space/poster/small/tt4406178/img",
+          "desc": "The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn famil..."
         },
         {
-          "title": "The Lord of the Rings: The Rings of Power",
-          "imdb": "6.8",
-          "poster": "https://images.metahub.space/poster/small/tt7631058/img",
-          "desc": "Epic drama set thousands of years before the events of J.R.R. Tolkien's 'The Hobbit' and 'The Lord of the..."
+          "title": "Yellowjackets",
+          "imdb": "7.7",
+          "poster": "https://images.metahub.space/poster/small/tt11041332/img",
+          "desc": "A wildly talented girls' high school soccer team become the unlucky survivors of a plane crash deep in th..."
         }
       ],
       "history": [
@@ -2382,7 +2203,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 514,
+      "latency_ms": 460,
       "http_code": 200,
       "version": "10.0.0"
     },
@@ -2396,7 +2217,7 @@
       "url": "https://aiometadata.elfhosted.com/manifest.json",
       "configure_url": "https://aiometadata.elfhosted.com/configure",
       "logo": "https://aiometadata.elfhosted.com/logo.png",
-      "votes": 225,
+      "votes": 226,
       "api_reachable": false,
       "description": "A metadata addon for power users. AIOMetadata uses TMDB, TVDB, TVMaze, MyAnimeList, IMDB and Fanart.tv to provide accurate data for movies, series, ...",
       "features": [
@@ -2408,12 +2229,6 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "La bola negra",
-          "imdb": "7.0",
-          "poster": "https://images.metahub.space/poster/small/tt35511966/img",
-          "desc": "Explores what it means to be gay throughout different eras, focusing on \"three existences\" that are conne..."
-        },
-        {
           "title": "Home Alone 2: Lost in New York",
           "imdb": "6.9",
           "poster": "https://images.metahub.space/poster/small/tt0104431/img",
@@ -2424,6 +2239,12 @@
           "imdb": "6.7",
           "poster": "https://images.metahub.space/poster/small/tt12003946/img",
           "desc": "When an elite team of mercenaries breaks into a family compound on Christmas Eve, a disgruntled Santa Cla..."
+        },
+        {
+          "title": "The Hunger Games",
+          "imdb": "7.2",
+          "poster": "https://images.metahub.space/poster/small/tt1392170/img",
+          "desc": "Katniss Everdeen voluntarily takes her younger sister's place in the Hunger Games: a televised competitio..."
         }
       ],
       "history": [
@@ -2442,7 +2263,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 192,
+      "latency_ms": 183,
       "http_code": 200,
       "version": "4.3.2"
     },
@@ -2467,22 +2288,22 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "Bad Monkey",
-          "imdb": "7.4",
-          "poster": "https://images.metahub.space/poster/small/tt15203646/img",
-          "desc": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after ..."
-        },
-        {
-          "title": "Tulsa King",
+          "title": "C.B. Strike",
           "imdb": "7.9",
-          "poster": "https://images.metahub.space/poster/small/tt16358384/img",
-          "desc": "After being released from prison after 25 years, New York Mafia capo Dwight \"The General\" Manfredi is exi..."
+          "poster": "https://images.metahub.space/poster/small/tt4276618/img",
+          "desc": "Private investigator and war veteran Cormoran Strike and his assistant Robin Ellacott use their unique sk..."
         },
         {
-          "title": "The Gilded Age",
-          "imdb": "8.1",
-          "poster": "https://images.metahub.space/poster/small/tt4406178/img",
-          "desc": "The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn famil..."
+          "title": "Slow Horses",
+          "imdb": "8.4",
+          "poster": "https://images.metahub.space/poster/small/tt5875444/img",
+          "desc": "A dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from..."
+        },
+        {
+          "title": "A Knight of the Seven Kingdoms",
+          "imdb": "8.6",
+          "poster": "https://images.metahub.space/poster/small/tt27497448/img",
+          "desc": "A century before the events of \"Game of Thrones,\" Ser Duncan the Tall, and his squire, Egg, wander throug..."
         }
       ],
       "history": [
@@ -2501,7 +2322,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 175,
+      "latency_ms": 204,
       "http_code": 200,
       "version": "1.5.0"
     },
@@ -2526,22 +2347,22 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "Yellowjackets",
-          "imdb": "7.7",
-          "poster": "https://images.metahub.space/poster/small/tt11041332/img",
-          "desc": "A wildly talented girls' high school soccer team become the unlucky survivors of a plane crash deep in th..."
+          "title": "The Mentalist",
+          "imdb": "8.2",
+          "poster": "https://images.metahub.space/poster/small/tt1196946/img",
+          "desc": "Famous \"psychic\" Patrick Jane outs himself as a fake, and using his heightened observational skills and i..."
         },
         {
-          "title": "C.B. Strike",
-          "imdb": "7.9",
-          "poster": "https://images.metahub.space/poster/small/tt4276618/img",
-          "desc": "Private investigator and war veteran Cormoran Strike and his assistant Robin Ellacott use their unique sk..."
+          "title": "East of Eden",
+          "imdb": "8.1",
+          "poster": "https://images.metahub.space/poster/small/tt21097264/img",
+          "desc": "In the farmlands of the Salinas Valley in California, successive generations of two families, the Trasks ..."
         },
         {
-          "title": "Slow Horses",
-          "imdb": "8.4",
-          "poster": "https://images.metahub.space/poster/small/tt5875444/img",
-          "desc": "A dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from..."
+          "title": "Black Doves",
+          "imdb": "7.2",
+          "poster": "https://images.metahub.space/poster/small/tt27995113/img",
+          "desc": "After her lover is murdered by members of London's underworld, a spy - who is publicly the wife of the Br..."
         }
       ],
       "history": [
@@ -2560,7 +2381,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 156,
+      "latency_ms": 186,
       "http_code": 200,
       "version": "2.7.4"
     },
@@ -2574,7 +2395,7 @@
       "url": "https://lat-add.lzid.me/manifest.json",
       "configure_url": "https://lat-add.lzid.me/configure",
       "logo": "https://panal.lat-add.com/logo_no_fondo.svg",
-      "votes": 182,
+      "votes": 186,
       "api_reachable": false,
       "description": "Addon exclusivo de contenido latino. Disfruta de películas, series y anime con reproducción directa y en máxima calidad. Requiere cuenta: crea la tu...",
       "features": [
@@ -2586,12 +2407,6 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "The Hunger Games",
-          "imdb": "7.2",
-          "poster": "https://images.metahub.space/poster/small/tt1392170/img",
-          "desc": "Katniss Everdeen voluntarily takes her younger sister's place in the Hunger Games: a televised competitio..."
-        },
-        {
           "title": "Drummer Boy",
           "imdb": "8.1",
           "poster": "https://images.metahub.space/poster/small/tt10098420/img",
@@ -2602,6 +2417,12 @@
           "imdb": "6.4",
           "poster": "https://images.metahub.space/poster/small/tt2709692/img",
           "desc": "A grumpy Grinch plots to ruin Christmas for the village of Whoville."
+        },
+        {
+          "title": "Red One",
+          "imdb": "6.2",
+          "poster": "https://images.metahub.space/poster/small/tt14948432/img",
+          "desc": "After Santa Claus is kidnapped, the North Pole's Head of Security must team up with a notorious hacker in..."
         }
       ],
       "history": [
@@ -2620,7 +2441,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 382,
+      "latency_ms": 460,
       "http_code": 200,
       "version": "0.66.3"
     },
@@ -2662,7 +2483,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 299,
+      "latency_ms": 102,
       "http_code": 200,
       "version": "1.4.2"
     },
@@ -2688,12 +2509,6 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "Red One",
-          "imdb": "6.2",
-          "poster": "https://images.metahub.space/poster/small/tt14948432/img",
-          "desc": "After Santa Claus is kidnapped, the North Pole's Head of Security must team up with a notorious hacker in..."
-        },
-        {
           "title": "Shelter",
           "imdb": "6.1",
           "poster": "https://images.metahub.space/poster/small/tt32357218/img",
@@ -2704,9 +2519,16 @@
           "imdb": "6.5",
           "poster": "https://images.metahub.space/poster/small/tt27165187/img",
           "desc": "The Platt family bands together to navigate their new surroundings after a cosmic event transports their ..."
+        },
+        {
+          "title": "Breeder",
+          "imdb": "8.1",
+          "poster": "https://images.metahub.space/poster/small/tt9213874/img",
+          "desc": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research ..."
         }
       ],
       "history": [
+        "online",
         "online",
         "online",
         "online",
@@ -2719,7 +2541,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 562,
+      "latency_ms": 583,
       "http_code": 200,
       "version": "4.2.16"
     },
@@ -2761,7 +2583,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 110,
+      "latency_ms": 170,
       "http_code": 200,
       "version": "2.4.3"
     },
@@ -2788,12 +2610,6 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "Breeder",
-          "imdb": "8.1",
-          "poster": "https://images.metahub.space/poster/small/tt9213874/img",
-          "desc": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research ..."
-        },
-        {
           "title": "Wicker",
           "imdb": "7.4",
           "poster": "https://images.metahub.space/poster/small/tt29611136/img",
@@ -2804,6 +2620,12 @@
           "imdb": "8.1",
           "poster": "https://images.metahub.space/poster/small/tt38515310/img",
           "desc": "A sage basset hound narrates how his family faces turmoil when Mrs. Goss falls into an induced coma, and ..."
+        },
+        {
+          "title": "Whalefall",
+          "imdb": "8.1",
+          "poster": "https://images.metahub.space/poster/small/tt28535715/img",
+          "desc": "Follows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton spe..."
         }
       ],
       "history": [
@@ -2822,7 +2644,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 199,
+      "latency_ms": 416,
       "http_code": 200,
       "version": "1.1.25"
     },
@@ -2882,7 +2704,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 100,
+      "latency_ms": 49,
       "http_code": 200,
       "version": "2.5.1"
     },
@@ -2924,7 +2746,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 258,
+      "latency_ms": 90,
       "http_code": 200,
       "version": "1.2.2"
     },
@@ -2984,7 +2806,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 127,
+      "latency_ms": 87,
       "http_code": 200,
       "version": "1.6.0"
     },
@@ -3010,12 +2832,6 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "Whalefall",
-          "imdb": "8.1",
-          "poster": "https://images.metahub.space/poster/small/tt28535715/img",
-          "desc": "Follows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton spe..."
-        },
-        {
           "title": "The Fantastic Four: First Steps",
           "imdb": "6.8",
           "poster": "https://images.metahub.space/poster/small/tt10676052/img",
@@ -3026,6 +2842,12 @@
           "imdb": "6.4",
           "poster": "https://images.metahub.space/poster/small/tt14371256/img",
           "desc": "A robot girl designed to prevent loneliness tries to save a heartbroken family of humans."
+        },
+        {
+          "title": "Primetime",
+          "imdb": "7.0",
+          "poster": "https://images.metahub.space/poster/small/tt34206385/img",
+          "desc": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history."
         }
       ],
       "history": [
@@ -3044,7 +2866,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 310,
+      "latency_ms": 359,
       "http_code": 200,
       "version": "1.17.163"
     },
@@ -3058,7 +2880,7 @@
       "url": "https://fun.lnpx.workers.dev/manifest.json",
       "configure_url": "https://fun.lnpx.workers.dev/configure",
       "logo": "https://fun.lnpx.workers.dev/logo.webp",
-      "votes": 96,
+      "votes": 97,
       "api_reachable": false,
       "description": "Watch 12,000+ daily updated premium IPTV channels in English, Spanish, Russian, French, German, Hindi, Chinese and other languages. Explore categori...",
       "features": [
@@ -3103,7 +2925,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 75,
+      "latency_ms": 113,
       "http_code": 200,
       "version": "1.3.6"
     },
@@ -3133,8 +2955,8 @@
         "online",
         "online",
         "online",
-        "online",
         "slow",
+        "online",
         "online",
         "online",
         "online",
@@ -3144,7 +2966,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 295,
+      "latency_ms": 338,
       "http_code": 200,
       "version": "0.8.8"
     },
@@ -3186,7 +3008,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 255,
+      "latency_ms": 68,
       "http_code": 200,
       "version": "1.2.0"
     },
@@ -3227,9 +3049,9 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 169,
+      "latency_ms": 493,
       "http_code": 200,
-      "version": "2.18.101"
+      "version": "2.18.107"
     },
     {
       "id": "3d219182-f129-46c7-af83-bb9d0dda3325",
@@ -3241,7 +3063,7 @@
       "url": "https://streamio.auto-subs.com/1d33f2ea06c94470074ceb8b/manifest.json",
       "configure_url": "https://streamio.auto-subs.com/1d33f2ea06c94470074ceb8b/configure",
       "logo": "https://auto-subs.com/assets/logo.png?v=2",
-      "votes": 59,
+      "votes": 60,
       "api_reachable": false,
       "description": "Stremio Subtitles Addon: AI translation of any movie or series into 30+ languages, timing untouched, no ads in subtitles. Works on Stremio, Kodi and...",
       "features": [
@@ -3253,12 +3075,6 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "Primetime",
-          "imdb": "7.0",
-          "poster": "https://images.metahub.space/poster/small/tt34206385/img",
-          "desc": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history."
-        },
-        {
           "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
           "imdb": "6.6",
           "poster": "https://images.metahub.space/poster/small/tt10545296/img",
@@ -3269,6 +3085,12 @@
           "imdb": "7.8",
           "poster": "https://images.metahub.space/poster/small/tt0414387/img",
           "desc": "When Elizabeth Bennet meets the handsome Mr. Darcy, she believes he is the last man she could ever marry,..."
+        },
+        {
+          "title": "Holiday Ever After: A Disney World Wish Come True",
+          "imdb": "8.1",
+          "poster": "https://images.metahub.space/poster/small/tt39126701/img",
+          "desc": "A woman's perfect Disney World Christmas turns chaotic when she finds her awful blind date staying next d..."
         }
       ],
       "history": [
@@ -3287,9 +3109,9 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 531,
+      "latency_ms": 605,
       "http_code": 200,
-      "version": "4.0.12"
+      "version": "4.0.13"
     },
     {
       "id": "59028dad-721a-4b19-92ed-bae573d51561",
@@ -3314,22 +3136,22 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "The Good Doctor",
+          "title": "Lucifer",
           "imdb": "8.0",
-          "poster": "https://pbcdnw.aoneroom.com/image/2026/01/27/55da54c62679bd330f8cf6c0a1d359c9.jpg",
-          "desc": "Shaun Murphy, a young surgeon with autism and Savant syndrome, is recruited into the surgical unit of a p..."
+          "poster": "https://pbcdnw.aoneroom.com/image/2026/01/27/9fd9113b6be06b254bef10a8bea06eb1.jpg",
+          "desc": "Lucifer Morningstar has decided he's had enough of being the dutiful servant in Hell and decides to spend..."
         },
         {
-          "title": "Squid Game",
-          "imdb": "7.9",
-          "poster": "https://pbcdnw.aoneroom.com/image/2026/12/07/d911fdc86880442a381e51cf246737c3.jpg",
-          "desc": "Hundreds of cash-strapped players accept a strange invitation to compete in children's games. Inside, a t..."
+          "title": "The Rookie",
+          "imdb": "8.0",
+          "poster": "https://pbcdnw.aoneroom.com/image/2026/12/20/6e3bb5689f60b2e3ebba974f0c747f17.jpg",
+          "desc": "Starting over isn't easy, especially for John Nolan who, after a life-altering incident, is pursuing his ..."
         },
         {
-          "title": "The Witcher",
-          "imdb": "7.8",
-          "poster": "https://pbcdnw.aoneroom.com/image/2026/12/16/03c5a37fa2f823f6d8dcca12c133f4a3.jpg",
-          "desc": "Geralt of Rivia, a solitary monster hunter, struggles to find his place in a world where people often pro..."
+          "title": "My Bias, My Boss",
+          "imdb": "7.2",
+          "poster": "https://pbcdnw.aoneroom.com/image/2026/12/11/a5979e5895e6ceae57bd3dbb062c0dcb.jpg",
+          "desc": "A romantic comedy about Nam Da Reum, who joins a company led by former idol-turned-CEO Lee Chan, and unex..."
         }
       ],
       "history": [
@@ -3348,9 +3170,188 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 831,
+      "latency_ms": 885,
       "http_code": 200,
       "version": "3.15.0"
+    },
+    {
+      "id": "nika",
+      "name": "Nika",
+      "type": "Addon Stremio",
+      "category": "Destaque PT-BR",
+      "url": "https://b4b91c1c2864-nika.baby-beamup.club/manifest.json",
+      "description": "Agregador leve focado em animes e lançamentos recentes com carregamento direto.",
+      "is_curated": true,
+      "logo": "https://b4b91c1c2864-nika.baby-beamup.club/assets/nika-icon.png?v=1.0.5-logo",
+      "configure_url": "https://b4b91c1c2864-nika.baby-beamup.club/configure",
+      "is_plugin_repo": false,
+      "features": [
+        "Filmes",
+        "Séries",
+        "Animes",
+        "Legendas"
+      ],
+      "is_utility": false,
+      "quick_summary": "",
+      "samples": [
+        {
+          "title": "Hunter x Hunter",
+          "imdb": "9.0",
+          "poster": "https://images.metahub.space/poster/small/tt2098220/img",
+          "desc": "Gon Freecss parte em uma jornada para se tornar um Hunter profissional e encontrar seu pai."
+        },
+        {
+          "title": "Dragon Ball Z",
+          "imdb": "8.8",
+          "poster": "https://images.metahub.space/poster/small/tt0214341/img",
+          "desc": "Goku e os Guerreiros Z defendem a Terra contra ameaças intergalácticas cada vez mais poderosas."
+        },
+        {
+          "title": "My Hero Academia",
+          "imdb": "8.2",
+          "poster": "https://images.metahub.space/poster/small/tt5626028/img",
+          "desc": "Em um mundo onde quase todos têm superpoderes, Izuku Midoriya herda a individualidade do maior herói."
+        }
+      ],
+      "history": [
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "slow"
+      ],
+      "status": "slow",
+      "status_label": "Lento",
+      "latency_ms": 5290,
+      "http_code": 200,
+      "version": "1.0.5"
+    },
+    {
+      "id": "d0a1c9c9-cb69-4998-8a3f-3e39f0374d35",
+      "name": "HdHub",
+      "type": "Diretório Oficial",
+      "category": "Comunidade Global",
+      "is_curated": false,
+      "is_plugin_repo": false,
+      "url": "https://hdhub.thevolecitor.qzz.io/eyJ0b3Jib3giOiJ1bnNldCIsInF1YWxpdGllcyI6IjIxNjBwLDEwODBwLDcyMHAiLCJzb3J0IjoiZGVzYyJ9/manifest.json",
+      "configure_url": "https://hdhub.thevolecitor.qzz.io/eyJ0b3Jib3giOiJ1bnNldCIsInF1YWxpdGllcyI6IjIxNjBwLDEwODBwLDcyMHAiLCJzb3J0IjoiZGVzYyJ9/configure",
+      "logo": "http://hdhub.thevolecitor.qzz.io/logo.png",
+      "votes": 291,
+      "api_reachable": false,
+      "description": "Watch movies and series from HdHub.",
+      "features": [
+        "Filmes",
+        "Séries"
+      ],
+      "is_utility": false,
+      "quick_summary": "",
+      "samples": [
+        {
+          "title": "From",
+          "imdb": "7.7",
+          "poster": "https://images.metahub.space/poster/small/tt9813792/img",
+          "desc": "A town with a hidden secret experiences strange occurrences that intensify at night. Mysterious forces di..."
+        },
+        {
+          "title": "The Body",
+          "imdb": "8.1",
+          "poster": "https://images.metahub.space/poster/small/tt8014982/img",
+          "desc": "A group of misbehaving Catholic school girls experience prophetic visions after a dance-team initiation g..."
+        },
+        {
+          "title": "Only Murders in the Building",
+          "imdb": "8.0",
+          "poster": "https://images.metahub.space/poster/small/tt11691774/img",
+          "desc": "Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit ..."
+        }
+      ],
+      "history": [
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "slow"
+      ],
+      "status": "slow",
+      "status_label": "Lento",
+      "latency_ms": 5503,
+      "http_code": 200,
+      "version": "1.0.7"
+    },
+    {
+      "id": "ced4180f-34c9-4d71-b387-e49c9aafcee2",
+      "name": "PenguPlay",
+      "type": "Diretório Oficial",
+      "category": "Comunidade Global",
+      "is_curated": false,
+      "is_plugin_repo": false,
+      "url": "https://pengu.uk/manifest.json",
+      "configure_url": "https://pengu.uk/configure",
+      "logo": "https://pengu.uk/penguplay-icon.png",
+      "votes": 279,
+      "api_reachable": false,
+      "description": "Stream movies and series in Stremio with configurable provider and quality filters.",
+      "features": [
+        "Filmes",
+        "Séries",
+        "Animes",
+        "TV"
+      ],
+      "is_utility": false,
+      "quick_summary": "",
+      "samples": [
+        {
+          "title": "Percy Jackson and the Olympians",
+          "imdb": "7.0",
+          "poster": "https://images.metahub.space/poster/small/tt12324366/img",
+          "desc": "Demigod Percy Jackson leads a quest across America to prevent a war among the Olympian gods."
+        },
+        {
+          "title": "MobLand",
+          "imdb": "8.3",
+          "poster": "https://images.metahub.space/poster/small/tt31510819/img",
+          "desc": "Power is up for grabs as two warring crime families clash in a battle that threatens to topple empires. I..."
+        },
+        {
+          "title": "Black Clover",
+          "imdb": "8.2",
+          "poster": "https://images.metahub.space/poster/small/tt7441658/img",
+          "desc": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, th..."
+        }
+      ],
+      "history": [
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "offline",
+        "online",
+        "online",
+        "online",
+        "online",
+        "slow"
+      ],
+      "status": "slow",
+      "status_label": "Lento",
+      "latency_ms": 11604,
+      "http_code": 200,
+      "version": "1.5.0"
     },
     {
       "id": "9fbcfc7e-c494-4086-bdfe-021f5387d08f",
@@ -3374,22 +3375,22 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "Resident Evil",
-          "imdb": "8.1",
-          "poster": "https://images.metahub.space/poster/small/tt35538033/img",
-          "desc": "Follows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself ca..."
+          "title": "Elf",
+          "imdb": "7.1",
+          "poster": "https://images.metahub.space/poster/small/tt0319343/img",
+          "desc": "A man raised by Santa's elves travels from the North Pole to New York City to meet his biological father,..."
         },
         {
-          "title": "The Mosquito Bowl",
-          "imdb": "8.1",
-          "poster": "https://images.metahub.space/poster/small/tt36413910/img",
-          "desc": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, the..."
+          "title": "Project Hail Mary",
+          "imdb": "8.2",
+          "poster": "https://images.metahub.space/poster/small/tt12042730/img",
+          "desc": "A science teacher wakes up alone on a spaceship. As his memory returns, he uncovers a mission to stop a m..."
         },
         {
-          "title": "The Muppet Show",
-          "imdb": "8.0",
-          "poster": "https://images.metahub.space/poster/small/tt37969426/img",
-          "desc": "Kermit and friends return in a modern take on their classic variety show format, mixing nostalgic charm w..."
+          "title": "The Holiday",
+          "imdb": "7.0",
+          "poster": "https://images.metahub.space/poster/small/tt0457939/img",
+          "desc": "Amanda lives in LA and is a movie trailer editor. Iris lives in Surrey and is a journalist. The two decid..."
         }
       ],
       "history": [
@@ -3434,22 +3435,22 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "Clayface",
-          "imdb": "7.4",
-          "poster": "https://images.metahub.space/poster/small/tt34890576/img",
-          "desc": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambiti..."
+          "title": "You Can See Everything",
+          "imdb": "7.9",
+          "poster": "https://images.metahub.space/poster/small/tt45368240/img",
+          "desc": "Thirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skept..."
         },
         {
-          "title": "Wildwood",
-          "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt2056785/img",
-          "desc": "The adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped broth..."
+          "title": "En nombre de otro",
+          "imdb": "8.1",
+          "poster": "https://images.metahub.space/poster/small/tt38973703/img",
+          "desc": "Título popular disponível via catálogo Stremio."
         },
         {
-          "title": "Home Alone",
-          "imdb": "7.8",
-          "poster": "https://images.metahub.space/poster/small/tt0099785/img",
-          "desc": "An eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burgla..."
+          "title": "The Odyssey",
+          "imdb": "8.4",
+          "poster": "https://images.metahub.space/poster/small/tt33764258/img",
+          "desc": "After the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclop..."
         }
       ],
       "history": [
@@ -3470,66 +3471,6 @@
       "status_label": "Offline (503)",
       "latency_ms": 99999,
       "http_code": 503,
-      "version": "-"
-    },
-    {
-      "id": "7e236076-4bf2-4f18-b6b0-8797e8b61d5e",
-      "name": "OurSubX | Smart Subtitles",
-      "type": "Diretório Oficial",
-      "category": "Destaque PT-BR",
-      "is_curated": true,
-      "is_plugin_repo": false,
-      "url": "https://oursubx.vercel.app/manifest.json",
-      "configure_url": "https://oursubx.vercel.app/configure",
-      "logo": "https://oursubx.vercel.app/logo.png",
-      "votes": 7,
-      "api_reachable": false,
-      "description": "Smart subtitles for movies and series from SubDL and OpenSubtitles in 33 languages: Arabic, English, Spanish, French, German, Brazilian Portuguese, European Portuguese, Italian, Turkish, Hindi, Russian, Japanese, Korean, Chinese (Simplified and Traditional), Persian, Urdu, Dutch, Polish, Swedish, Danish, Norwegian, Finnish, Indonesian, Vietnamese, Thai, Hebrew, Greek, Czech, Romanian, Hungarian, Ukrainian and Malay. Pick one language or two; OurSubX automatically puts the best-synced subtitle for your exact video file first, with special sync matching for old and classic titles. Bring your own free API key from SubDL or OpenSubtitles. By Eyad Al-Juhani.",
-      "features": [
-        "Filmes",
-        "Séries",
-        "Legendas"
-      ],
-      "is_utility": false,
-      "quick_summary": "",
-      "samples": [
-        {
-          "title": "National Lampoon's Christmas Vacation",
-          "imdb": "7.5",
-          "poster": "https://images.metahub.space/poster/small/tt0097958/img",
-          "desc": "The Griswold family's plans for a big family Christmas predictably turn into a big disaster."
-        },
-        {
-          "title": "The Bodyguard",
-          "imdb": "8.1",
-          "poster": "https://images.metahub.space/poster/small/tt6611324/img",
-          "desc": "A skilled bodyguard is assigned to protect a reclusive movie star from a stalker and must pose as his gir..."
-        },
-        {
-          "title": "Obsession",
-          "imdb": "7.8",
-          "poster": "https://images.metahub.space/poster/small/tt37287335/img",
-          "desc": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himse..."
-        }
-      ],
-      "history": [
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "offline",
-        "offline",
-        "offline",
-        "offline",
-        "offline"
-      ],
-      "status": "offline",
-      "status_label": "Offline (402)",
-      "latency_ms": 99999,
-      "http_code": 402,
       "version": "-"
     },
     {
@@ -3609,42 +3550,42 @@
       "version": "-"
     },
     {
-      "id": "4f6cecf4-e3c5-4175-a957-16a39aa1f28c",
-      "name": "Marvel",
+      "id": "f97cf1d9-5e6b-41d5-8b31-873aa7876ce2",
+      "name": "TOP Streaming",
       "type": "Diretório Oficial",
       "category": "Comunidade Global",
       "is_curated": false,
       "is_plugin_repo": false,
-      "url": "https://addon-marvel.gonp.deno.net/manifest.json",
-      "configure_url": "https://addon-marvel.gonp.deno.net/configure",
-      "logo": "https://raw.githubusercontent.com/joaogonp/addon-marvel/main/public/assets/icon.png",
-      "votes": 270,
+      "url": "https://top-streaming.stream/manifest.json",
+      "configure_url": "https://top-streaming.stream/configure",
+      "logo": "https://top-streaming.stream/logo.png?v=11fe8e0aed",
+      "votes": 509,
       "api_reachable": false,
-      "description": "Watch the entire Marvel catalog! MCU and X-Men (chronologically organized), Movies, Series, and Animations!",
+      "description": "Top 10 charts from 48 streaming platforms in 92 countries, refreshed every night, plus Letterboxd, MyAnimeList, Ranker, Shudder, IMDb and Simkl list...",
       "features": [
         "Filmes",
-        "Séries"
+        "Animes"
       ],
       "is_utility": false,
       "quick_summary": "",
       "samples": [
         {
-          "title": "Only Murders in the Building",
-          "imdb": "8.0",
-          "poster": "https://images.metahub.space/poster/small/tt11691774/img",
-          "desc": "Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit ..."
+          "title": "I Play Rocky",
+          "imdb": "8.1",
+          "poster": "https://images.metahub.space/poster/small/tt11995650/img",
+          "desc": "A failing actor writes the ultimate underdog story and must fight for his chance to play the role of a li..."
         },
         {
-          "title": "Percy Jackson and the Olympians",
-          "imdb": "7.0",
-          "poster": "https://images.metahub.space/poster/small/tt12324366/img",
-          "desc": "Demigod Percy Jackson leads a quest across America to prevent a war among the Olympian gods."
+          "title": "Die Hard",
+          "imdb": "8.2",
+          "poster": "https://images.metahub.space/poster/small/tt0095016/img",
+          "desc": "A New York City cop tries to save his wife and several others taken hostage by terrorists during a Christ..."
         },
         {
-          "title": "MobLand",
-          "imdb": "8.3",
-          "poster": "https://images.metahub.space/poster/small/tt31510819/img",
-          "desc": "Power is up for grabs as two warring crime families clash in a battle that threatens to topple empires. I..."
+          "title": "The Invite",
+          "imdb": "7.5",
+          "poster": "https://images.metahub.space/poster/small/tt14173636/img",
+          "desc": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinne..."
         }
       ],
       "history": [
@@ -3655,6 +3596,65 @@
         "online",
         "online",
         "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "offline"
+      ],
+      "status": "offline",
+      "status_label": "Offline",
+      "latency_ms": 99999,
+      "http_code": 0,
+      "version": "-"
+    },
+    {
+      "id": "4f6cecf4-e3c5-4175-a957-16a39aa1f28c",
+      "name": "Marvel",
+      "type": "Diretório Oficial",
+      "category": "Comunidade Global",
+      "is_curated": false,
+      "is_plugin_repo": false,
+      "url": "https://addon-marvel.gonp.deno.net/manifest.json",
+      "configure_url": "https://addon-marvel.gonp.deno.net/configure",
+      "logo": "https://raw.githubusercontent.com/joaogonp/addon-marvel/main/public/assets/icon.png",
+      "votes": 271,
+      "api_reachable": false,
+      "description": "Watch the entire Marvel catalog! MCU and X-Men (chronologically organized), Movies, Series, and Animations!",
+      "features": [
+        "Filmes",
+        "Séries"
+      ],
+      "is_utility": false,
+      "quick_summary": "",
+      "samples": [
+        {
+          "title": "Blade Runner 2099",
+          "imdb": "8.1",
+          "poster": "https://images.metahub.space/poster/small/tt18224594/img",
+          "desc": "Takes place fifty years after the events of \"Blade Runner 2049\"."
+        },
+        {
+          "title": "The Lord of the Rings: The Rings of Power",
+          "imdb": "6.8",
+          "poster": "https://images.metahub.space/poster/small/tt7631058/img",
+          "desc": "Epic drama set thousands of years before the events of J.R.R. Tolkien's 'The Hobbit' and 'The Lord of the..."
+        },
+        {
+          "title": "Bad Monkey",
+          "imdb": "7.4",
+          "poster": "https://images.metahub.space/poster/small/tt15203646/img",
+          "desc": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after ..."
+        }
+      ],
+      "history": [
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "offline",
         "offline",
         "offline",
         "offline",
