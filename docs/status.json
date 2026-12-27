@@ -1,11 +1,11 @@
 ﻿{
-  "updated_at": "26/12/2026 às 20:53 (BRT)",
+  "updated_at": "27/12/2026 às 00:22 (BRT)",
   "summary": {
     "total": 21,
-    "online": 15,
+    "online": 19,
     "degraded": 0,
-    "offline": 6,
-    "avg_latency_ms": 317
+    "offline": 2,
+    "avg_latency_ms": 215
   },
   "sources": [
     {
@@ -64,7 +64,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 531,
+      "latency_ms": 559,
       "http_code": 200,
       "version": "1.3.3"
     },
@@ -124,7 +124,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 1038,
+      "latency_ms": 674,
       "http_code": 200,
       "version": "3.0.0"
     },
@@ -170,7 +170,7 @@
         }
       ],
       "history": [
-        "offline",
+        "online",
         "online",
         "online",
         "online",
@@ -185,48 +185,9 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 479,
+      "latency_ms": 382,
       "http_code": 200,
       "version": "1.2.0"
-    },
-    {
-      "id": "opensubtitles-v3",
-      "name": "OpenSubtitles v3",
-      "type": "Addon Stremio",
-      "category": "Comunidade Global",
-      "url": "https://opensubtitles-v3.strem.io/manifest.json",
-      "description": "Base oficial de legendas em Português (PT-BR) e dezenas de idiomas sincronizadas automaticamente pelo ID do filme ou série.",
-      "is_curated": true,
-      "logo": "http://www.strem.io/images/addons/opensubtitles-logo.png",
-      "configure_url": "",
-      "is_plugin_repo": false,
-      "features": [
-        "Filmes",
-        "Séries",
-        "Legendas"
-      ],
-      "is_utility": true,
-      "quick_summary": "OpenSubtitles v3 busca e sincroniza legendas automaticamente durante a reprodução pelo ID do IMDb ou hash do arquivo, sem precisar baixar nada manualmente.",
-      "samples": [],
-      "history": [
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online"
-      ],
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 68,
-      "http_code": 200,
-      "version": "1.0.0"
     },
     {
       "id": "anime-kitsu",
@@ -283,9 +244,48 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 80,
+      "latency_ms": 46,
       "http_code": 200,
       "version": "0.0.10"
+    },
+    {
+      "id": "opensubtitles-v3",
+      "name": "OpenSubtitles v3",
+      "type": "Addon Stremio",
+      "category": "Comunidade Global",
+      "url": "https://opensubtitles-v3.strem.io/manifest.json",
+      "description": "Base oficial de legendas em Português (PT-BR) e dezenas de idiomas sincronizadas automaticamente pelo ID do filme ou série.",
+      "is_curated": true,
+      "logo": "http://www.strem.io/images/addons/opensubtitles-logo.png",
+      "configure_url": "",
+      "is_plugin_repo": false,
+      "features": [
+        "Filmes",
+        "Séries",
+        "Legendas"
+      ],
+      "is_utility": true,
+      "quick_summary": "OpenSubtitles v3 busca e sincroniza legendas automaticamente durante a reprodução pelo ID do IMDb ou hash do arquivo, sem precisar baixar nada manualmente.",
+      "samples": [],
+      "history": [
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 52,
+      "http_code": 200,
+      "version": "1.0.0"
     },
     {
       "id": "nuvio-community-plugins",
@@ -321,47 +321,9 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 98,
+      "latency_ms": 71,
       "http_code": 200,
       "version": "1.0"
-    },
-    {
-      "id": "saimuel-cloudstream",
-      "name": "Saimuel CloudStream",
-      "type": "Repositório CloudStream",
-      "category": "Plugins Nuvio / CS",
-      "is_plugin_repo": true,
-      "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/refs/heads/main/builds/repo.json",
-      "description": "Repositório brasileiro pioneiro para CloudStream e Nuvio com scrapers otimizados de NetCine, PobreFlix e canais nacionais.",
-      "quick_summary": "Extensões .cs3 brasileiras (NetCine, PobreFlix e mais). Compatível tanto com CloudStream (Extensões) quanto com versões atuais do Nuvio (Plugins).",
-      "is_curated": true,
-      "logo": "https://github.com/saimuelbr.png",
-      "configure_url": "",
-      "features": [
-        "CloudStream",
-        "Nuvio Plugins"
-      ],
-      "is_utility": true,
-      "samples": [],
-      "history": [
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online"
-      ],
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 108,
-      "http_code": 200,
-      "version": "1"
     },
     {
       "id": "torrentio",
@@ -417,9 +379,199 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 109,
+      "latency_ms": 74,
       "http_code": 200,
       "version": "0.0.15"
+    },
+    {
+      "id": "yoru-nuvio",
+      "name": "Yoru Nuvio Providers",
+      "type": "Repositório Nuvio",
+      "category": "Plugins Nuvio / CS",
+      "is_plugin_repo": true,
+      "url": "https://raw.githubusercontent.com/yoruix/nuvio-providers/refs/heads/main/manifest.json",
+      "description": "Pacote global de provedores de alta velocidade para Nuvio com múltiplos servidores de filmes e séries em 1080p/4K.",
+      "quick_summary": "Repositório internacional de referência para Nuvio com dezenas de fontes rápidas de filmes e séries (ideal para combinar com legendas PT-BR).",
+      "is_curated": true,
+      "logo": "https://github.com/yoruix.png",
+      "configure_url": "",
+      "features": [
+        "Plugins Nuvio",
+        "Provedores BR"
+      ],
+      "is_utility": true,
+      "samples": [],
+      "history": [
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "offline",
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 78,
+      "http_code": 200,
+      "version": "1.0.0"
+    },
+    {
+      "id": "phisher-cs",
+      "name": "Phisher Mega Repo (CS)",
+      "type": "Repositório CloudStream",
+      "category": "Plugins Nuvio / CS",
+      "is_plugin_repo": true,
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+      "description": "Um dos maiores repositórios do ecossistema CloudStream com mais de 80 extensões de filmes, séries, animes e TV.",
+      "quick_summary": "Mega pacote internacional compatível com CloudStream e Nuvio reunindo dezenas de fontes de animes e cinema.",
+      "is_curated": true,
+      "logo": "https://github.com/phisher98.png",
+      "configure_url": "",
+      "features": [
+        "CloudStream",
+        "Nuvio Plugins"
+      ],
+      "is_utility": true,
+      "samples": [],
+      "history": [
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "offline",
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 83,
+      "http_code": 200,
+      "version": "1"
+    },
+    {
+      "id": "saimuel-cloudstream",
+      "name": "Saimuel CloudStream",
+      "type": "Repositório CloudStream",
+      "category": "Plugins Nuvio / CS",
+      "is_plugin_repo": true,
+      "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/refs/heads/main/builds/repo.json",
+      "description": "Repositório brasileiro pioneiro para CloudStream e Nuvio com scrapers otimizados de NetCine, PobreFlix e canais nacionais.",
+      "quick_summary": "Extensões .cs3 brasileiras (NetCine, PobreFlix e mais). Compatível tanto com CloudStream (Extensões) quanto com versões atuais do Nuvio (Plugins).",
+      "is_curated": true,
+      "logo": "https://github.com/saimuelbr.png",
+      "configure_url": "",
+      "features": [
+        "CloudStream",
+        "Nuvio Plugins"
+      ],
+      "is_utility": true,
+      "samples": [],
+      "history": [
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 101,
+      "http_code": 200,
+      "version": "1"
+    },
+    {
+      "id": "saimuel-nuvio",
+      "name": "Saimuel Nuvio Repo",
+      "type": "Repositório Nuvio",
+      "category": "Plugins Nuvio / CS",
+      "is_plugin_repo": true,
+      "url": "https://raw.githubusercontent.com/saimuelbr/saimuel-nuvio-repo/refs/heads/main/manifest.json",
+      "description": "Primeiro repositório brasileiro nativo para Nuvio, reunindo provedores dublados como RedeFlix e fontes web em PT-BR.",
+      "quick_summary": "Plugins JS nativos para o Nuvio (RedeFlix e catálogos dublados). Copie o link abaixo, abra Nuvio > Configurações > Plugins e cole em Repositórios.",
+      "is_curated": true,
+      "logo": "https://github.com/saimuelbr.png",
+      "configure_url": "",
+      "features": [
+        "Plugins Nuvio",
+        "Provedores BR"
+      ],
+      "is_utility": true,
+      "samples": [],
+      "history": [
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "offline",
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 104,
+      "http_code": 200,
+      "version": "1.0.0"
+    },
+    {
+      "id": "cloudstream-official-ext",
+      "name": "CloudStream Official Extensions",
+      "type": "Repositório CloudStream",
+      "category": "Plugins Nuvio / CS",
+      "is_plugin_repo": true,
+      "url": "https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json",
+      "description": "Repositório oficial mantido pela equipe principal do CloudStream.",
+      "quick_summary": "Repositório base oficial do CloudStream com extensões verificadas pela equipe desenvolvedora.",
+      "is_curated": true,
+      "logo": "https://github.com/recloudstream.png",
+      "configure_url": "",
+      "features": [
+        "CloudStream",
+        "Nuvio Plugins"
+      ],
+      "is_utility": true,
+      "samples": [],
+      "history": [
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "offline",
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 109,
+      "http_code": 200,
+      "version": "1"
     },
     {
       "id": "liet-nuvio",
@@ -455,7 +607,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 111,
+      "latency_ms": 112,
       "http_code": 200,
       "version": "1.0.0"
     },
@@ -493,7 +645,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 112,
+      "latency_ms": 136,
       "http_code": 200,
       "version": "1"
     },
@@ -551,67 +703,9 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 236,
+      "latency_ms": 250,
       "http_code": 200,
       "version": "2.0.0"
-    },
-    {
-      "id": "mediafusion",
-      "name": "MediaFusion",
-      "type": "Addon Stremio",
-      "category": "Comunidade Global",
-      "url": "https://mediafusion.elfhosted.com/manifest.json",
-      "configure_url": "https://mediafusion.elfhosted.com/configure",
-      "description": "Agregador completo de filmes, séries, animes e esportes ao vivo com ampla cobertura internacional e suporte Debrid.",
-      "is_curated": true,
-      "logo": "https://raw.githubusercontent.com/mhdzumair/MediaFusion/main/resources/images/mediafusion_logo.png",
-      "is_plugin_repo": false,
-      "features": [
-        "Filmes",
-        "Séries",
-        "TV"
-      ],
-      "is_utility": false,
-      "quick_summary": "",
-      "samples": [
-        {
-          "title": "The Boys",
-          "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt1190634/img",
-          "desc": "Um grupo de vigilantes enfrenta super-heróis corruptos controlados por uma megacorporação."
-        },
-        {
-          "title": "Duna: Parte Dois",
-          "imdb": "8.5",
-          "poster": "https://images.metahub.space/poster/small/tt15239678/img",
-          "desc": "Paul Atreides se une aos Fremen em Arrakis para enfrentar os conspiradores que destruíram sua casa."
-        },
-        {
-          "title": "Stranger Things",
-          "imdb": "8.7",
-          "poster": "https://images.metahub.space/poster/small/tt4574334/img",
-          "desc": "O desaparecimento de um garoto revela experimentos secretos e o Mundo Invertido em Hawkins."
-        }
-      ],
-      "history": [
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online"
-      ],
-      "status": "online",
-      "status_label": "Online",
-      "latency_ms": 253,
-      "http_code": 200,
-      "version": "6.3.0"
     },
     {
       "id": "aiostreams",
@@ -666,7 +760,7 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 260,
+      "latency_ms": 253,
       "http_code": 200,
       "version": "1.0.0"
     },
@@ -724,9 +818,67 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 380,
+      "latency_ms": 264,
       "http_code": 200,
       "version": "0.1.1"
+    },
+    {
+      "id": "mediafusion",
+      "name": "MediaFusion",
+      "type": "Addon Stremio",
+      "category": "Comunidade Global",
+      "url": "https://mediafusion.elfhosted.com/manifest.json",
+      "configure_url": "https://mediafusion.elfhosted.com/configure",
+      "description": "Agregador completo de filmes, séries, animes e esportes ao vivo com ampla cobertura internacional e suporte Debrid.",
+      "is_curated": true,
+      "logo": "https://raw.githubusercontent.com/mhdzumair/MediaFusion/main/resources/images/mediafusion_logo.png",
+      "is_plugin_repo": false,
+      "features": [
+        "Filmes",
+        "Séries",
+        "TV"
+      ],
+      "is_utility": false,
+      "quick_summary": "",
+      "samples": [
+        {
+          "title": "The Boys",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt1190634/img",
+          "desc": "Um grupo de vigilantes enfrenta super-heróis corruptos controlados por uma megacorporação."
+        },
+        {
+          "title": "Duna: Parte Dois",
+          "imdb": "8.5",
+          "poster": "https://images.metahub.space/poster/small/tt15239678/img",
+          "desc": "Paul Atreides se une aos Fremen em Arrakis para enfrentar os conspiradores que destruíram sua casa."
+        },
+        {
+          "title": "Stranger Things",
+          "imdb": "8.7",
+          "poster": "https://images.metahub.space/poster/small/tt4574334/img",
+          "desc": "O desaparecimento de um garoto revela experimentos secretos e o Mundo Invertido em Hawkins."
+        }
+      ],
+      "history": [
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online",
+        "online"
+      ],
+      "status": "online",
+      "status_label": "Online",
+      "latency_ms": 269,
+      "http_code": 200,
+      "version": "6.3.0"
     },
     {
       "id": "nika",
@@ -749,10 +901,10 @@
       "quick_summary": "",
       "samples": [
         {
-          "title": "Huo Wang",
+          "title": "Witch Craft Works",
           "imdb": "8.2",
-          "poster": "https://cdn.tomatoanimes.com/thumbnail_small/DPV8yBmFsYNqWK5U786MISNRftmaZzYofpFAOFSqxEHkIbRKFtSRfA6oQtd4.jpg",
-          "desc": "T01 EP05 • Legendado • 1 fonte"
+          "poster": "https://cdn.tomatoanimes.com/thumbnail_small/ho73JXRtxPKPgbgXvRVJ4a0Ih6NcdEQNvnCDDGBeP7R1V14i7OALNuUDvjRN.jpg",
+          "desc": "T01 EP13 • Legendado • 1 fonte"
         },
         {
           "title": "Tokyo Revengers: Santen Sensou-hen",
@@ -763,7 +915,7 @@
         {
           "title": "Even the Student Council Has Its Holes!",
           "imdb": "8.2",
-          "poster": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49877/poster_image/4850b0a42082f0554af1dd38bf4e7bfe.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261226%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261226T235002Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=6ae513b254e65d171ef80236b7e86f718172b59d1fda5244d5ad5280e1622b79",
+          "poster": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49877/poster_image/4850b0a42082f0554af1dd38bf4e7bfe.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261227%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261227T031903Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=0eb2c1daa6a2558db414ff8c57cbefa054f7c5ec3c225b98d8ea308037c656cc",
           "desc": "T01 EP12 • Legendado • 1 fonte"
         }
       ],
@@ -783,47 +935,9 @@
       ],
       "status": "online",
       "status_label": "Online",
-      "latency_ms": 898,
+      "latency_ms": 471,
       "http_code": 200,
       "version": "1.0.5"
-    },
-    {
-      "id": "saimuel-nuvio",
-      "name": "Saimuel Nuvio Repo",
-      "type": "Repositório Nuvio",
-      "category": "Plugins Nuvio / CS",
-      "is_plugin_repo": true,
-      "url": "https://raw.githubusercontent.com/saimuelbr/saimuel-nuvio-repo/refs/heads/main/manifest.json",
-      "description": "Primeiro repositório brasileiro nativo para Nuvio, reunindo provedores dublados como RedeFlix e fontes web em PT-BR.",
-      "quick_summary": "Plugins JS nativos para o Nuvio (RedeFlix e catálogos dublados). Copie o link abaixo, abra Nuvio > Configurações > Plugins e cole em Repositórios.",
-      "is_curated": true,
-      "logo": "https://github.com/saimuelbr.png",
-      "configure_url": "",
-      "features": [
-        "Plugins Nuvio",
-        "Provedores BR"
-      ],
-      "is_utility": true,
-      "samples": [],
-      "history": [
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "offline"
-      ],
-      "status": "offline",
-      "status_label": "Offline (503)",
-      "latency_ms": 99999,
-      "http_code": 503,
-      "version": "-"
     },
     {
       "id": "cloudbrasil-cs",
@@ -896,123 +1010,9 @@
         "offline"
       ],
       "status": "offline",
-      "status_label": "Offline (503)",
+      "status_label": "Offline (404)",
       "latency_ms": 99999,
-      "http_code": 503,
-      "version": "-"
-    },
-    {
-      "id": "yoru-nuvio",
-      "name": "Yoru Nuvio Providers",
-      "type": "Repositório Nuvio",
-      "category": "Plugins Nuvio / CS",
-      "is_plugin_repo": true,
-      "url": "https://raw.githubusercontent.com/yoruix/nuvio-providers/refs/heads/main/manifest.json",
-      "description": "Pacote global de provedores de alta velocidade para Nuvio com múltiplos servidores de filmes e séries em 1080p/4K.",
-      "quick_summary": "Repositório internacional de referência para Nuvio com dezenas de fontes rápidas de filmes e séries (ideal para combinar com legendas PT-BR).",
-      "is_curated": true,
-      "logo": "https://github.com/yoruix.png",
-      "configure_url": "",
-      "features": [
-        "Plugins Nuvio",
-        "Provedores BR"
-      ],
-      "is_utility": true,
-      "samples": [],
-      "history": [
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "offline"
-      ],
-      "status": "offline",
-      "status_label": "Offline (503)",
-      "latency_ms": 99999,
-      "http_code": 503,
-      "version": "-"
-    },
-    {
-      "id": "phisher-cs",
-      "name": "Phisher Mega Repo (CS)",
-      "type": "Repositório CloudStream",
-      "category": "Plugins Nuvio / CS",
-      "is_plugin_repo": true,
-      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-      "description": "Um dos maiores repositórios do ecossistema CloudStream com mais de 80 extensões de filmes, séries, animes e TV.",
-      "quick_summary": "Mega pacote internacional compatível com CloudStream e Nuvio reunindo dezenas de fontes de animes e cinema.",
-      "is_curated": true,
-      "logo": "https://github.com/phisher98.png",
-      "configure_url": "",
-      "features": [
-        "CloudStream",
-        "Nuvio Plugins"
-      ],
-      "is_utility": true,
-      "samples": [],
-      "history": [
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "offline"
-      ],
-      "status": "offline",
-      "status_label": "Offline (503)",
-      "latency_ms": 99999,
-      "http_code": 503,
-      "version": "-"
-    },
-    {
-      "id": "cloudstream-official-ext",
-      "name": "CloudStream Official Extensions",
-      "type": "Repositório CloudStream",
-      "category": "Plugins Nuvio / CS",
-      "is_plugin_repo": true,
-      "url": "https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json",
-      "description": "Repositório oficial mantido pela equipe principal do CloudStream.",
-      "quick_summary": "Repositório base oficial do CloudStream com extensões verificadas pela equipe desenvolvedora.",
-      "is_curated": true,
-      "logo": "https://github.com/recloudstream.png",
-      "configure_url": "",
-      "features": [
-        "CloudStream",
-        "Nuvio Plugins"
-      ],
-      "is_utility": true,
-      "samples": [],
-      "history": [
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "online",
-        "offline"
-      ],
-      "status": "offline",
-      "status_label": "Offline (503)",
-      "latency_ms": 99999,
-      "http_code": 503,
+      "http_code": 404,
       "version": "-"
     }
   ]
