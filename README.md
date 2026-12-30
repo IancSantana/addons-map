@@ -11,7 +11,7 @@
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Ecossistema](https://img.shields.io/badge/Compat%C3%ADvel-Nuvio%20%7C%20Stremio%20%7C%20CloudStream-34d399?style=flat-square)](https://iancsantana.github.io/addons-map/index.html?v=oled-cinematic-v2-20261230)
 
-**[Abrir o Painel OLED Cinematic](https://iancsantana.github.io/addons-map/index.html?v=oled-cinematic-v2-20261230)** • **[Dados JSON](https://iancsantana.github.io/addons-map/status.json)** • **[Monitoramento](https://github.com/IancSantana/addons-map/actions/workflows/monitor.yml)**
+**[ABRIR A INTERFACE ATUALIZADA ↗](https://iancsantana.github.io/addons-map/index.html?v=oled-cinematic-v2-20261230)** • **[Dados JSON](https://iancsantana.github.io/addons-map/status.json)** • **[Monitoramento](https://github.com/IancSantana/addons-map/actions/workflows/monitor.yml)**
 
 </div>
 
@@ -21,7 +21,7 @@
 
 A interface oficial usa um catálogo em cartões, não o antigo carrossel. Reúne busca textual, filtros por plataforma e disponibilidade, ordenação por destaque/nome/latência, detalhes completos e cópia rápida das URLs. Os dados são lidos de `docs/status.json`.
 
-**[ABRIR A INTERFACE ATUALIZADA ↗](https://iancsantana.github.io/addons-map/index.html?v=oled-cinematic-v2-20261230)** • **[Consultar status.json](https://iancsantana.github.io/addons-map/status.json)** • **[Monitoramento](https://github.com/IancSantana/addons-map/actions/workflows/monitor.yml)**
+**[Abrir Dashboard](https://iancsantana.github.io/addons-map/)** • **[Consultar status.json](https://iancsantana.github.io/addons-map/status.json)** • **[Ver execuções do monitor](https://github.com/IancSantana/addons-map/actions)**
 
 ### Recursos do painel
 
@@ -32,73 +32,73 @@ A interface oficial usa um catálogo em cartões, não o antigo carrossel. Reún
 
 ## Status Atual das Fontes (Ordenado por Saúde & Pódio)
 
-> **Última verificação:** `30/12/2026 às 20:19 (BRT)` | **Ativos:** `63/68` | **Latência média:** `324 ms`
+> **Última verificação:** `30/12/2026 às 20:33 (BRT)` | **Ativos:** `63/68` | **Latência média:** `322 ms`
 
 | Fonte | Recursos | Status | Latência | Configuração | Manifest / Repo |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| **FenixFlix** (🥇 Top 1 • Favorito do Admin) | Filmes, Séries, Animes | 🟢 Online | `698 ms` | [Configurar](https://fenixflix.fenixhub.online/configure) | [JSON](https://fenixflix.fenixhub.online/manifest.json) |
-| **FrostStream** (🥈 Top 2 • Escolha do Admin) | Filmes, Séries, TV | 🟢 Online | `684 ms` | [Configurar](https://froststream.cloutteam.com/configure) | [JSON](https://froststream.cloutteam.com/manifest.json) |
-| **Iracemaflix** (🥉 Top 3 • Escolha do Admin) | Filmes, Séries, Animes, TV | 🟢 Online | `420 ms` | Direto | [JSON](https://iracemaflix-addon.eu.cc/manifest.json) |
-| **Mico-Leão Dublado 🇧🇷** | Filmes | 🟢 Online | `52 ms` | Direto | [JSON](https://27a5b2bfe3c0-stremio-brazilian-addon.baby-beamup.club/manifest.json) |
-| **CineTorrent** | Filmes, Séries | 🟢 Online | `69 ms` | Direto | [JSON](https://150203dd784e-cinetorrent-addon.baby-beamup.club/manifest.json) |
-| **BeTor v3 Oficial** | Filmes, Séries | 🟢 Online | `114 ms` | Direto | [JSON](https://stremio-betor.onrender.com/manifest.json) |
-| **PleiadesStream** | Filmes, Séries, Animes, Legendas | 🟢 Online | `646 ms` | [Configurar](https://pleiadesstream.duckdns.org/addon/pleiades/configure) | [JSON](https://pleiadesstream.duckdns.org/addon/pleiades/manifest.json) |
-| **BXStream** | Filmes, Séries, Animes | 🟢 Online | `616 ms` | [Configurar](https://bxstream.fun/configure) | [JSON](https://bxstream.fun/manifest.json) |
-| **FastCine Grátis** | Filmes, Séries, Animes | 🟢 Online | `714 ms` | [Configurar](https://addon.fastcine.cc/c/nbbh4zq3/configure) | [JSON](https://addon.fastcine.cc/c/nbbh4zq3/manifest.json) |
-| **VipTorrent** | Filmes, Séries, Animes, TV | 🟢 Online | `628 ms` | [Configurar](https://viptorrent.nadan.cloud/configure) | [JSON](https://viptorrent.nadan.cloud/manifest.json) |
-| **One Pace PT-BR Subs** | Séries, Legendas | 🟢 Online | `561 ms` | Direto | [JSON](https://3715ec511f6d-onepace-ptbr-addon.baby-beamup.club/manifest.json) |
-| **OurSubX | Smart Subtitles** | Filmes, Séries, Legendas | 🟢 Online | `166 ms` | [Configurar](https://oursubx.vercel.app/configure) | [JSON](https://oursubx.vercel.app/manifest.json) |
-| **Cinevo** | Filmes, Séries, Animes | 🟢 Online | `244 ms` | [Configurar](https://cinevo.cloud/configure) | [JSON](https://cinevo.cloud/manifest.json) |
-| **TV Portuguesa** | Filmes, Séries | 🟢 Online | `286 ms` | [Configurar](https://tvs-de-portugal.fly.dev/portuguesa/configure) | [JSON](https://tvs-de-portugal.fly.dev/portuguesa/manifest.json) |
-| **Estações de rádios - Brasil** | TV | 🟢 Online | `172 ms` | [Configurar](https://radiobr-nuvio.onrender.com/configure) | [JSON](https://radiobr-nuvio.onrender.com/manifest.json) |
-| **Classificação Indicativa Brasil** | Filmes, Séries, Animes | 🟢 Online | `197 ms` | [Configurar](https://classificacao-stremio.pages.dev/publico/configure) | [JSON](https://classificacao-stremio.pages.dev/publico/manifest.json) |
-| **Kick Live** | Catálogo | 🟢 Online | `198 ms` | Direto | [JSON](https://marcosl84.github.io/stremio-kick-addon/manifest.json) |
-| **OpenSubtitles v3** | Filmes, Séries, Legendas | 🟢 Online | `51 ms` | Direto | [JSON](https://opensubtitles-v3.strem.io/manifest.json) |
-| **Torrentio** | Filmes, Séries, Animes | 🟢 Online | `54 ms` | [Configurar](https://torrentio.strem.fun/configure) | [JSON](https://torrentio.strem.fun/manifest.json) |
-| **Anime Kitsu** | Filmes, Séries, Animes, Legendas | 🟢 Online | `55 ms` | Direto | [JSON](https://anime-kitsu.strem.fun/manifest.json) |
-| **Phisher Mega Repo (CS)** | CloudStream, Nuvio Plugins | 🟢 Online | `70 ms` | Direto | [JSON](https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json) |
-| **Yoru Nuvio Providers** | Plugins Nuvio, Provedores BR | 🟢 Online | `76 ms` | Direto | [JSON](https://raw.githubusercontent.com/yoruix/nuvio-providers/refs/heads/main/manifest.json) |
-| **Nuvio Community Plugins** | Plugins Nuvio, Provedores BR | 🟢 Online | `90 ms` | Direto | [JSON](https://raw.githubusercontent.com/hihihihihiiray/nuvio-plugins/refs/heads/main/manifest.json) |
-| **CloudStream Official Extensions** | CloudStream, Nuvio Plugins | 🟢 Online | `101 ms` | Direto | [JSON](https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json) |
-| **Liet Nuvio** | Plugins Nuvio, Provedores BR | 🟢 Online | `105 ms` | Direto | [JSON](https://raw.githubusercontent.com/lawlietbr/liet-nuvio/refs/heads/main/manifest.json) |
-| **Lietrepo (CloudStream BR)** | CloudStream, Nuvio Plugins | 🟢 Online | `129 ms` | Direto | [JSON](https://raw.githubusercontent.com/lawlietbr/lietrepo/main/builds/repo.json) |
-| **Saimuel CloudStream** | CloudStream, Nuvio Plugins | 🟢 Online | `133 ms` | Direto | [JSON](https://raw.githubusercontent.com/saimuelbr/saimuelrepo/refs/heads/main/builds/repo.json) |
-| **Saimuel Nuvio Repo** | Plugins Nuvio, Provedores BR | 🟢 Online | `137 ms` | Direto | [JSON](https://raw.githubusercontent.com/saimuelbr/saimuel-nuvio-repo/refs/heads/main/manifest.json) |
-| **MediaFusion** | Filmes, Séries, TV | 🟢 Online | `269 ms` | [Configurar](https://mediafusion.elfhosted.com/configure) | [JSON](https://mediafusion.elfhosted.com/manifest.json) |
-| **AIOStreams** | Filmes, Séries | 🟢 Online | `270 ms` | [Configurar](https://aiostreams.elfhosted.com/configure) | [JSON](https://aiostreams.elfhosted.com/manifest.json) |
-| **Comet** | Filmes, Séries, Animes | 🟢 Online | `302 ms` | [Configurar](https://comet.elfhosted.com/configure) | [JSON](https://comet.elfhosted.com/manifest.json) |
-| **Nika** | Filmes, Séries, Animes, Legendas | 🟢 Online | `495 ms` | [Configurar](https://b4b91c1c2864-nika.baby-beamup.club/configure) | [JSON](https://b4b91c1c2864-nika.baby-beamup.club/manifest.json) |
-| **AMICI Oficial** | Séries | 🟢 Online | `514 ms` | Direto | [JSON](https://amici.dexohost.com/manifest.json) |
-| **Brazuca Torrents** | Filmes, Séries, Animes | 🟢 Online | `740 ms` | [Configurar](https://94c8cb9f702d-brazuca-torrents.baby-beamup.club/configure) | [JSON](https://94c8cb9f702d-brazuca-torrents.baby-beamup.club/manifest.json) |
-| **Streaming Catalogs** | Filmes, Séries | 🟢 Online | `56 ms` | [Configurar](https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/configure) | [JSON](https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json) |
-| **AIOStreams | ElfHosted** | Filmes, Séries | 🟢 Online | `229 ms` | [Configurar](https://aiostreams.elfhosted.com/stremio/configure) | [JSON](https://aiostreams.elfhosted.com/stremio/manifest.json) |
-| **NoTorrent** | Filmes, Séries | 🟢 Online | `89 ms` | Direto | [JSON](https://addon.notorrent2.workers.dev/manifest.json) |
-| **TOP Streaming** | Filmes, Animes | 🟢 Online | `841 ms` | [Configurar](https://top-streaming.stream/configure) | [JSON](https://top-streaming.stream/manifest.json) |
-| **opensubtitles PRO** | Filmes, Séries, Legendas | 🟢 Online | `99 ms` | [Configurar](https://opensubtitlesv3-pro.dexter21767.com/configure) | [JSON](https://opensubtitlesv3-pro.dexter21767.com/manifest.json) |
-| **stremio-addons.net** | Filmes, Séries, TV | 🟢 Online | `58 ms` | Direto | [JSON](https://stremio-addons.net/api/manifest.json) |
-| **TorrentsDB** | Filmes, Séries, Animes | 🟢 Online | `248 ms` | [Configurar](https://torrentsdb.com/configure) | [JSON](https://torrentsdb.com/manifest.json) |
-| **HdHub** | Filmes, Séries | 🟢 Online | `190 ms` | [Configurar](https://hdhub.thevolecitor.qzz.io/eyJ0b3Jib3giOiJ1bnNldCIsInF1YWxpdGllcyI6IjIxNjBwLDEwODBwLDcyMHAiLCJzb3J0IjoiZGVzYyJ9/configure) | [JSON](https://hdhub.thevolecitor.qzz.io/eyJ0b3Jib3giOiJ1bnNldCIsInF1YWxpdGllcyI6IjIxNjBwLDEwODBwLDcyMHAiLCJzb3J0IjoiZGVzYyJ9/manifest.json) |
-| **PenguPlay** | Filmes, Séries, Animes, TV | 🟢 Online | `159 ms` | [Configurar](https://pengu.uk/configure) | [JSON](https://pengu.uk/manifest.json) |
-| **LAT-ADD** | Filmes, Séries, Animes | 🟢 Online | `509 ms` | [Configurar](https://lat-add.lzid.me/configure) | [JSON](https://lat-add.lzid.me/manifest.json) |
-| **TvVoo | ElfHosted** | TV | 🟢 Online | `674 ms` | [Configurar](https://tvvoo.stremio-italia.eu/cfg-it-uk-fr/configure) | [JSON](https://tvvoo.stremio-italia.eu/cfg-it-uk-fr/manifest.json) |
-| **IlCorsaroViola** | Filmes, Séries, Animes | 🟢 Online | `731 ms` | [Configurar](https://icv.stremio-italia.eu/configure) | [JSON](https://icv.stremio-italia.eu/manifest.json) |
-| **AIO Metadata** | Filmes, Séries, Animes | 🟢 Online | `293 ms` | [Configurar](https://aiometadata.elfhosted.com/configure) | [JSON](https://aiometadata.elfhosted.com/manifest.json) |
-| **Streailer | ElfHosted** | Filmes, Séries | 🟢 Online | `262 ms` | [Configurar](https://streailer.elfhosted.com/configure) | [JSON](https://streailer.elfhosted.com/manifest.json) |
-| **Peerflix [RAW]** | Filmes, Séries | 🟢 Online | `220 ms` | [Configurar](https://peerflix.mov/configure) | [JSON](https://peerflix.mov/manifest.json) |
-| **SubSource Subtitles** | Filmes, Séries, Animes, Legendas | 🟢 Online | `91 ms` | [Configurar](https://subsource.strem.top/configure) | [JSON](https://subsource.strem.top/manifest.json) |
-| **SubSense** | Filmes, Séries, Animes, Legendas | 🟢 Online | `332 ms` | [Configurar](https://subsense.nepiraw.com/configure) | [JSON](https://subsense.nepiraw.com/manifest.json) |
-| **MyTrakt Sync | ElfHosted** | Filmes, Séries, Animes | 🟢 Online | `848 ms` | [Configurar](https://mytrakt.elfhosted.com/configure) | [JSON](https://mytrakt.elfhosted.com/manifest.json) |
-| **TorrentClaw** | Filmes, Séries, Animes | 🟢 Online | `254 ms` | [Configurar](https://torrentclaw.com/api/stremio/configure) | [JSON](https://torrentclaw.com/api/stremio/manifest.json) |
-| **Flix-Streams** | Filmes, Séries, Animes, TV | 🟢 Online | `545 ms` | [Configurar](https://flixnest.app/flix-streams/configure) | [JSON](https://flixnest.app/flix-streams/manifest.json) |
-| **SubDL Subtitles** | Filmes, Séries, Animes, Legendas | 🟢 Online | `216 ms` | [Configurar](https://subdl.strem.top/configure) | [JSON](https://subdl.strem.top/manifest.json) |
-| **AnimeStream** | Filmes, Séries, Animes | 🟢 Online | `80 ms` | [Configurar](https://animestream-addon.keypop3750.workers.dev/configure) | [JSON](https://animestream-addon.keypop3750.workers.dev/manifest.json) |
-| **All IPTV** | Animes, TV | 🟢 Online | `93 ms` | [Configurar](https://fun.lnpx.workers.dev/configure) | [JSON](https://fun.lnpx.workers.dev/manifest.json) |
-| **AnimeSub+** | Filmes, Séries, Animes | 🟢 Online | `546 ms` | [Configurar](https://animesub.duckdns.org/configure) | [JSON](https://animesub.duckdns.org/manifest.json) |
-| **Stremio Community Subtitles** | Filmes, Séries, Legendas | 🟢 Online | `464 ms` | [Configurar](https://stremio-community-subtitles.top/configure) | [JSON](https://stremio-community-subtitles.top/manifest.json) |
-| **GTSubs** | Filmes, Séries, Animes, Legendas | 🟢 Online | `83 ms` | [Configurar](https://gtsubs.strem.top/configure) | [JSON](https://gtsubs.strem.top/manifest.json) |
-| **Ultimate Smart Subs (USS)** | Filmes, Séries, Animes, Legendas | 🟢 Online | `543 ms` | [Configurar](https://uss.ezerche.com/configure) | [JSON](https://uss.ezerche.com/manifest.json) |
-| **Auto-Subs** | Filmes, Séries, Legendas | 🟢 Online | `701 ms` | [Configurar](https://streamio.auto-subs.com/1d33f2ea06c94470074ceb8b/configure) | [JSON](https://streamio.auto-subs.com/1d33f2ea06c94470074ceb8b/manifest.json) |
-| **Stravo II** | Filmes, Séries, Animes, Legendas | 🟢 Online | `905 ms` | [Configurar](https://v2.stravo.site/local/configure) | [JSON](https://v2.stravo.site/local/manifest.json) |
+| **FenixFlix** (🥇 Top 1 • Favorito do Admin) | Filmes, Séries, Animes | 🟢 Online | `511 ms` | [Configurar](https://fenixflix.fenixhub.online/configure) | [JSON](https://fenixflix.fenixhub.online/manifest.json) |
+| **FrostStream** (🥈 Top 2 • Escolha do Admin) | Filmes, Séries, TV | 🟢 Online | `686 ms` | [Configurar](https://froststream.cloutteam.com/configure) | [JSON](https://froststream.cloutteam.com/manifest.json) |
+| **Iracemaflix** (🥉 Top 3 • Escolha do Admin) | Filmes, Séries, Animes, TV | 🟢 Online | `628 ms` | Direto | [JSON](https://iracemaflix-addon.eu.cc/manifest.json) |
+| **Mico-Leão Dublado 🇧🇷** | Filmes | 🟢 Online | `72 ms` | Direto | [JSON](https://27a5b2bfe3c0-stremio-brazilian-addon.baby-beamup.club/manifest.json) |
+| **CineTorrent** | Filmes, Séries | 🟢 Online | `82 ms` | Direto | [JSON](https://150203dd784e-cinetorrent-addon.baby-beamup.club/manifest.json) |
+| **BeTor v3 Oficial** | Filmes, Séries | 🟢 Online | `121 ms` | Direto | [JSON](https://stremio-betor.onrender.com/manifest.json) |
+| **PleiadesStream** | Filmes, Séries, Animes, Legendas | 🟢 Online | `550 ms` | [Configurar](https://pleiadesstream.duckdns.org/addon/pleiades/configure) | [JSON](https://pleiadesstream.duckdns.org/addon/pleiades/manifest.json) |
+| **BXStream** | Filmes, Séries, Animes | 🟢 Online | `589 ms` | [Configurar](https://bxstream.fun/configure) | [JSON](https://bxstream.fun/manifest.json) |
+| **FastCine Grátis** | Filmes, Séries, Animes | 🟢 Online | `570 ms` | [Configurar](https://addon.fastcine.cc/c/nbbh4zq3/configure) | [JSON](https://addon.fastcine.cc/c/nbbh4zq3/manifest.json) |
+| **VipTorrent** | Filmes, Séries, Animes, TV | 🟢 Online | `704 ms` | [Configurar](https://viptorrent.nadan.cloud/configure) | [JSON](https://viptorrent.nadan.cloud/manifest.json) |
+| **One Pace PT-BR Subs** | Séries, Legendas | 🟢 Online | `100 ms` | Direto | [JSON](https://3715ec511f6d-onepace-ptbr-addon.baby-beamup.club/manifest.json) |
+| **OurSubX | Smart Subtitles** | Filmes, Séries, Legendas | 🟢 Online | `172 ms` | [Configurar](https://oursubx.vercel.app/configure) | [JSON](https://oursubx.vercel.app/manifest.json) |
+| **Cinevo** | Filmes, Séries, Animes | 🟢 Online | `206 ms` | [Configurar](https://cinevo.cloud/configure) | [JSON](https://cinevo.cloud/manifest.json) |
+| **TV Portuguesa** | Filmes, Séries | 🟢 Online | `464 ms` | [Configurar](https://tvs-de-portugal.fly.dev/portuguesa/configure) | [JSON](https://tvs-de-portugal.fly.dev/portuguesa/manifest.json) |
+| **Estações de rádios - Brasil** | TV | 🟢 Online | `167 ms` | [Configurar](https://radiobr-nuvio.onrender.com/configure) | [JSON](https://radiobr-nuvio.onrender.com/manifest.json) |
+| **Kick Live** | Catálogo | 🟢 Online | `171 ms` | Direto | [JSON](https://marcosl84.github.io/stremio-kick-addon/manifest.json) |
+| **Classificação Indicativa Brasil** | Filmes, Séries, Animes | 🟢 Online | `374 ms` | [Configurar](https://classificacao-stremio.pages.dev/publico/configure) | [JSON](https://classificacao-stremio.pages.dev/publico/manifest.json) |
+| **Anime Kitsu** | Filmes, Séries, Animes, Legendas | 🟢 Online | `74 ms` | Direto | [JSON](https://anime-kitsu.strem.fun/manifest.json) |
+| **Torrentio** | Filmes, Séries, Animes | 🟢 Online | `78 ms` | [Configurar](https://torrentio.strem.fun/configure) | [JSON](https://torrentio.strem.fun/manifest.json) |
+| **OpenSubtitles v3** | Filmes, Séries, Legendas | 🟢 Online | `78 ms` | Direto | [JSON](https://opensubtitles-v3.strem.io/manifest.json) |
+| **Brazuca Torrents** | Filmes, Séries, Animes | 🟢 Online | `81 ms` | [Configurar](https://94c8cb9f702d-brazuca-torrents.baby-beamup.club/configure) | [JSON](https://94c8cb9f702d-brazuca-torrents.baby-beamup.club/manifest.json) |
+| **Yoru Nuvio Providers** | Plugins Nuvio, Provedores BR | 🟢 Online | `113 ms` | Direto | [JSON](https://raw.githubusercontent.com/yoruix/nuvio-providers/refs/heads/main/manifest.json) |
+| **Lietrepo (CloudStream BR)** | CloudStream, Nuvio Plugins | 🟢 Online | `130 ms` | Direto | [JSON](https://raw.githubusercontent.com/lawlietbr/lietrepo/main/builds/repo.json) |
+| **CloudStream Official Extensions** | CloudStream, Nuvio Plugins | 🟢 Online | `147 ms` | Direto | [JSON](https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json) |
+| **Phisher Mega Repo (CS)** | CloudStream, Nuvio Plugins | 🟢 Online | `242 ms` | Direto | [JSON](https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json) |
+| **MediaFusion** | Filmes, Séries, TV | 🟢 Online | `247 ms` | [Configurar](https://mediafusion.elfhosted.com/configure) | [JSON](https://mediafusion.elfhosted.com/manifest.json) |
+| **Comet** | Filmes, Séries, Animes | 🟢 Online | `260 ms` | [Configurar](https://comet.elfhosted.com/configure) | [JSON](https://comet.elfhosted.com/manifest.json) |
+| **Saimuel CloudStream** | CloudStream, Nuvio Plugins | 🟢 Online | `261 ms` | Direto | [JSON](https://raw.githubusercontent.com/saimuelbr/saimuelrepo/refs/heads/main/builds/repo.json) |
+| **Nuvio Community Plugins** | Plugins Nuvio, Provedores BR | 🟢 Online | `264 ms` | Direto | [JSON](https://raw.githubusercontent.com/hihihihihiiray/nuvio-plugins/refs/heads/main/manifest.json) |
+| **Liet Nuvio** | Plugins Nuvio, Provedores BR | 🟢 Online | `273 ms` | Direto | [JSON](https://raw.githubusercontent.com/lawlietbr/liet-nuvio/refs/heads/main/manifest.json) |
+| **AIOStreams** | Filmes, Séries | 🟢 Online | `289 ms` | [Configurar](https://aiostreams.elfhosted.com/configure) | [JSON](https://aiostreams.elfhosted.com/manifest.json) |
+| **Saimuel Nuvio Repo** | Plugins Nuvio, Provedores BR | 🟢 Online | `299 ms` | Direto | [JSON](https://raw.githubusercontent.com/saimuelbr/saimuel-nuvio-repo/refs/heads/main/manifest.json) |
+| **AMICI Oficial** | Séries | 🟢 Online | `464 ms` | Direto | [JSON](https://amici.dexohost.com/manifest.json) |
+| **Nika** | Filmes, Séries, Animes, Legendas | 🟢 Online | `714 ms` | [Configurar](https://b4b91c1c2864-nika.baby-beamup.club/configure) | [JSON](https://b4b91c1c2864-nika.baby-beamup.club/manifest.json) |
+| **Streaming Catalogs** | Filmes, Séries | 🟢 Online | `103 ms` | [Configurar](https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/configure) | [JSON](https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json) |
+| **AIOStreams | ElfHosted** | Filmes, Séries | 🟢 Online | `224 ms` | [Configurar](https://aiostreams.elfhosted.com/stremio/configure) | [JSON](https://aiostreams.elfhosted.com/stremio/manifest.json) |
+| **NoTorrent** | Filmes, Séries | 🟢 Online | `92 ms` | Direto | [JSON](https://addon.notorrent2.workers.dev/manifest.json) |
+| **TOP Streaming** | Filmes, Animes | 🟢 Online | `664 ms` | [Configurar](https://top-streaming.stream/configure) | [JSON](https://top-streaming.stream/manifest.json) |
+| **opensubtitles PRO** | Filmes, Séries, Legendas | 🟢 Online | `125 ms` | [Configurar](https://opensubtitlesv3-pro.dexter21767.com/configure) | [JSON](https://opensubtitlesv3-pro.dexter21767.com/manifest.json) |
+| **stremio-addons.net** | Filmes, Séries, TV | 🟢 Online | `53 ms` | Direto | [JSON](https://stremio-addons.net/api/manifest.json) |
+| **TorrentsDB** | Filmes, Séries, Animes | 🟢 Online | `232 ms` | [Configurar](https://torrentsdb.com/configure) | [JSON](https://torrentsdb.com/manifest.json) |
+| **HdHub** | Filmes, Séries | 🟢 Online | `131 ms` | [Configurar](https://hdhub.thevolecitor.qzz.io/eyJ0b3Jib3giOiJ1bnNldCIsInF1YWxpdGllcyI6IjIxNjBwLDEwODBwLDcyMHAiLCJzb3J0IjoiZGVzYyJ9/configure) | [JSON](https://hdhub.thevolecitor.qzz.io/eyJ0b3Jib3giOiJ1bnNldCIsInF1YWxpdGllcyI6IjIxNjBwLDEwODBwLDcyMHAiLCJzb3J0IjoiZGVzYyJ9/manifest.json) |
+| **PenguPlay** | Filmes, Séries, Animes, TV | 🟢 Online | `335 ms` | [Configurar](https://pengu.uk/configure) | [JSON](https://pengu.uk/manifest.json) |
+| **LAT-ADD** | Filmes, Séries, Animes | 🟢 Online | `596 ms` | [Configurar](https://lat-add.lzid.me/configure) | [JSON](https://lat-add.lzid.me/manifest.json) |
+| **TvVoo | ElfHosted** | TV | 🟢 Online | `615 ms` | [Configurar](https://tvvoo.stremio-italia.eu/cfg-it-uk-fr/configure) | [JSON](https://tvvoo.stremio-italia.eu/cfg-it-uk-fr/manifest.json) |
+| **IlCorsaroViola** | Filmes, Séries, Animes | 🟢 Online | `1155 ms` | [Configurar](https://icv.stremio-italia.eu/configure) | [JSON](https://icv.stremio-italia.eu/manifest.json) |
+| **AIO Metadata** | Filmes, Séries, Animes | 🟢 Online | `260 ms` | [Configurar](https://aiometadata.elfhosted.com/configure) | [JSON](https://aiometadata.elfhosted.com/manifest.json) |
+| **Streailer | ElfHosted** | Filmes, Séries | 🟢 Online | `252 ms` | [Configurar](https://streailer.elfhosted.com/configure) | [JSON](https://streailer.elfhosted.com/manifest.json) |
+| **Peerflix [RAW]** | Filmes, Séries | 🟢 Online | `159 ms` | [Configurar](https://peerflix.mov/configure) | [JSON](https://peerflix.mov/manifest.json) |
+| **SubSource Subtitles** | Filmes, Séries, Animes, Legendas | 🟢 Online | `113 ms` | [Configurar](https://subsource.strem.top/configure) | [JSON](https://subsource.strem.top/manifest.json) |
+| **SubSense** | Filmes, Séries, Animes, Legendas | 🟢 Online | `335 ms` | [Configurar](https://subsense.nepiraw.com/configure) | [JSON](https://subsense.nepiraw.com/manifest.json) |
+| **MyTrakt Sync | ElfHosted** | Filmes, Séries, Animes | 🟢 Online | `775 ms` | [Configurar](https://mytrakt.elfhosted.com/configure) | [JSON](https://mytrakt.elfhosted.com/manifest.json) |
+| **TorrentClaw** | Filmes, Séries, Animes | 🟢 Online | `303 ms` | [Configurar](https://torrentclaw.com/api/stremio/configure) | [JSON](https://torrentclaw.com/api/stremio/manifest.json) |
+| **Flix-Streams** | Filmes, Séries, Animes, TV | 🟢 Online | `552 ms` | [Configurar](https://flixnest.app/flix-streams/configure) | [JSON](https://flixnest.app/flix-streams/manifest.json) |
+| **SubDL Subtitles** | Filmes, Séries, Animes, Legendas | 🟢 Online | `266 ms` | [Configurar](https://subdl.strem.top/configure) | [JSON](https://subdl.strem.top/manifest.json) |
+| **All IPTV** | Animes, TV | 🟢 Online | `112 ms` | [Configurar](https://fun.lnpx.workers.dev/configure) | [JSON](https://fun.lnpx.workers.dev/manifest.json) |
+| **AnimeStream** | Filmes, Séries, Animes | 🟢 Online | `116 ms` | [Configurar](https://animestream-addon.keypop3750.workers.dev/configure) | [JSON](https://animestream-addon.keypop3750.workers.dev/manifest.json) |
+| **AnimeSub+** | Filmes, Séries, Animes | 🟢 Online | `507 ms` | [Configurar](https://animesub.duckdns.org/configure) | [JSON](https://animesub.duckdns.org/manifest.json) |
+| **Stremio Community Subtitles** | Filmes, Séries, Legendas | 🟢 Online | `303 ms` | [Configurar](https://stremio-community-subtitles.top/configure) | [JSON](https://stremio-community-subtitles.top/manifest.json) |
+| **GTSubs** | Filmes, Séries, Animes, Legendas | 🟢 Online | `91 ms` | [Configurar](https://gtsubs.strem.top/configure) | [JSON](https://gtsubs.strem.top/manifest.json) |
+| **Ultimate Smart Subs (USS)** | Filmes, Séries, Animes, Legendas | 🟢 Online | `705 ms` | [Configurar](https://uss.ezerche.com/configure) | [JSON](https://uss.ezerche.com/manifest.json) |
+| **Auto-Subs** | Filmes, Séries, Legendas | 🟢 Online | `796 ms` | [Configurar](https://streamio.auto-subs.com/1d33f2ea06c94470074ceb8b/configure) | [JSON](https://streamio.auto-subs.com/1d33f2ea06c94470074ceb8b/manifest.json) |
+| **Stravo II** | Filmes, Séries, Animes, Legendas | 🟢 Online | `108 ms` | [Configurar](https://v2.stravo.site/local/configure) | [JSON](https://v2.stravo.site/local/manifest.json) |
 | **AnimesFHD** | Filmes, Séries, Animes | 🔴 Offline | `—` | Direto | [JSON](https://animesfhd.org/stremio/manifest.json) |
 | **CloudBrasil Repo** | CloudStream, Nuvio Plugins | 🔴 Offline | `—` | Direto | [JSON](https://raw.githubusercontent.com/RamonMods/CloudBrasil/main/builds/repo.json) |
 | **Kraptor CloudStream Repo** | CloudStream, Nuvio Plugins | 🔴 Offline | `—` | Direto | [JSON](https://raw.githubusercontent.com/Kraptor123/cs-kraptor/refs/heads/master/repo.json) |
