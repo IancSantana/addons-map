@@ -21,7 +21,7 @@
 
 A interface oficial usa um catálogo em cartões, não o antigo carrossel. Reúne busca textual, filtros por plataforma e disponibilidade, ordenação por destaque/nome/latência, detalhes completos e cópia rápida das URLs. Os dados são lidos de `docs/status.json`.
 
-**[Abrir Dashboard](https://iancsantana.github.io/addons-map/)** • **[Consultar status.json](https://iancsantana.github.io/addons-map/status.json)** • **[Ver execuções do monitor](https://github.com/IancSantana/addons-map/actions)**
+**[ABRIR A INTERFACE ATUALIZADA ↗](https://iancsantana.github.io/addons-map/index.html?v=oled-cinematic-v2-20261230)** • **[Consultar status.json](https://iancsantana.github.io/addons-map/status.json)** • **[Monitoramento](https://github.com/IancSantana/addons-map/actions/workflows/monitor.yml)**
 
 ### Recursos do painel
 
